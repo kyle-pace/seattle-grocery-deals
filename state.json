@@ -33,12 +33,19 @@
       }
     },
     "smith-brothers": {
-      "fingerprint": "8567793e5d5062f3",
+      "fingerprint": "966cde975a818e8f",
       "matches": [
-        "Enjoy these deals 11/14 - 11/27"
+        "Enjoy these deals 11/28 - 12/11"
       ],
-      "seen_at": "2026-11-14T16:20:50.670Z",
-      "updated_at": "2026-11-14T20:39:48.779Z"
+      "seen_at": "2026-11-28T16:23:20.832Z",
+      "updated_at": "2026-11-14T20:39:48.779Z",
+      "pending": {
+        "since": "2026-11-28T16:23:20.832Z",
+        "live_before": "2026-11-14|https://www.smithbrothersfarms.com/on-special",
+        "fires": 1,
+        "fired_at": "2026-11-28T16:23:20.832Z",
+        "session": "https://claude.ai/code/cse_015KDcQD926ZL1cpJBgMPeeP"
+      }
     },
     "met-market": {
       "fingerprint": "6b866893fa76db0a",
