@@ -9,12 +9,19 @@
       "updated_at": "2026-11-28T07:35:22.479Z"
     },
     "uwajimaya": {
-      "fingerprint": "141584326e221a87",
+      "fingerprint": "79019138331954fe",
       "matches": [
-        "wp-content/uploads/2026/11/WeeklyAd-11.25.26.pdf"
+        "wp-content/uploads/2026/12/WeeklyAd-12.02.26.pdf"
       ],
-      "seen_at": "2026-11-25T12:39:07.659Z",
-      "updated_at": "2026-11-25T22:26:36.738Z"
+      "seen_at": "2026-12-02T18:08:48.777Z",
+      "updated_at": "2026-11-25T22:26:36.738Z",
+      "pending": {
+        "since": "2026-12-02T18:08:48.777Z",
+        "live_before": "2026-11-25|https://www.uwajimaya.com/wp-content/uploads/2026/11/WeeklyAd-11.25.26.pdf https://www.uwajimaya.com/wp-content/uploads/2026/11/November-25.jpg https://www.uwajimaya.com/wp-content/uploads/2026/11/November-252.jpg https://www.uwajimaya.com/wp-content/uploads/2026/11/November-253.jpg https://www.uwajimaya.com/weekly-specials/",
+        "fires": 1,
+        "fired_at": "2026-12-02T18:08:48.777Z",
+        "session": "https://claude.ai/code/cse_015KDcQGHHmQ3AvsUXBH8zqS"
+      }
     },
     "central-coop": {
       "fingerprint": "22536c02448ce738",
@@ -41,19 +48,24 @@
       "updated_at": "2026-11-28T22:35:20.721Z"
     },
     "met-market": {
-      "fingerprint": "6b866893fa76db0a",
+      "fingerprint": "2ab27b1caca4df2c",
       "matches": [
-        "Weekly-Savings-112726-PG-1",
-        "Weekly-Savings-112726-PG-2",
-        "Weekly-Savings-112726-PG-3",
-        "Weekly-Savings-112726-PG-4",
-        "Weekly-Savings-112726-PG-5",
-        "Weekly-Savings-112726-PG-6",
-        "Weekly-Savings-112726-PG-7",
-        "Weekly-Savings-112726-PG-8"
+        "Weekly-Savings-120226-PG-1",
+        "Weekly-Savings-120226-PG-2",
+        "Weekly-Savings-120226-PG-3",
+        "Weekly-Savings-120226-PG-4",
+        "Weekly-Savings-120226-PG-5",
+        "Weekly-Savings-120226-PG-6"
       ],
-      "seen_at": "2026-11-27T15:31:44.157Z",
-      "updated_at": "2026-11-27T23:41:43.270Z"
+      "seen_at": "2026-12-02T18:08:48.777Z",
+      "updated_at": "2026-11-27T23:41:43.270Z",
+      "pending": {
+        "since": "2026-12-02T18:08:48.777Z",
+        "live_before": "2026-11-27|https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-1.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-2.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-3.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-4.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-5.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-6.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-7.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-112726-PG-8.webp https://save.metropolitan-market.com/weekly-grocery-ads-coupons/",
+        "fires": 1,
+        "fired_at": "2026-12-02T18:08:48.777Z",
+        "session": "https://claude.ai/code/cse_015KDcQGHHmQ3AvsUXBH8zqS"
+      }
     },
     "hmart": {
       "fingerprint": "c854617309b2871e",
@@ -119,6 +131,24 @@
       "since": "2026-11-27T23:41:43.270Z",
       "notified_at": "2026-11-27T23:41:51.560Z",
       "issue": 69
+    },
+    "overdue:pcc:2026-12-01": {
+      "store": "pcc",
+      "kind": "overdue",
+      "title": "PCC Community Markets: sale ended Dec 1, no new flyer read",
+      "body": "The sale on the site ended Dec 1 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
+      "since": "2026-12-02T18:08:48.777Z",
+      "issue": 71,
+      "notified_at": "2026-12-02T18:08:57.912Z"
+    },
+    "overdue:central-coop:2026-12-01": {
+      "store": "central-coop",
+      "kind": "overdue",
+      "title": "Central Co-op: sale ended Dec 1, no new flyer read",
+      "body": "The sale on the site ended Dec 1 and no newer flyer has been read in. The page shows: /s/Coop_Deals_2026_Nov_Flyer_West_B.pdf | SALES FOR 11.25.26 - 12.01.26. The routine was started 3 times for it.",
+      "since": "2026-12-02T18:08:48.777Z",
+      "issue": 72,
+      "notified_at": "2026-12-02T18:08:58.636Z"
     }
   },
   "resolved": []
