@@ -193,60 +193,59 @@
     },
     {
       "store": "99-ranch",
-      "status": "stale",
-      "valid_from": "2026-11-27",
-      "valid_through": "2026-12-03",
+      "status": "full",
+      "valid_from": "2026-12-04",
+      "valid_through": "2026-12-10",
       "links": [
         {
           "label": "Page 1 Unbeatable Deals",
-          "url": "https://img.awsprod.99ranch.com/81abcca17f0d4e5e9c060d5fdfad3956.jpeg"
+          "url": "https://img.awsprod.99ranch.com/938a64263a484efcb41ac27d6121e701.jpeg"
         },
         {
           "label": "Page 2 Weekend Special",
-          "url": "https://img.awsprod.99ranch.com/b24955edd3a848389d74408fa64a4de8.jpeg"
+          "url": "https://img.awsprod.99ranch.com/c9c0ccf7acde4bb4970c5154aeaa0e25.jpeg"
         },
         {
           "label": "Page 3 Perishables",
-          "url": "https://img.awsprod.99ranch.com/ab8f74b12bf6454a97e14aa17b788552.jpeg"
+          "url": "https://img.awsprod.99ranch.com/c4799eb58cb24d029ee2e4f769a17b7e.jpeg"
         },
         {
           "label": "Page 4 Dry Grocery",
-          "url": "https://img.awsprod.99ranch.com/cf343dea8fa84a2e8cb48831c215d786.jpeg"
+          "url": "https://img.awsprod.99ranch.com/7c625d7104434948b9fc07de516208eb.jpeg"
         },
         {
           "label": "Page 5 Beverage and Snack",
-          "url": "https://img.awsprod.99ranch.com/878c18acfd654b96a899ee75983dcb18.jpeg"
+          "url": "https://img.awsprod.99ranch.com/64c23924d6c04a59823e532786d54b66.jpeg"
         },
         {
           "label": "Page 6 Dairy and Frozen",
-          "url": "https://img.awsprod.99ranch.com/993c284ee5ef4a2eace96771ce44e41f.jpeg"
+          "url": "https://img.awsprod.99ranch.com/a575d35b56a74934b2601f80a33078f7.jpeg"
         },
         {
           "label": "Page 7 Houseware, Asian Gourmet Kitchen",
-          "url": "https://img.awsprod.99ranch.com/4981f18f152846e2a4b3773bb9d34963.jpeg"
+          "url": "https://img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg"
         },
         {
-          "label": "Page 8 Ready Set Slurp",
-          "url": "https://img.awsprod.99ranch.com/6daa7905dc6247e49cd885895f91376a.jpeg"
+          "label": "Page 8 Gift card offer",
+          "url": "https://img.awsprod.99ranch.com/33853ffffd834200aa5d4346eaf6e316.jpeg"
         },
         {
-          "label": "Page 9 Gift card offer",
-          "url": "https://img.awsprod.99ranch.com/9a05ab6138c345fe8c9240e5a0bf9101.jpeg"
+          "label": "Page 9 Ready Set Slurp",
+          "url": "https://img.awsprod.99ranch.com/80175c344faf47dd9850eb3bc89f1e56.jpeg"
         },
         {
           "label": "Page 10 Hot pot kits",
-          "url": "https://img.awsprod.99ranch.com/a667de0dcd8640afaf488a0ccceceafd.jpeg"
+          "url": "https://img.awsprod.99ranch.com/9d57c6f2da4f42d18a98ef4ecaf20b13.jpeg"
         },
         {
           "label": "Page 11 Peanuts and broad beans",
-          "url": "https://img.awsprod.99ranch.com/e126c0e927ea4dc2b5305efe277c56ca.jpeg"
+          "url": "https://img.awsprod.99ranch.com/a584a381193142dfbd05c22c991cad7b.jpeg"
         },
         {
           "label": "Flyer page",
           "url": "https://www.99ranch.com/stores/promotions/1791"
         }
-      ],
-      "note": "The flyer that ended 2026-12-03 is the latest one read; waiting for the next one."
+      ]
     },
     {
       "store": "viet-wah",
@@ -6925,6 +6924,2201 @@
       "member_price": false,
       "valid_through": "2026-12-10",
       "notes": "Seattle store only."
+    },
+    {
+      "store": "99-ranch",
+      "item": "BF Lava Cake (cream puff cake)",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": 5.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Clementines (Cuties), 3 lb bag",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.33,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Dec 4 to 10. Also on the Perishables page"
+    },
+    {
+      "store": "99-ranch",
+      "item": "WP Imitation Crab Meat Kanikama, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12,
+      "quantity": 3,
+      "unit": "pack",
+      "pack": {
+        "size": 1.1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.64,
+        "per": "lb"
+      },
+      "regular_price": 26.97,
+      "percent_off": 56,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Dec 4 to 10. Regular $8.99 a pack. Also on the Perishables page"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Premium Lamb Shoulder Roll, frozen",
+      "item_key": null,
+      "category": "meat",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": 18.99,
+      "percent_off": 32,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Dec 4 to 10. Also on the Perishables page"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Honey Tangerines",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-06",
+      "notes": "Weekend Special, Dec 4 to 6 only"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Four Colors Honey Pomelo Gift Box",
+      "item_key": "pomelo",
+      "category": "produce",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.3,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-06",
+      "notes": "Weekend Special, Dec 4 to 6 only"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Watercress",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 1.59,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.59,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-06",
+      "notes": "Weekend Special, Dec 4 to 6 only"
+    },
+    {
+      "store": "99-ranch",
+      "item": "White Long Bean",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-06",
+      "notes": "Weekend Special, Dec 4 to 6 only"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Pork Belly, previously frozen",
+      "item_key": "pork-belly",
+      "category": "meat",
+      "price": 3.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-06",
+      "notes": "Weekend Special, Dec 4 to 6 only"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Yu Choy Sum",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 1.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Small Bok Choy Mui",
+      "item_key": "bok-choy",
+      "category": "produce",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Bean Sprout",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 0.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Fresh Black Fungus (wood ear)",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.51,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Napa",
+      "item_key": "cabbage-napa",
+      "category": "produce",
+      "price": 0.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Sweet Potato",
+      "item_key": "sweet-potatoes",
+      "category": "produce",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Black Seedless Grapes",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Sand Pear (China)",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 1.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Cosmic Crisp Apple",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 1.39,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.39,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "POM Wonderful Pomegranate",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "EZ Coco Young Coconut with Straw",
+      "item_key": "coconut",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10. Case of 9 for $12.99"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Beef Finger Meat, frozen",
+      "item_key": null,
+      "category": "meat",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 9.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Pork Butt, boneless",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Quail, frozen, 6 pc",
+      "item_key": null,
+      "category": "meat",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.67,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Fresh Salmon Steak",
+      "item_key": "salmon-other",
+      "category": "seafood",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 9.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Fresh White Perch",
+      "item_key": null,
+      "category": "seafood",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Fresh Golden Snapper (New Zealand)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Tilapia, gutted and scaled, previously frozen",
+      "item_key": "tilapia",
+      "category": "seafood",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10. 750 g and up"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Boneless Crisp Tilapia Fish Fillets, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 200,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 11.32,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Squid Illex, previously frozen",
+      "item_key": "squid",
+      "category": "seafood",
+      "price": 4.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10. 600 g and up"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Headless Jumbo White Shrimp 16/20, previously frozen",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Headless White Shrimp IQF 31/35, frozen",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 6.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Perishables, Dec 4 to 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Synear Mini Pork Soup Dumplings",
+      "item_key": null,
+      "category": "frozen",
+      "price": 9,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 300,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 6.8,
+        "per": "lb"
+      },
+      "regular_price": 13.98,
+      "percent_off": 36,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10. Regular $6.99 each"
+    },
+    {
+      "store": "99-ranch",
+      "item": "SKK Sanukiya Udon",
+      "item_key": "udon",
+      "category": "frozen",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 44,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.63,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 36,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Jasmine Rice, 25 lb",
+      "item_key": "rice-jasmine",
+      "category": "pantry",
+      "price": 24.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": 29.99,
+      "percent_off": 18,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Dried Noodles",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 35.27,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.59,
+        "per": "lb"
+      },
+      "regular_price": 11.38,
+      "percent_off": 38,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10. Regular $5.69 each. Must buy 2, mix and match"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Kingsford's Corn Starch",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.5,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": 7.38,
+      "percent_off": 39,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10. Regular $3.69 each"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Kadoya Sesame Oil, tin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 19.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 56,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.71,
+        "per": "lb"
+      },
+      "regular_price": 26.99,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Kimbo Pork Sung",
+      "item_key": null,
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 11.55,
+        "per": "lb"
+      },
+      "regular_price": 18.49,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Unbeatable Deals, Nov 27 to Dec 10. Pork floss"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Luncheon Loaf, chicken and pork",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Braised Eel, original or roasted with black bean sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.18,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Rice Bran Oil",
+      "item_key": "cooking-oil",
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.8,
+        "unit": "l"
+      },
+      "unit_price": {
+        "value": 3.88,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Chicken Broth, original or no MSG",
+      "item_key": null,
+      "category": "pantry",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 0.94,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Three Crabs Fish Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 23.06,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 14.65,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "LKK Chicken Powder Bouillon",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "E-Fa Black Pearl (boba)",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "LKK Premium Chicken Powder Bouillon (no MSG)",
+      "item_key": null,
+      "category": "pantry",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 35,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Roasted Eel with Spicy Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.89,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.64,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Black Fungus",
+      "item_key": null,
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 37.31,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Organic Dried Mushroom, 2-3 cm or 3-4 cm",
+      "item_key": null,
+      "category": "pantry",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 19.18,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Pagoda Lungkow Bean Thread, 8 x 1.7 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.34,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Qiao We Dried Noodle, Wu Longman / Bean Tyan / Yih Men / Wu Tao-Shiao",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 500,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.71,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10. 480 g or 500 g"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Dry Noodle, wide / med / thin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 63.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.38,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Tomo Pickled Vegetables, chili bamboo shoot / pickled cucumber / pickled lettuce / crispy chili bamboo shoot / mini pick",
+      "item_key": "bamboo-shoots",
+      "category": "pantry",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 350,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10. 350 g or 385 g jars"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Wu-Mu Chow Mein",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.72,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Wu-Mu China Noodle, Fuzhou / Beijing / Lanzhou / Shandong / Shanxi",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.72,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Long Grain Sweet Rice, 10 lb",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Longkou Vermicelli",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.63,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.44,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Dried Beancurd Stick",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.99,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Organic Soybean",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Organic Adzuki Bean",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Mizkan Mirin Sweet Cooking Seasoning",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.32,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Mizuho Pure Sesame Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 56,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.85,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Little Sheep Hot Pot Soup Base Series",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8.47,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10. Selected sizes, 130 g to 235 g"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Brown Rice, 15 lb",
+      "item_key": null,
+      "category": "pantry",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Liubiju Chinese Gingili Paste",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 300,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 7.54,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "LKK Chili Garlic Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.91,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Organic Soy Sauce, original or light sodium",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 8.93,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Organic Vinegar",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.72,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Jasmine Rice, 50 lb",
+      "item_key": "rice-jasmine",
+      "category": "pantry",
+      "price": 45.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 50,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.92,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Chin-Chi Hsinchu Rice Stick, thin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.62,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Dried Mushroom, 4-5 cm",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.37,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dry Grocery, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Organic Roasted Chestnuts, peeled",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10.58,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.55,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Snack page, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Maeda Shiki Matcha Green Tea Powder",
+      "item_key": null,
+      "category": "pantry",
+      "price": 17.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 283.04,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Snack page, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Duck Eggs, cooked salted or preserved, 6 pc",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 0.5,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 5.98,
+        "per": "dozen"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Glutinous Rice Shumai with Salted Yolk",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10.58,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Paper-Thin Wrap Shumai with Yolk",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8.47,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.59,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Fried Shredded Radish Cake",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.93,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.3,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10",
+      "vegetarian": false
+    },
+    {
+      "store": "99-ranch",
+      "item": "99 Ranch Handmade Scallion Roll",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.93,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.3,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Mizuho Thin Noodles",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.81,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Frozen Soy Bean, peeled or unpeeled",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 397,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.84,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10. 397 g or 454 g"
+    },
+    {
+      "store": "99-ranch",
+      "item": "PMO Topokki, mozzarella cheese / spicy / rose",
+      "item_key": null,
+      "category": "other",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.67,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Do-Do Frozen Fish Ball",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Shimonita Konnyaku, black or white",
+      "item_key": null,
+      "category": "other",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9.17,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Shimonita Shirataki, white or black",
+      "item_key": null,
+      "category": "other",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.34,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "JB Konjac Yam Cake, black or white",
+      "item_key": null,
+      "category": "other",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "JB Napa Kimchi",
+      "item_key": null,
+      "category": "other",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.64,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.16,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Beijing Yogurt, original or roasted",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.8,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 12.96,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Kimbo Frozen Fried Taro",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Asian Taste Sweet Glutinous Rice (fermented)",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 900,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.01,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Havista Noodles, Wife's Noodle / Shanxi Planed / Lanzhou Noodle / Yangchun Noodle",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 38.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Sansui Tofu, multi use / silken / firm / soft",
+      "item_key": "tofu",
+      "category": "other",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "ZWZJ Lobster Flavoured Ball / Fish Tofu / Imitation Squid Roll / Teamboat Choice",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Great Wall Meat Balls, beef / beef tendon / pork",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.26,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Golden Happiness Chinese Long Donut",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Ho Pu Yuan Frozen Green Onion Pancake Dough, regular or thick",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.17,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Xiu Frozen Boiled Sweet Corn, yellow or multicolor",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 22.2,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.15,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Soupy Pork Bun",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 240,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 7.54,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Dairy and Frozen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Marinated Pork Feet",
+      "item_key": null,
+      "category": "meat",
+      "price": 7.59,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.59,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Asian Gourmet Kitchen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Steamed Pork and Vegetable Bun, 4 pc",
+      "item_key": null,
+      "category": "bakery",
+      "price": 6.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.57,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Asian Gourmet Kitchen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Fried Tofu Squares",
+      "item_key": "fried-tofu",
+      "category": "other",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Asian Gourmet Kitchen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Braised Gluten, Kao Fu",
+      "item_key": null,
+      "category": "other",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 8.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Asian Gourmet Kitchen, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "BF Long Cake, Strawberry Mousse",
+      "item_key": null,
+      "category": "bakery",
+      "price": 20,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 20,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "BF Bakery and Cafe, Nov 27 to Dec 10"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Hot Pot Seafood Kit",
+      "item_key": null,
+      "category": "seafood",
+      "price": 29.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 29.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Hot pot kits page. Mix and match; no size or dates printed"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Hot Pot Meat Kit",
+      "item_key": null,
+      "category": "meat",
+      "price": 19.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 19.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Hot pot kits page. Mix and match; no size or dates printed"
+    },
+    {
+      "store": "99-ranch",
+      "item": "Hot Pot Veggie Kit",
+      "item_key": null,
+      "category": "produce",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 12.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Hot pot kits page. Mix and match; vegetables, mushrooms and tofu, no size or dates printed"
     }
   ]
 }

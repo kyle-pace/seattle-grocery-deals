@@ -784,7 +784,7 @@
       "how_to_read": [
         "Rendered with JavaScript. Choose the Kent store, open its weekly ad, and read the rendered page.",
         "Confirm on the first read whether regular prices are printed, and update prints_regular_prices if they are.",
-        "The Kent store's ad is server-rendered: fetch https://www.99ranch.com/stores/promotions/1791 with curl and read storeActivities from the __NEXT_DATA__ JSON. Each entry is a dated ad image on img.awsprod.99ranch.com. No browser needed."
+        "The Kent store's ad is server-rendered: fetch https://www.99ranch.com/stores/promotions/1791 with curl and read storeActivities from the __NEXT_DATA__ JSON. Each entry is a dated ad image on img.awsprod.99ranch.com. No browser needed. Send a user-agent (the watcher's works): plain curl got a 404 page on 2026-12-04."
       ],
       "watch": {
         "url": "https://www.99ranch.com/stores/promotions/1791",
