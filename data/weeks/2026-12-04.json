@@ -1,0 +1,6930 @@
+{
+  "week": "2026-12-04",
+  "flyers": [
+    {
+      "store": "lams",
+      "status": "full",
+      "valid_from": "2026-12-04",
+      "valid_through": "2026-12-10",
+      "links": [
+        {
+          "label": "Weekly Sale both stores",
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/1854862116438941.jpg"
+        },
+        {
+          "label": "Tukwila Filipino Sale",
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2025/04/930213458_1854863019772184_2033458362774958137_n.jpg"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://lamsseafood.com/specials"
+        }
+      ]
+    },
+    {
+      "store": "uwajimaya",
+      "status": "full",
+      "valid_from": "2026-12-02",
+      "valid_through": "2026-12-08",
+      "links": [
+        {
+          "label": "Weekly ad (PDF)",
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.02.26.pdf"
+        },
+        {
+          "label": "Page 1",
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-2.jpg"
+        },
+        {
+          "label": "Page 2",
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-22.jpg"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://www.uwajimaya.com/weekly-specials/"
+        }
+      ]
+    },
+    {
+      "store": "central-coop",
+      "status": "full",
+      "valid_from": "2026-12-02",
+      "valid_through": "2026-12-15",
+      "links": [
+        {
+          "label": "Co+op Deals Dec 2 to 15 PDF",
+          "url": "https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_A.pdf"
+        },
+        {
+          "label": "Fresh deals",
+          "url": "https://www.centralcoop.coop/freshdeals"
+        }
+      ]
+    },
+    {
+      "store": "smith-brothers",
+      "status": "full",
+      "valid_from": "2026-11-28",
+      "valid_through": "2026-12-11",
+      "links": [
+        {
+          "label": "On special",
+          "url": "https://www.smithbrothersfarms.com/on-special"
+        }
+      ]
+    },
+    {
+      "store": "met-market",
+      "status": "full",
+      "valid_from": "2026-12-02",
+      "valid_through": "2026-12-08",
+      "links": [
+        {
+          "label": "Page 1",
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-1.webp"
+        },
+        {
+          "label": "Page 2",
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-2.webp"
+        },
+        {
+          "label": "Page 3",
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-3.webp"
+        },
+        {
+          "label": "Page 4",
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-4.webp"
+        },
+        {
+          "label": "Page 5",
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-5.webp"
+        },
+        {
+          "label": "Page 6",
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-6.webp"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://save.metropolitan-market.com/weekly-grocery-ads-coupons/"
+        }
+      ]
+    },
+    {
+      "store": "red-apple",
+      "status": "stale",
+      "valid_from": "2026-11-18",
+      "valid_through": "2026-11-26",
+      "links": [
+        {
+          "label": "Page 1",
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-11/client-4821/catalogue-16068120/Hilltop_Red_Apple_Market_final_PP_001.jpeg"
+        },
+        {
+          "label": "Page 2",
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-11/client-4821/catalogue-16068120/Hilltop_Red_Apple_Market_final_PP_002.jpeg"
+        },
+        {
+          "label": "Page 3",
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-11/client-4821/catalogue-16068120/Hilltop_Red_Apple_Market_final_PP_003.jpeg"
+        },
+        {
+          "label": "Page 4",
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-11/client-4821/catalogue-16068120/Hilltop_Red_Apple_Market_final_PP_004.jpeg"
+        },
+        {
+          "label": "Catalogue home",
+          "url": "https://app.redpepper.digital/a10/publications/home/4821"
+        }
+      ],
+      "note": "The flyer that ended 2026-11-26 is the latest one read; waiting for the next one."
+    },
+    {
+      "store": "hmart",
+      "status": "full",
+      "valid_from": "2026-12-04",
+      "valid_through": "2026-12-10",
+      "links": [
+        {
+          "label": "WA weekly flyer, English",
+          "url": "https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796338510394-6CS2JHTW8LD0V8N268PX/120426+WA+HMart+Weekly_eng.jpg"
+        },
+        {
+          "label": "WA weekly flyer, Korean",
+          "url": "https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796338500149-YZPX5A9QUBH2EDWWF723/120426+WA+HMart+Weekly.jpg"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://www.hmartus.com/weekly-sale-wa"
+        }
+      ]
+    },
+    {
+      "store": "tnt",
+      "status": "stale",
+      "valid_from": "2026-11-27",
+      "valid_through": "2026-12-03",
+      "links": [
+        {
+          "label": "Page 1",
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p1_112726_2.jpg"
+        },
+        {
+          "label": "Page 2",
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p2_112726_2.jpg"
+        },
+        {
+          "label": "Page 3",
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p3_112726_2.jpg"
+        },
+        {
+          "label": "Rewards member page",
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/r/e/reward-washington-_member_poster_112726_2.jpg"
+        },
+        {
+          "label": "Filipino and Vietnamese page",
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-fnv-weekly-flyer_112726_2.jpg"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://www.tntsupermarket.us/eng/store-flyer"
+        }
+      ],
+      "note": "The flyer that ended 2026-12-03 is the latest one read; waiting for the next one."
+    },
+    {
+      "store": "99-ranch",
+      "status": "stale",
+      "valid_from": "2026-11-27",
+      "valid_through": "2026-12-03",
+      "links": [
+        {
+          "label": "Page 1 Unbeatable Deals",
+          "url": "https://img.awsprod.99ranch.com/81abcca17f0d4e5e9c060d5fdfad3956.jpeg"
+        },
+        {
+          "label": "Page 2 Weekend Special",
+          "url": "https://img.awsprod.99ranch.com/b24955edd3a848389d74408fa64a4de8.jpeg"
+        },
+        {
+          "label": "Page 3 Perishables",
+          "url": "https://img.awsprod.99ranch.com/ab8f74b12bf6454a97e14aa17b788552.jpeg"
+        },
+        {
+          "label": "Page 4 Dry Grocery",
+          "url": "https://img.awsprod.99ranch.com/cf343dea8fa84a2e8cb48831c215d786.jpeg"
+        },
+        {
+          "label": "Page 5 Beverage and Snack",
+          "url": "https://img.awsprod.99ranch.com/878c18acfd654b96a899ee75983dcb18.jpeg"
+        },
+        {
+          "label": "Page 6 Dairy and Frozen",
+          "url": "https://img.awsprod.99ranch.com/993c284ee5ef4a2eace96771ce44e41f.jpeg"
+        },
+        {
+          "label": "Page 7 Houseware, Asian Gourmet Kitchen",
+          "url": "https://img.awsprod.99ranch.com/4981f18f152846e2a4b3773bb9d34963.jpeg"
+        },
+        {
+          "label": "Page 8 Ready Set Slurp",
+          "url": "https://img.awsprod.99ranch.com/6daa7905dc6247e49cd885895f91376a.jpeg"
+        },
+        {
+          "label": "Page 9 Gift card offer",
+          "url": "https://img.awsprod.99ranch.com/9a05ab6138c345fe8c9240e5a0bf9101.jpeg"
+        },
+        {
+          "label": "Page 10 Hot pot kits",
+          "url": "https://img.awsprod.99ranch.com/a667de0dcd8640afaf488a0ccceceafd.jpeg"
+        },
+        {
+          "label": "Page 11 Peanuts and broad beans",
+          "url": "https://img.awsprod.99ranch.com/e126c0e927ea4dc2b5305efe277c56ca.jpeg"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://www.99ranch.com/stores/promotions/1791"
+        }
+      ],
+      "note": "The flyer that ended 2026-12-03 is the latest one read; waiting for the next one."
+    },
+    {
+      "store": "viet-wah",
+      "status": "full",
+      "valid_from": "2026-12-04",
+      "valid_through": "2026-12-10",
+      "links": [
+        {
+          "label": "Ad image",
+          "url": "https://static.wixstatic.com/media/d268df_20c4afca2ea845a29646480bf1caa9e8~mv2.jpg"
+        },
+        {
+          "label": "Weekly ad post, Dec 4 to 10",
+          "url": "https://www.vietwah.com/single-post/weekly-ad-dec-4-10-2026"
+        }
+      ]
+    },
+    {
+      "store": "seafood-city",
+      "status": "stale",
+      "valid_from": "2026-11-26",
+      "valid_through": "2026-12-02",
+      "links": [
+        {
+          "label": "Seattle weekly ad poster",
+          "url": "https://cdn.localexpress.io/img/JyeicWbpavIiO2Ln1Wl2clRw9lbnLldWYFcrt25mdtQNZ3Sqav4mQ2Zh1WBnauU=0nIn.jpg"
+        },
+        {
+          "label": "Seattle weekly ad page",
+          "url": "https://seafoodcity.com/seattle"
+        }
+      ],
+      "note": "The flyer that ended 2026-12-02 is the latest one read; waiting for the next one."
+    },
+    {
+      "store": "asian-family-market",
+      "status": "full",
+      "valid_from": "2026-12-04",
+      "valid_through": "2026-12-10",
+      "links": [
+        {
+          "label": "Page 1",
+          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/2298206dc291472532663a846fe76cf1_WA__124_124.png"
+        },
+        {
+          "label": "Page 2",
+          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/b46237289fe5a3f91b54f13856d9d29d_WA__1127_129.png"
+        },
+        {
+          "label": "Page 3",
+          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/6d73202c13a66816b65352e519398f3b_Bellevue1127_21.png"
+        }
+      ]
+    },
+    {
+      "store": "pcc",
+      "status": "stale",
+      "valid_from": "2026-11-11",
+      "valid_through": "2026-12-01",
+      "links": [
+        {
+          "label": "Weekly flyer",
+          "url": "https://prd-dxpro-us-east-1-s3-public-cdn.mercatus.com/assetsv2/HOME_PCC/Weekly%20Ads/2026%20Q4/2026102315572731_FLYER_WKS_111126_v3_a23090b2-35fc-4c07-ac79-aa77a9c57fbc.jpg"
+        },
+        {
+          "label": "Flyer page",
+          "url": "https://www.pccmarkets.com/weeklyad/flyerview"
+        }
+      ],
+      "note": "The flyer that ended 2026-12-01 is the latest one read; waiting for the next one."
+    }
+  ],
+  "items": [
+    {
+      "store": "smith-brothers",
+      "item": "Stiebrs Farms 18 Pack Cage Free Large White Eggs",
+      "item_key": "eggs",
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "dozen"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Stiebrs Farms Cage Free Large Brown Eggs",
+      "item_key": "eggs",
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "dozen"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Wilcox Family Farms Cage Free Liquid Egg Whites",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Wilcox Family Farms Organic Hard-Boiled Eggs",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 1.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.75,
+        "per": "each"
+      },
+      "regular_price": 1.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Brussels Sprouts",
+      "item_key": null,
+      "category": "produce",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.5,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Broccoli",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 2,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Earthbound Farm Organic Broccoli Slaw",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Crimini Mushrooms",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Crimini Mushrooms Sliced",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Baby Cucumbers",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.65,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Butter Lettuce",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.49,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Oranges",
+      "item_key": null,
+      "category": "produce",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.66,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Bosc Pears",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.5,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Bartlett Pears",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.75,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Granny Smith Apples",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Pomegranate",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.49,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Pomegranate Arils",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 19.96,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Mary's Medium Organic Frozen Turkey, 14-16 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 95.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 95.99,
+        "per": "each"
+      },
+      "regular_price": 115.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Medium Antibiotic Free Frozen Turkey, 14-16 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 62.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 62.99,
+        "per": "each"
+      },
+      "regular_price": 74.99,
+      "percent_off": 16,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Large All-Natural Frozen Turkey, 18-20 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 59.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 59.99,
+        "per": "each"
+      },
+      "regular_price": 69.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Medium All-Natural Frozen Turkey, 14-16 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 49.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 49.99,
+        "per": "each"
+      },
+      "regular_price": 59.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Small All-Natural Frozen Turkey, 10-12 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 39.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 39.99,
+        "per": "each"
+      },
+      "regular_price": 49.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Barbacoa Beef with Sauce",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.92,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Carnitas Slow Cooked Pork",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.92,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Carso’s Pasta Co. Butternut Squash Ravioli",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.65,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Carso’s Pasta Co. Ravioli, Smoked Gouda Chicken / Five Cheese / Pumpkin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.65,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Delices Petits Mini Cakes, Vanilla Bean Snowman / Chocolate Peppermint Tree",
+      "item_key": null,
+      "category": "bakery",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 3.25,
+        "per": "each"
+      },
+      "regular_price": 13.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Pumpkin Brioche Twist",
+      "item_key": null,
+      "category": "bakery",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Pumpkin Brioche Rolls",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.25,
+        "per": "each"
+      },
+      "regular_price": 6.99,
+      "percent_off": 29,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Cinnamon Brioche Tree",
+      "item_key": null,
+      "category": "bakery",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 19.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.84,
+        "per": "lb"
+      },
+      "regular_price": 12.99,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Sliced Cranberry Orange Brioche Loaf",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.26,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Chocolate Hazelnut Mini Beignets",
+      "item_key": null,
+      "category": "bakery",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.05,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.67,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Beecher’s Yule Käse Flagship Reserve Cheddar Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 31.98,
+        "per": "lb"
+      },
+      "regular_price": 16.99,
+      "percent_off": 6,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Marin French Cheese Co. Triple Creme Brie Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 27.98,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Marin French Cheese Co. Brie En Croute Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9.4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 32.32,
+        "per": "lb"
+      },
+      "regular_price": 20.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Jasper Hill Farm Vault NO. 5 Cave Aged Cheddar",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.13,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook Medium Cheddar Cheese Loaf",
+      "item_key": "cheese-cheddar",
+      "category": "dairy-eggs",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook Cheddar Cheese, Medium / Extra Sharp",
+      "item_key": "cheese-cheddar",
+      "category": "dairy-eggs",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.99,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook Thick Cut Mozzarella Shredded / Cheddar Jack Shredded Cheese",
+      "item_key": "cheese-other",
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Divina Spread, Fig / Sour Cherry",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.2,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "De Casa Flour Tortillas 10\" Burrito Size",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.45,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "De Casa Flour Tortillas 8\" Fajita & Taco Size",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.4,
+        "per": "each"
+      },
+      "regular_price": 4.49,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "De Casa Flour Tortillas 6\" Snack Size",
+      "item_key": null,
+      "category": "bakery",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.3,
+        "per": "each"
+      },
+      "regular_price": 3.49,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "De Casa Organic Yellow Corn Tortillas",
+      "item_key": null,
+      "category": "bakery",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.78,
+        "per": "lb"
+      },
+      "regular_price": 3.49,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Scone Mix, Cranberry Orange / Blueberry",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Maple Cinnamon Scone Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Original Fair Scone Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.32,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Snoqualmie Falls Lodge Pancake & Waffle Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.66,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Fair Raspberry Jam",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.65,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Nancy’s Organic Cream Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.98,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tony’s Organic Coffee, selected varieties",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.32,
+        "per": "lb"
+      },
+      "regular_price": 17.99,
+      "percent_off": 28,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tony’s Organic Decaf Cafe Carmelita Ground Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.65,
+        "per": "lb"
+      },
+      "regular_price": 18.99,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Smith Brothers Dark Roast Coffee, Whole Bean / Ground",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.32,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Califia Holiday Nog Almond Milk",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 48,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 4.92,
+        "per": "l"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Chobani Peppermint Mocha Coffee Creamer",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 11.26,
+        "per": "l"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Califia Peppermint Bark Almond Creamer",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.4,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 7.97,
+        "per": "l"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Nancy’s Organic Whole Milk Plain Yogurt",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.5,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Nancy’s Organic Grass Fed Whole Milk Vanilla Yogurt",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.66,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Chobani Greek Yogurt Drink, Mixed Berry / Strawberry Banana / Mango",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 15.89,
+        "per": "l"
+      },
+      "regular_price": 3.59,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2026-12-11",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Oden Set Small, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15.27,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.37,
+        "per": "lb"
+      },
+      "regular_price": 9.49,
+      "percent_off": 16,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Assorted fish cakes. Save $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Daikon",
+      "item_key": "daikon",
+      "category": "produce",
+      "price": 0.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save up to 60¢/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Wilcox Cage-Free Large White Eggs",
+      "item_key": "eggs",
+      "category": "dairy-eggs",
+      "price": 3.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 3.79,
+        "per": "dozen"
+      },
+      "regular_price": 3.99,
+      "percent_off": 5,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save 20¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Shimonita Konjac, noodle or cake, 9.17-14.1 oz",
+      "item_key": null,
+      "category": "other",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save up to $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Honey Tangerines",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save up to $1.50/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Hachiya Persimmon",
+      "item_key": "persimmons",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save up to $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "White Prawns, 16/20 count, peeled and deveined, tail on",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 9.99,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $1.00/lb. 2 lb bag also $19.99"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Bluefin Tuna Sashimi Block",
+      "item_key": null,
+      "category": "seafood",
+      "price": 44.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 44.99,
+        "per": "lb"
+      },
+      "regular_price": 49.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $5.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Heritage Berkshire Kurobuta Ground Pork",
+      "item_key": "pork-ground",
+      "category": "meat",
+      "price": 4.59,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.59,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 23,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $1.40/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Painted Hills Tri Tip Steak, USDA Choice",
+      "item_key": "beef-steak",
+      "category": "meat",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $7.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Mary's Free Range Whole Chicken",
+      "item_key": "chicken-whole",
+      "category": "meat",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $1.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Daisho Hot Pot Soup Base, 1.65 lb",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.99,
+        "per": "each"
+      },
+      "regular_price": 4.59,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Assorted. Save $1.60"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Akita Otome Rice",
+      "item_key": "rice-short-grain",
+      "category": "pantry",
+      "price": 26.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": 33.99,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $7.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Hikari Miso Soup, 8 pc",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.49,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Assorted. Save $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "House Foods Organic Tofu, 12-14 oz",
+      "item_key": "tofu",
+      "category": "other",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.49,
+        "per": "each"
+      },
+      "regular_price": 3.19,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Soft, medium firm, firm or extra firm. Save 70¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Maruchan Yakisoba Noodles, frozen, 3 pc",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.99,
+        "per": "each"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Shio salt, curry or original. Save $1.00",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Huy Fong Sriracha",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 28,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.28,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $2.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Huy Fong Chili Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Assorted. Save up to $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Yamasa Sukiyaki Senka Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.92,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $1.70"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "O'Tasty BBQ Pork Bun, frozen, 8 pc",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": 7.39,
+      "percent_off": 19,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $1.40"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Nature's Soy Soymilk",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 0.5,
+        "unit": "gal"
+      },
+      "unit_price": {
+        "value": 2.11,
+        "per": "l"
+      },
+      "regular_price": 5.29,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Assorted. Save $1.30"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Boneless Pork Top Loin Roast",
+      "item_key": "pork-loin",
+      "category": "meat",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "All-natural, no antibiotics or added hormones. Save up to $2.00/lb"
+    },
+    {
+      "store": "met-market",
+      "item": "Cosmic Crisp Apples, organic",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 50,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Local. Grown in Washington"
+    },
+    {
+      "store": "met-market",
+      "item": "Yukon Gold Potatoes, organic",
+      "item_key": "potatoes-red-yellow",
+      "category": "produce",
+      "price": 1.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.29,
+        "per": "lb"
+      },
+      "regular_price": 2.29,
+      "percent_off": 44,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Local. Grown in Washington"
+    },
+    {
+      "store": "met-market",
+      "item": "Vital Farms Pasture-Raised Brown Eggs",
+      "item_key": "eggs",
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "dozen"
+      },
+      "regular_price": 8.89,
+      "percent_off": 44,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Wild Wheat Bakery Boule",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Rosemary garlic, hazelnut or Swiss peasant. Local"
+    },
+    {
+      "store": "met-market",
+      "item": "Darigold Eggnog",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": 5.69,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Classic or old-fashioned. Local"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Wild Black Cod Fillet",
+      "item_key": "sablefish",
+      "category": "seafood",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 18.99,
+        "per": "lb"
+      },
+      "regular_price": 22.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Fresh, line-caught in Alaska"
+    },
+    {
+      "store": "met-market",
+      "item": "Graza Extra Virgin Olive Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.3,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.95,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save up to $4.50"
+    },
+    {
+      "store": "met-market",
+      "item": "Sun Luck Niko Niko Calrose Rice",
+      "item_key": "rice-medium-grain",
+      "category": "pantry",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 80,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": 13.59,
+      "percent_off": 34,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Artikaas Aged Zola Gouda",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 19.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 19.99,
+        "per": "lb"
+      },
+      "regular_price": 26.99,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Napoleon Olives",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties. Save up to $3.20"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Russian Tea Cakes",
+      "item_key": null,
+      "category": "bakery",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.98,
+        "per": "lb"
+      },
+      "regular_price": 11.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Boon Boona Coffee Whole Bean Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 21.32,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties. Local"
+    },
+    {
+      "store": "met-market",
+      "item": "Colossal Pomegranates",
+      "item_key": null,
+      "category": "produce",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.99,
+        "per": "each"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Grown in USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Boneless Pork Shoulder Roast",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 38,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Large Pink Grapefruit",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.49,
+        "per": "lb"
+      },
+      "regular_price": 1.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Grown in USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Bone-In Leg of Lamb",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 13.99,
+        "per": "lb"
+      },
+      "regular_price": 15.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "No antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Fresh Manila Clams",
+      "item_key": "clams",
+      "category": "seafood",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Organic Girl Big Butter Lettuce, organic",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Unseasoned Ground Pork",
+      "item_key": "pork-ground",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Prepared in-house by the Butcher Shop"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Cod Parmesan",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Ready-to-cook from the Fish Market"
+    },
+    {
+      "store": "met-market",
+      "item": "Desert Glory Cherub Tomatoes",
+      "item_key": "tomatoes",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.2,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Pork Shoulder for Stew",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market 26/30 White Prawn, peeled and deveined",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 12.99,
+        "per": "each"
+      },
+      "regular_price": 16.99,
+      "percent_off": 24,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Previously frozen. Farm-raised, product of India. Package size not printed"
+    },
+    {
+      "store": "met-market",
+      "item": "Hothouse Bell Peppers",
+      "item_key": null,
+      "category": "produce",
+      "price": 4,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2,
+        "per": "each"
+      },
+      "regular_price": 4.98,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save 98¢ on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Sliced White or Crimini Mushrooms",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6,
+        "per": "lb"
+      },
+      "regular_price": 7.98,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save $1.98 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Tony's Coffee Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.65,
+        "per": "lb"
+      },
+      "regular_price": 17.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties. Local"
+    },
+    {
+      "store": "met-market",
+      "item": "Terra Breads Granola",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.32,
+        "per": "lb"
+      },
+      "regular_price": 10.79,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Rustichella d'Abruzzo Pasta",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.45,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market 00 Pizza Dough Ball",
+      "item_key": null,
+      "category": "bakery",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Dietz & Watson Corned Beef or Pastrami",
+      "item_key": null,
+      "category": "meat",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 18.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 5,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Sliced to order"
+    },
+    {
+      "store": "met-market",
+      "item": "Mifroma Raclette Slices",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 29.69,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Franz Bread",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 6.59,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Cedar's Hommus, organic",
+      "item_key": null,
+      "category": "other",
+      "price": 7,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.6,
+        "per": "lb"
+      },
+      "regular_price": 9.58,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties. Save $2.58 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "UMYUM Plant-Based Butter or Cheese",
+      "item_key": null,
+      "category": "other",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.1,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.63,
+        "per": "lb"
+      },
+      "regular_price": 9.19,
+      "percent_off": 29,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Truly Grass-Fed Natural Creamy Butter",
+      "item_key": "butter",
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.98,
+        "per": "lb"
+      },
+      "regular_price": 6.79,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Hummus Goodness Hummus",
+      "item_key": null,
+      "category": "other",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": 5.49,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Southern Comfort Egg Nog",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": 5.79,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Original or spiced vanilla. Non-alcoholic"
+    },
+    {
+      "store": "met-market",
+      "item": "Beecher's Soup",
+      "item_key": null,
+      "category": "frozen",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 12.99,
+      "percent_off": 23,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Selected varieties. Local"
+    },
+    {
+      "store": "met-market",
+      "item": "Field Roast Plant-Based Holiday Roast",
+      "item_key": null,
+      "category": "other",
+      "price": 19.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.99,
+        "per": "lb"
+      },
+      "regular_price": 22.49,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Dufour Puff Pastry or Pie Shells",
+      "item_key": null,
+      "category": "frozen",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Save up to $5.50"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Acorn Squash",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": 2.49,
+      "percent_off": 32,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Hachiya Persimmons",
+      "item_key": "persimmons",
+      "category": "produce",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Zucchini",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.49,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Opal Apples",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.49,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Clementines",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.49,
+        "per": "lb"
+      },
+      "regular_price": 4.49,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Bartlett Pears",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": 2.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Persian Cucumbers",
+      "item_key": "cucumbers",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.49,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Baby Broccoli",
+      "item_key": null,
+      "category": "produce",
+      "price": 5,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.5,
+        "per": "each"
+      },
+      "regular_price": 7.98,
+      "percent_off": 37,
+      "member_price": false,
+      "valid_through": "2026-12-08",
+      "notes": "Weekly Produce Sale, valid at both stores; regular $3.99 each"
+    },
+    {
+      "store": "central-coop",
+      "item": "Applegate Pork Bacon",
+      "item_key": "bacon",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 11.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Nancy's Organic Cream Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.38,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Bonne Maman Fruit Curd or Preserves, 12.7-13 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Miss Jones Baking Co. Organic Frosting",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.29,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.06,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 2, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Bob's Red Mill Organic Flour",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.39,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.08,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 2, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Wholesome Organic Molasses",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 10.55,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Navitas Organics Unsweetened Cacao Powder",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 19.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Pamela's Gluten-free Pancake & Baking Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Simply Organic Ground Cinnamon",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.45,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 32.59,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Silk Plant-based Creamer",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 4.22,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Toby's Dressing & Dip",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.32,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Meyenberg Goat Milk Butter",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Valley Pasture-raised Ghee",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 15.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Fage Greek Yogurt",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Alexia Frozen Potatoes, 15-19 oz",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Udi's Gluten-free Hamburger Buns, 10.4-10.8 oz",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Smart Chicken Boneless & Skinless Breasts",
+      "item_key": "chicken-breast-boneless",
+      "category": "meat",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Thousand Hills 90/10 Grass-fed Ground Beef",
+      "item_key": "beef-ground",
+      "category": "meat",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Hot Cocoa Mix or Baking Chips, 10-12 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 7.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Teas",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.2,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Coffee, 10-12 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 12.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic India Tulsi Tea",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.26,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Bob's Red Mill Organic Gluten-free Rolled Oats, 28-32 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Pachamama Organic Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 20.78,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Tazo Tea, 15-20 ct",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.49,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Coffee, bulk",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 13.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Field Day Organic Original Applesauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.86,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 7; everyday low price, Co+op Basics; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Joolies Organic Medjool Dates, 9-12 oz",
+      "item_key": null,
+      "category": "produce",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 7, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Muir Glen Organic Tomatoes, 14.5-15 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Field Day Classic Unsweetened Coconut Milk",
+      "item_key": "coconut-milk",
+      "category": "pantry",
+      "price": 2.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13.5,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 6.99,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; everyday low price, Co+op Basics; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Maranatha Organic Peanut Butter",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Dr. Bronner's Organic Whole Kernel Virgin Coconut Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 30,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 16.9,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Spectrum Organic Extra Virgin Olive Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.4,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 22.62,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Rolled Oats, bulk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Light Brown Sugar, bulk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.19,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.19,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Walnut Halves & Pieces, bulk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Field Day Organic Beans",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; everyday low price, Co+op Basics; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Pacific Foods Organic Broth",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op",
+      "vegetarian": false
+    },
+    {
+      "store": "central-coop",
+      "item": "Woodstock Organic Olives, 8.4-8.5 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Fishwife Tinned Fish, 1.73-4.2 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Montebello Organic Pasta",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.39,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.39,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Patagonia Provisions Tinned Seafood",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4.2,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.82,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Rao's Pasta Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Kerrygold Pure Irish Butter",
+      "item_key": "butter",
+      "category": "dairy-eggs",
+      "price": 4.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.38,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 12, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "King Arthur Baking Company Flour",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 12; not all items carried by Central Co-op"
+    },
+    {
+      "store": "lams",
+      "item": "Savoy Coconut Cream, large",
+      "item_key": "coconut-milk",
+      "category": "pantry",
+      "price": 2.89,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.6,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Knorr Chicken Bouillon Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.31,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LKK Panda Oyster Sauce",
+      "item_key": "oyster-sauce",
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Cock Tapioca Starch",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.09,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "PT Ground Fish Sauce, large",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 30,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Dear Mam Fish Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.36,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.15,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "AK 26 Jasmine Rice, Cambodian",
+      "item_key": "rice-jasmine",
+      "category": "pantry",
+      "price": 21.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "VT Rice Starch",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.89,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.16,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Vina Condensed Cream, large",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.89,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 45.3,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "TN Gourmet Blend Coffee, ground",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 8.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.72,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "QH Pork Sausage (Nem Nuong)",
+      "item_key": null,
+      "category": "frozen",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "MF Beef Tendon/Meat Ball",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.44,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Straw Mushroom",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.7,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Steamed Flat Rice Dumplings with Shrimp",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15.87,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.05,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Fz Fish Ball",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Tung Ho",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Yu Choy Sum",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 2.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Kabocha",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 0.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Tangerine, Murcott",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Whole Durian, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Mushroom, King Oyster",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Tomato, Roma",
+      "item_key": "tomatoes",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Lemon Grass, by bunch",
+      "item_key": "lemongrass",
+      "category": "produce",
+      "price": 1.19,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.19,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per bunch. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Banana, Thai",
+      "item_key": "bananas",
+      "category": "produce",
+      "price": 1.19,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.19,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "26-30 White Shrimp Fz BR, headless shell on",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 8.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 5.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Frozen. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Whole Cuttlefish 1-2, cleaned",
+      "item_key": "cuttlefish",
+      "category": "seafood",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Manila Clam Live",
+      "item_key": "clams",
+      "category": "seafood",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Atlantic Salmon Fillet, fresh",
+      "item_key": "salmon-atlantic",
+      "category": "seafood",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Atlantic Salmon Steak, fresh",
+      "item_key": "salmon-atlantic",
+      "category": "seafood",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "16-20 HL White Shrimp, fresh",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "16-20 HL White Shrimp, 4 lb box, frozen",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 25.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 6.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Catfish Fresh",
+      "item_key": "catfish",
+      "category": "seafood",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Oysters Jar Fresh",
+      "item_key": "oysters",
+      "category": "seafood",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Oyster Live, large, 2 dozen bag",
+      "item_key": "oysters",
+      "category": "seafood",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 8.49,
+        "per": "dozen"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "OF Fz Baby Round Scad",
+      "item_key": null,
+      "category": "seafood",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Frozen. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Beef Omasum",
+      "item_key": "beef-omasum",
+      "category": "meat",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Beef Round Eye",
+      "item_key": "beef-round",
+      "category": "meat",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Beef Shank, bone-in",
+      "item_key": "beef-shank",
+      "category": "meat",
+      "price": 4.89,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.89,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pork Chop, bone-in",
+      "item_key": "pork-chops",
+      "category": "meat",
+      "price": 2.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pork Sparerib",
+      "item_key": "pork-spareribs",
+      "category": "meat",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chicken Breast, boneless",
+      "item_key": "chicken-breast-boneless",
+      "category": "meat",
+      "price": 2.89,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.89,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Duck, head on, feet on",
+      "item_key": null,
+      "category": "meat",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "hmart",
+      "item": "Emart PK Authentic Korean Soup, 3 types",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 450,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 4.52,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Kimchi soup with pork, ox bone soup with beef, seaweed soup with beef"
+    },
+    {
+      "store": "hmart",
+      "item": "Kidari Udon, 3 types",
+      "item_key": "udon",
+      "category": "frozen",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "568 g to 632 g depending on type",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Korean Shingo Pear, 5 ct box",
+      "item_key": null,
+      "category": "produce",
+      "price": 22.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 22.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only, sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Bluejay Satsuma Mandarin, 12 lb box",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 25.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.17,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only, sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Fuji Apple",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 1.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Hami Melon",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Mighties Red Kiwi",
+      "item_key": null,
+      "category": "produce",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 5.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Pomegranate",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Sweet Potato",
+      "item_key": "sweet-potatoes",
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Red/Green Leaf Lettuce",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Seafood Mushroom",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 150,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Italian Squash",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Gobo",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Pulmuone Extra Soft Soon Tofu",
+      "item_key": "tofu",
+      "category": "other",
+      "price": 1.28,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.28,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Beef Ribeye Shabu, USDA",
+      "item_key": null,
+      "category": "meat",
+      "price": 10.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 10.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Hot deal, Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Beef Flat Iron Steak, USDA",
+      "item_key": "beef-steak",
+      "category": "meat",
+      "price": 10.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 10.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Belly BBQ",
+      "item_key": "pork-belly-sliced",
+      "category": "meat",
+      "price": 6.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Spare Rib Roll",
+      "item_key": "pork-spareribs",
+      "category": "meat",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork CT Butt Shabu",
+      "item_key": null,
+      "category": "meat",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork CT Butt Sliced, fresh",
+      "item_key": null,
+      "category": "meat",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Stew",
+      "item_key": "pork-stew",
+      "category": "meat",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-07",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Camaron Beach Head On Shrimp 9/12",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 11.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Seatrust Half Dried Pollack Cut",
+      "item_key": null,
+      "category": "seafood",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.72,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Vici Smoked Salmon Trio Selections",
+      "item_key": null,
+      "category": "seafood",
+      "price": 14.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 29.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Frozen Pompano, Brazil",
+      "item_key": null,
+      "category": "seafood",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Stir Fried Spicy Fishcake",
+      "item_key": null,
+      "category": "seafood",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 250,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 7.22,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Deli"
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Fried Battered Pollock Fillet, 9 pcs",
+      "item_key": null,
+      "category": "seafood",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 225,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 14.07,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Deli, hot deal"
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Seasoned Hot Pepper Leaves",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.78,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 125,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.09,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Deli"
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Seasoned Bellflowers",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 110,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 12.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Deli"
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Rice Cake, black sesame",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 170,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.62,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Deli"
+    },
+    {
+      "store": "hmart",
+      "item": "Golden Farmland Calrose Rice",
+      "item_key": "rice-medium-grain",
+      "category": "pantry",
+      "price": 10.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong Baekseami Rice, brown and sweet brown",
+      "item_key": null,
+      "category": "pantry",
+      "price": 17.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.2,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Goldenara Thai Hom Mali Jasmine Rice",
+      "item_key": "rice-jasmine",
+      "category": "pantry",
+      "price": 19.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "CJ Cooked White Rice, 12 packs of 210 g",
+      "item_key": null,
+      "category": "pantry",
+      "price": 11.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2520,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.16,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Super saving, sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Dongwon Canned Tuna, 2 types, 4 cans of 150 g",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 600,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 5.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong 88 Topokki",
+      "item_key": null,
+      "category": "other",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.74,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.86,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Bibigo Rice Fried Dumplings",
+      "item_key": null,
+      "category": "frozen",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 793,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 4.56,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Bibigo Dumplings, 2 types",
+      "item_key": null,
+      "category": "frozen",
+      "price": 8.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 770,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Hansang Fried Seaweed Roll, 2 types",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 3.17,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Magnolia Lumpia, chicken or pork",
+      "item_key": null,
+      "category": "frozen",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 6.65,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "House Vermont Curry, 3 types",
+      "item_key": "curry-roux",
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8.11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.85,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Jinju Smoked Ham",
+      "item_key": "ham",
+      "category": "meat",
+      "price": 11.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 5.43,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Daerimsun Assorted Skewer Fishcake",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 294,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 3.83,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Ajinomoto Hondashi",
+      "item_key": null,
+      "category": "pantry",
+      "price": 18.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 8.63,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Sunggyung Roasted Seaweed",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 80,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 39.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Hansang Dried Seaweed",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 170,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 15.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Sungwoo Flounder Fillet",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 640,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 9.2,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Frozen"
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong Seafood Mix",
+      "item_key": null,
+      "category": "seafood",
+      "price": 16.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 5.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Frozen"
+    },
+    {
+      "store": "hmart",
+      "item": "Chungjungone Soybean Paste",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.8,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 1.62,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Hansang Perilla Seed Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 320,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 21.81,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong Boiled Sweet Corn, 3 pcs mix",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.54,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.61,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong Fresh Noodle, 4 types",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 1.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Ddeokbo Rice Cake / Sweet Rice, 3 types",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 450,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 8.04,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Samlip Cream Bun, 4 types",
+      "item_key": null,
+      "category": "bakery",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 135,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 8.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Maeil Soymilk, 2 types, 12 packs of 190 ml",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 8.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2280,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 3.94,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Sold by the box"
+    },
+    {
+      "store": "viet-wah",
+      "item": "Fresh White Perch, jumbo",
+      "item_key": null,
+      "category": "seafood",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Layang Scad, size 13-15",
+      "item_key": null,
+      "category": "seafood",
+      "price": 7.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.75,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per tray"
+    },
+    {
+      "store": "viet-wah",
+      "item": "Crab Meat",
+      "item_key": null,
+      "category": "seafood",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 15.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Grass Carp Fillet",
+      "item_key": null,
+      "category": "seafood",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.53,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per bag"
+    },
+    {
+      "store": "viet-wah",
+      "item": "White Shrimp HO 30-40",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Head on, per box"
+    },
+    {
+      "store": "viet-wah",
+      "item": "White Daikon",
+      "item_key": "daikon",
+      "category": "produce",
+      "price": 0.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Whole Kabocha Squash",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 0.89,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.89,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Green Leaf Lettuce",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Fz Ri 6 Durian",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Young Coconut, case",
+      "item_key": null,
+      "category": "produce",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 18.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per case"
+    },
+    {
+      "store": "viet-wah",
+      "item": "Vasifood Sriracha Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.64,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Smiling Fish Fried Mackerel Chili",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.89,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.89,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Canned"
+    },
+    {
+      "store": "viet-wah",
+      "item": "VietWah Fine Rice Vermicelli",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.39,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.19,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "VietWah Sea Salt",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.39,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.2,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "VietWah Rice Macaroni",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.85,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Chef's Choice Condensed Coconut Milk",
+      "item_key": "coconut-milk",
+      "category": "pantry",
+      "price": 2.59,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.25,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Kadoya Pure Sesame Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5.5,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 18.38,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Chef's Choice Passion Fruit Pulp",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.23,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Golden Koi's Dried Wonton Box",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.59,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.47,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Wang Fz Vege Spring Rolls",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Nguyen Hy Fz Vege Ground Curd Pork",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.59,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.59,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Vegetarian nem nuong"
+    },
+    {
+      "store": "viet-wah",
+      "item": "Chicken Drumsticks",
+      "item_key": "chicken-drumsticks",
+      "category": "meat",
+      "price": 0.89,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.89,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Pork Ham Roast",
+      "item_key": "pork-leg",
+      "category": "meat",
+      "price": 2.39,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.39,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Goat Shoulder",
+      "item_key": "goat",
+      "category": "meat",
+      "price": 4.89,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.89,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "viet-wah",
+      "item": "Beef Sirloin Tip Steak",
+      "item_key": "beef-sirloin",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Squash, Kabocha",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 0.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Bok Choy, Short Mui",
+      "item_key": "bok-choy",
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Green Onion",
+      "item_key": null,
+      "category": "produce",
+      "price": 1,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per bunch"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Yu Choy Sum",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Satsuma Mandarins with leaves, 3 lb",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 8.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Family Tree, per pack."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pepper, Tiger Skin (very spicy)",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Nagaimo, Iron Stick",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Mango, tree ripened",
+      "item_key": null,
+      "category": "produce",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pear, Qiu Yue",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Black Tiger Shrimp 8/12, head on",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 14.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 14.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Snakehead Fish Blossom",
+      "item_key": null,
+      "category": "seafood",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per pack."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Catfish",
+      "item_key": "catfish",
+      "category": "seafood",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Norwegian Mackerel",
+      "item_key": "mackerel",
+      "category": "seafood",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "White Pomfret",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Swai/Basa Fillets",
+      "item_key": "swai",
+      "category": "seafood",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Prime Short Rib, boneless, sliced for hot pot",
+      "item_key": null,
+      "category": "meat",
+      "price": 24.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 24.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Beef Banana Shank",
+      "item_key": "beef-shank",
+      "category": "meat",
+      "price": 8.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Long Kong Chicken, rooster/hen",
+      "item_key": null,
+      "category": "meat",
+      "price": 16.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 16.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "King's."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pork Butt, boneless",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pork Bellies, rind-on",
+      "item_key": "pork-belly",
+      "category": "meat",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Wagyu Brisket, hot pot slice",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 13.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "LKK Panda Oyster Flavored Sauce",
+      "item_key": "oyster-sauce",
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Wu-Mu Dry Noodle, wide/medium/thin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 48,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Kadoya Sesame Oil, pure",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.97,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Per bottle."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "LKK Seasoned Soy Sauce, 2 bottles of 16.9 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 33.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.41,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Price is for the 2 pack."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Kewpie Mayonnaise",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15.72,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.56,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "HH Braised Abalone, three cans gift set",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 9.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "YF Knife Sliced Noodles",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 600,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 5.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Little Farmer Organic Wuchang Rice",
+      "item_key": null,
+      "category": "pantry",
+      "price": 26.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 2.45,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-10",
+      "notes": "Seattle store only."
+    }
+  ]
+}
