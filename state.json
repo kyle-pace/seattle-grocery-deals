@@ -16,7 +16,7 @@
       "seen_at": "2026-12-02T18:08:48.777Z",
       "updated_at": "2026-12-03T19:56:42.486Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-05T02:02:53.231Z",
+      "error_at": "2026-12-05T10:32:34.554Z",
       "error_since": "2026-12-05T02:02:53.231Z"
     },
     "central-coop": {
@@ -96,41 +96,14 @@
   },
   "reports": {},
   "alerts": {
-    "overdue:red-apple:2026-11-26": {
-      "store": "red-apple",
-      "kind": "overdue",
-      "title": "Red Apple Markets: sale ended Nov 26, no new flyer read",
-      "body": "The sale on the site ended Nov 26 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
-      "since": "2026-11-27T23:41:43.270Z",
-      "notified_at": "2026-11-27T23:41:51.560Z",
-      "issue": 69
-    },
-    "overdue:pcc:2026-12-01": {
-      "store": "pcc",
-      "kind": "overdue",
-      "title": "PCC Community Markets: sale ended Dec 1, no new flyer read",
-      "body": "The sale on the site ended Dec 1 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
-      "since": "2026-12-02T18:08:48.777Z",
-      "notified_at": "2026-12-02T18:08:57.912Z",
-      "issue": 71
-    },
-    "overdue:seafood-city:2026-12-02": {
-      "store": "seafood-city",
-      "kind": "overdue",
-      "title": "Seafood City: sale ended Dec 2, no new flyer read",
-      "body": "The sale on the site ended Dec 2 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
-      "since": "2026-12-03T19:56:42.486Z",
-      "notified_at": "2026-12-03T19:56:50.881Z",
-      "issue": 73
-    },
-    "overdue:tnt:2026-12-03": {
-      "store": "tnt",
-      "kind": "overdue",
-      "title": "T&T Supermarket: sale ended Dec 3, no new flyer read",
-      "body": "The sale on the site ended Dec 3 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
-      "since": "2026-12-04T19:24:59.998Z",
-      "notified_at": "2026-12-04T19:25:08.129Z",
-      "issue": 74
+    "watch:uwajimaya": {
+      "store": "uwajimaya",
+      "kind": "watch",
+      "title": "Uwajimaya: the flyer watcher can't read its page",
+      "body": "Since 2026-12-05 02:02 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
+      "since": "2026-12-05T10:32:34.554Z",
+      "issue": 76,
+      "notified_at": "2026-12-05T10:32:41.896Z"
     }
   },
   "resolved": []
