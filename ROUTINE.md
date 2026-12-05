@@ -1,6 +1,6 @@
 # The flyer routine
 
-Since 2026-10-31 the site updates each store as soon as its new flyer comes out. A GitHub Action (`.github/workflows/watch-flyers.yml`, every 30 minutes) checks each store's flyer page and, when one changes, starts this routine with a message like `Stores: lams, hmart`. The routine reads just those stores and publishes them straight to `main` (**MODE: update**, below). A weekly run without a message sweeps for anything the watcher missed. Nothing here needs a local computer or the Obsidian vault.
+Since 2026-10-31 the site updates each store as soon as its new flyer comes out. A GitHub Action (`.github/workflows/watch-flyers.yml`, every 30 minutes) checks each store's flyer page and, when one changes, starts this routine with a message like `Stores: lams, hmart`. The routine reads just those stores and publishes them straight to `main` (**MODE: update**, below). A weekly run without a message sweeps for anything the watcher missed. Nothing here needs a local computer or the Obsidian vault, except the four desktop-only stores (**MODE: desktop**, below).
 
 The full-week modes further down (`live` and `dry-run`) still work for reading every store at once, but they are no longer scheduled.
 
@@ -14,7 +14,7 @@ Pushing to `main` is allowed in this mode (owner's call, 2026-10-30): updates go
 
 1. **Set up.** Start from an up-to-date `main`. `npm ci`. Check the network by fetching one of the stores' flyer pages; if every store host is refused, stop and say so. Read stores one at a time in this session, no subagents (see the usage note in step 1 of the full-week steps).
 2. **Week.** `node scripts/apply-store.mjs --week` prints the week the update belongs to (the most recent Friday in Seattle). Call it `W`.
-3. **Is it new?** For each store, open its flyer as its `how_to_read` notes say, and compare the printed dates and the flyer links with its entry in `data/weeks/W.json` (or the latest week file if `W.json` doesn't exist yet). If it's the flyer already live, skip the store and say so in the final message. A store whose watch entry says `desktop` can't be read from the cloud: skip it and say so.
+3. **Is it new?** For each store, open its flyer as its `how_to_read` notes say, and compare the printed dates and the flyer links with its entry in `data/weeks/W.json` (or the latest week file if `W.json` doesn't exist yet). If it's the flyer already live, skip the store and say so in the final message. A store whose watch entry says `desktop` can't be read from the cloud: skip it and say so. Those are read on the Mac (MODE: desktop).
 4. **Read.** For each new flyer, read it in full exactly as in step 2 of the full-week steps (every page, skip snacks and packaged convenience food, never guess a price, link every page image). Write only the updated stores into `/tmp/updates/All Items W.md`, in the All Items format (a `## Flyers` line per store and the `## Items` rows). Keep it out of the repo.
 5. **Draft and review.** `npm run draft -- "/tmp/updates/All Items W.md"`, then work through UPDATING.md sections 4 and 5 on `drafts/W.json` for those stores only: fix the "Check by hand" list and suggested keys, look at skipped rows and `left_out`, set `vegetarian: false` where needed (`node scripts/veg-check.mjs drafts/W.json`). Highlights are optional in an update.
 6. **Apply.** `node scripts/apply-store.mjs drafts/W.json "/tmp/updates/All Items W.md"`. It starts `W.json` by carrying the last week forward if needed, swaps in the stores' flyers and items, updates `notes/all-items/All Items W.md`, and prints checks into `drafts/W.flags.json`.
@@ -28,6 +28,22 @@ Pushing to `main` is allowed in this mode (owner's call, 2026-10-30): updates go
 11. **Final message:** per store, what was read (dates, items) or why it was skipped, and each flag with what was done about it.
 
 If a store's `watch` pattern stopped matching (the watcher reports an error for it), or its flyer moved, fix the store's `watch` entry and `how_to_read` notes in the same commit.
+
+## MODE: desktop (the Mac, for desktop-only stores)
+
+Four stores can't be read from the cloud because their pages sit behind bot checks: Red Apple, PCC, Seafood City and T&T (`watch.desktop` in `config/stores.json`). The watcher skips them; its only signal is a "Flyer alert" issue when one is overdue. Since 2026-12-04 they are read on Kyle's Mac in the Claude desktop app, using its built-in browser, which is an ordinary desktop browser. This is the sanctioned route. Never try to get around a bot check: no changed user agents, no headless tricks, no fetching through other services. If the desktop browser can't open a page either, mark the store unreadable and say so.
+
+Usual sale days: Red Apple and PCC start Wednesday, Seafood City Thursday, T&T Friday. A run takes `Stores: <ids>` like MODE: update; with no list, it checks all four and reads the ones whose flyer is newer than the live one.
+
+The steps are MODE: update's, with these differences:
+
+1. **Set up.** The checkout is `~/Developer/seattle-grocery-deals`. Pull `main`, `npm ci` if `package-lock.json` changed. No subagents.
+2. **Open each flyer in the built-in browser** (the `mcp__Claude_Browser__*` tools), at the store's `watch.url`, following its `how_to_read` notes. Decline non-essential cookies. Read the page's text and image addresses with `get_page_text` or a small `javascript_tool` call; screenshots only when the layout matters.
+3. **Get the flyer images.**
+   - Red Apple, PCC and Seafood City: the browser gives the image addresses, and plain `curl` downloads them on the Mac. Save them in `work/` (gitignored), crop tall pages into bands (Pillow in a scratch virtualenv works; macOS `sips` cropping is unreliable) and read each band with the Read tool.
+   - T&T: its images return 403 to curl even from the Mac, so read them in the browser instead. Open each full-size image URL, set the image to 1100 px wide, and take screenshots of it tile by tile (two columns, three rows). Five images: pages 1 to 3, the rewards member page and the Filipino and Vietnamese page.
+4. **Write the note and publish** exactly as MODE: update steps 4 to 11: `/tmp/updates/All Items W.md` with only these stores, `npm run draft`, fix keys and `vegetarian`, `node scripts/apply-store.mjs`, `npm run check` with 0 errors, then commit and push to `main` with a message like `Red Apple and PCC: new flyers Dec 2 to 8 (104 and 6 items)`. The overdue Flyer alert issue closes itself on the watcher's next run once the data is live.
+5. **Browser approvals.** If a browser step needs approval in the Claude app and nobody answers, publish the stores already read, leave the rest as they are (never publish a half-read flyer as full), and say which store still needs reading.
 
 ## Full-week modes
 
