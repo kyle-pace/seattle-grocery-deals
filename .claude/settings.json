@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git checkout main)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push origin main)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(npm ci)",
+      "Bash(npm run check)",
+      "Bash(npm run draft:*)",
+      "Bash(node scripts/:*)",
+      "Bash(mkdir -p work:*)",
+      "Bash(mkdir -p /tmp/updates)",
+      "Read(//tmp/updates/**)",
+      "Edit(//tmp/updates/**)",
+      "Write(//tmp/updates/**)",
+      "Edit(/data/weeks/**)",
+      "Edit(/drafts/**)",
+      "Write(/drafts/**)",
+      "Edit(/notes/all-items/**)",
+      "Write(/work/**)",
+      "mcp__Claude_Browser",
+      "PushNotification"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)"
+    ]
+  }
+}
