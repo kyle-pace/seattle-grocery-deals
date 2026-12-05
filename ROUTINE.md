@@ -33,7 +33,7 @@ If a store's `watch` pattern stopped matching (the watcher reports an error for 
 
 Four stores can't be read from the cloud because their pages sit behind bot checks: Red Apple, PCC, Seafood City and T&T (`watch.desktop` in `config/stores.json`). The watcher skips them; its only signal is a "Flyer alert" issue when one is overdue. Since 2026-12-04 they are read on Kyle's Mac in the Claude desktop app, using its built-in browser, which is an ordinary desktop browser. This is the sanctioned route. Never try to get around a bot check: no changed user agents, no headless tricks, no fetching through other services. If the desktop browser can't open a page either, mark the store unreadable and say so.
 
-Usual sale days: Red Apple and PCC start Wednesday, Seafood City Thursday, T&T Friday. A run takes `Stores: <ids>` like MODE: update; with no list, it checks all four and reads the ones whose flyer is newer than the live one.
+Usual sale days: Red Apple and PCC start Wednesday, Seafood City Thursday, T&T Friday. A scheduled task on the Mac ("Seattle Grocery Deals: desktop flyers", `grocery-desktop-flyers`, in the desktop app's Scheduled list) runs this mode every day at 9 AM Pacific (owner's call, 2026-12-04); it only runs while the Mac is awake with the Claude app open, so the Flyer alerts stay on as the backup. A run takes `Stores: <ids>` like MODE: update; with no list, it checks all four and reads the ones whose flyer is newer than the live one.
 
 The steps are MODE: update's, with these differences:
 
