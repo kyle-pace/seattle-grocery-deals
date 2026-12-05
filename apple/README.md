@@ -15,7 +15,7 @@ Before tagging, build and run on the Mac's iPhone and iPad simulators, so Xcode 
 
 ## Build and install on your iPhone (the exception)
 
-From anywhere on the Mac: `phone deals` (or `phone` for both apps; see KitchenUI's `tools/phone`). In this repo:
+On the Mac mini, never the laptop (the script refuses to run there), with the iPhone paired to the mini over Wi-Fi: `phone deals` (or `phone` for both apps; see KitchenUI's `tools/phone`). In this repo:
 
 ```bash
 apple/install-on-iphone.sh            # build what's checked out, install, open it

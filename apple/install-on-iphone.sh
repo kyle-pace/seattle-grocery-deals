@@ -9,6 +9,9 @@
 # Uses the first Xcode found (beta first); set XCODE=/path/to/Xcode.app to choose. An iOS beta
 # on the phone needs the Xcode beta.
 set -e
+# Builds run on the Mac mini, never the laptop. A device has to be paired with the mini over Wi-Fi
+# (Xcode's Devices window).
+case "$(hostname)" in *[Ll]aptop*) echo "Run this on the Mac mini, not the laptop."; exit 1 ;; esac
 cd "$(dirname "$0")/GroceryDeals"
 OPEN=yes
 [ "$1" = "--no-open" ] && OPEN=no
