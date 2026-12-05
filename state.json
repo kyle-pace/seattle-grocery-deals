@@ -14,7 +14,10 @@
         "wp-content/uploads/2026/12/WeeklyAd-12.02.26.pdf"
       ],
       "seen_at": "2026-12-02T18:08:48.777Z",
-      "updated_at": "2026-12-03T19:56:42.486Z"
+      "updated_at": "2026-12-03T19:56:42.486Z",
+      "error": "the pattern matched nothing (page layout may have changed)",
+      "error_at": "2026-12-05T02:02:53.231Z",
+      "error_since": "2026-12-05T02:02:53.231Z"
     },
     "central-coop": {
       "fingerprint": "d4788e1908a09917",
@@ -71,14 +74,7 @@
         "img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg"
       ],
       "seen_at": "2026-12-04T19:24:59.998Z",
-      "updated_at": "2026-11-28T07:35:22.479Z",
-      "pending": {
-        "since": "2026-12-04T19:24:59.998Z",
-        "live_before": "2026-11-27|https://img.awsprod.99ranch.com/81abcca17f0d4e5e9c060d5fdfad3956.jpeg https://img.awsprod.99ranch.com/b24955edd3a848389d74408fa64a4de8.jpeg https://img.awsprod.99ranch.com/ab8f74b12bf6454a97e14aa17b788552.jpeg https://img.awsprod.99ranch.com/cf343dea8fa84a2e8cb48831c215d786.jpeg https://img.awsprod.99ranch.com/878c18acfd654b96a899ee75983dcb18.jpeg https://img.awsprod.99ranch.com/993c284ee5ef4a2eace96771ce44e41f.jpeg https://img.awsprod.99ranch.com/4981f18f152846e2a4b3773bb9d34963.jpeg https://img.awsprod.99ranch.com/6daa7905dc6247e49cd885895f91376a.jpeg https://img.awsprod.99ranch.com/9a05ab6138c345fe8c9240e5a0bf9101.jpeg https://img.awsprod.99ranch.com/a667de0dcd8640afaf488a0ccceceafd.jpeg https://img.awsprod.99ranch.com/e126c0e927ea4dc2b5305efe277c56ca.jpeg https://www.99ranch.com/stores/promotions/1791",
-        "fires": 1,
-        "fired_at": "2026-12-04T19:24:59.998Z",
-        "session": "https://claude.ai/code/cse_015KDcQEyYeGQnSyKSMe8bjF"
-      }
+      "updated_at": "2026-12-05T02:02:53.231Z"
     },
     "viet-wah": {
       "fingerprint": "b7d80fa6118185c6",
@@ -133,8 +129,8 @@
       "title": "T&T Supermarket: sale ended Dec 3, no new flyer read",
       "body": "The sale on the site ended Dec 3 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
       "since": "2026-12-04T19:24:59.998Z",
-      "issue": 74,
-      "notified_at": "2026-12-04T19:25:08.129Z"
+      "notified_at": "2026-12-04T19:25:08.129Z",
+      "issue": 74
     }
   },
   "resolved": []
