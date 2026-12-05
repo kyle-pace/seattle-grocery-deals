@@ -123,7 +123,7 @@
       "how_to_read": [
         "Back in the routine since 2026-11-07 (owner's call). Open https://www.pccmarkets.com/weeklyad/flyerview in a desktop browser and wait for it to load (about 10 seconds). The page prints the end date under the banner (\"Through November 10, 2026\") and shows the week's ad as one image on prd-dxpro-us-east-1-s3-public-cdn.mercatus.com, named like .../HOME_PCC/Default/<timestamp>_FLYER_MMDD_<id>.jpg, where MMDD is the start date. Link that image, then the flyer page.",
         "Prices are the sale price plus a printed amount off (\"$6.99 lb, $2 OFF per lb\"): the regular price is the sale price plus the savings, per unit or each, as printed. \"Up to $X off\" is not exact: no regular price, put the text in notes.",
-        "Below the image, a \"This week's member-only offer\" banner (often a free item). It has no price, so mention it in the flyer note instead of an item row. Skip the winter wear and other non-food deals.",
+        "The \"Through <date>\" line sits under the banner text above the flyer (scroll down a little), and the start date is the MMDD in the image name (FLYER_122 is Dec 2). Below the image, a \"This week's member-only offer\" banner (often a free item). It has no price, so mention it in the flyer note instead of an item row. Skip the winter wear and other non-food deals.",
         "The flyer image itself downloads fine from the cloud, but the page that names it is behind a Cloudflare bot check that blocks curl and headless browsers. Do not try to get around it; if no desktop browser is available, skip the store."
       ],
       "about": "A member-owned natural foods co-op with stores across the Seattle area, strong on organic produce and local products. Anyone can shop.",
@@ -457,7 +457,7 @@
       "how_to_read": [
         "Open https://app.redpepper.digital/a10/publications/home/4821 and take the \"Hilltop Red Apple Weekly Ad\" catalogue (ignore Live Well Naturally and other publications). Its page images are on d16fzx5hhs0dp6.cloudfront.net, named like .../catalogue-NNNN/Hilltop_Red_Apple_Market<number>_001.jpeg; try page numbers until one is missing (6 pages on 2026-10-30). Link each page read.",
         "No regular prices are printed. Use US average prices for staples, labeled approximate.",
-        "Since about 2026-10-30 redpepper.digital redirects to a login page from the cloud session, and the cloud session cannot reach the cloudfront images either. A desktop browser still shows the catalogue page and its images. If neither works, mark the flyer unreadable and say so."
+        "Since about 2026-10-30 redpepper.digital redirects to a login page from the cloud session, and the cloud session cannot reach the cloudfront images either. A desktop browser still shows the catalogue page and its images (desktop mode in ROUTINE.md). On the Mac, once the browser has given the catalogue number, plain curl downloads the page images (checked 2026-12-04). If neither works, mark the flyer unreadable and say so."
       ],
       "watch": {
         "url": "https://app.redpepper.digital/a10/publications/home/4821",
@@ -598,7 +598,7 @@
       "how_to_read": [
         "Use the .us site. tntsupermarket.com is the Canadian site and shows Ontario prices.",
         "The flyer page lists this week's Washington page images under /media/rewards_store_flyer/images/ (named like us-washington-wsp_p1-MMDDYY_2.jpg, plus a rewards member page and a Filipino and Vietnamese page). They print sale prices, multi-buy single prices and member prices, not regular prices. Live seafood and some meat run only 4 days.",
-        "The site blocks curl (Akamai 403) and headless browsers, and fetching the images through a cloud browser session is refused as bot-check circumvention. A desktop browser opens the flyer page and the images normally. Do not try to get around the block; if no desktop browser is available, mark it unreadable."
+        "The site blocks curl (Akamai 403, from the Mac too, checked 2026-12-04) and headless browsers, and fetching the images through a cloud browser session is refused as bot-check circumvention. A desktop browser opens the flyer page and the images normally: open each full-size image URL in the desktop browser and read it there (desktop mode in ROUTINE.md). Do not try to get around the block; if no desktop browser is available, mark it unreadable."
       ],
       "watch": {
         "url": "https://www.tntsupermarket.us/eng/store-flyer",
@@ -871,9 +871,8 @@
       "flyer_url": "https://seafoodcity.com/seattle",
       "flyer_url_note": "The Tukwila store's page. Its Weekly Sale section loads with JavaScript; use View All to see every item.",
       "sale_period": {
-        "starts": "varies",
-        "ends": "varies",
-        "note": "Confirm the sale days on the first read and update this entry."
+        "starts": "thu",
+        "ends": "wed"
       },
       "prints_regular_prices": true,
       "flyer_format": "web-page",
