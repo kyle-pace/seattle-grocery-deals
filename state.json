@@ -16,7 +16,7 @@
       "seen_at": "2026-12-02T18:08:48.777Z",
       "updated_at": "2026-12-03T19:56:42.486Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-06T00:54:45.878Z",
+      "error_at": "2026-12-06T08:46:08.512Z",
       "error_since": "2026-12-05T02:02:53.231Z"
     },
     "central-coop": {
@@ -74,10 +74,7 @@
         "img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg"
       ],
       "seen_at": "2026-12-04T19:24:59.998Z",
-      "updated_at": "2026-12-05T02:02:53.231Z",
-      "error": "HTTP 404",
-      "error_at": "2026-12-06T00:54:45.878Z",
-      "error_since": "2026-12-05T18:55:29.675Z"
+      "updated_at": "2026-12-05T02:02:53.231Z"
     },
     "viet-wah": {
       "fingerprint": "b7d80fa6118185c6",
@@ -107,15 +104,6 @@
       "since": "2026-12-05T10:32:34.554Z",
       "notified_at": "2026-12-05T10:32:41.896Z",
       "issue": 76
-    },
-    "watch:99-ranch": {
-      "store": "99-ranch",
-      "kind": "watch",
-      "title": "99 Ranch Market: the flyer watcher can't read its page",
-      "body": "Since 2026-12-05 18:55 UTC: HTTP 404. Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-06T00:54:45.878Z",
-      "issue": 77,
-      "notified_at": "2026-12-06T00:54:52.913Z"
     }
   },
   "resolved": []
