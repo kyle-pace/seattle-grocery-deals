@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1ECBCFDB6C408FDE80E506E6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
+		08C8ECB23738769A9C352DF1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
+		A55F8F55F6D96721996723FA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
+		21B8F86AD6734F5190E8DABD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
 		00D4BAE77D3BEA7DD7B44A53 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7685CC51CA8311DC803DA0 /* Models.swift */; };
 		012DD2B6A2B26176077F15CE /* AddToListControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BCBA650EB48900CDCD45E /* AddToListControl.swift */; };
 		01F91B5D6D581615ACF57E21 /* Skills.skillsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 757EDBCF924E5B8377A28E8D /* Skills.skillsbundle */; };
@@ -140,6 +144,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		030270E4AFF9913A0A8A86E3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		069718A8617D2802951445EA /* DealsDev.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DealsDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		158EA5D150749B2D78AAA07F /* GroceryDeals.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GroceryDeals.entitlements; sourceTree = "<group>"; };
@@ -326,6 +331,7 @@
 			isa = PBXGroup;
 			children = (
 				941BCBA650EB48900CDCD45E /* AddToListControl.swift */,
+				F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */,
 				939655B568CDDBEC846860FB /* SharedState.swift */,
 			);
 			path = Shared;
@@ -339,6 +345,7 @@
 			buildConfigurationList = A7691D719CAA953205672D44 /* Build configuration list for PBXNativeTarget "DealsDevWidget" */;
 			buildPhases = (
 				1AC6A6A3042080B0F71FE1E0 /* Sources */,
+				D29D3EDACFBA86B506042187 /* Resources */,
 				FC1002AB40E5E251ED27EE29 /* Frameworks */,
 			);
 			buildRules = (
@@ -408,6 +415,7 @@
 			buildConfigurationList = 1DEF10DAA339B0349C1E6804 /* Build configuration list for PBXNativeTarget "DealsWidget" */;
 			buildPhases = (
 				349269F6A119B6F0EA70B898 /* Sources */,
+				DB09CCDEF557A852A216E742 /* Resources */,
 				702E5A9970062FEB6503187F /* Frameworks */,
 			);
 			buildRules = (
@@ -485,6 +493,7 @@
 				7F321984D31A4686A13826EF /* GoogleService-Info-Dev.plist in Resources */,
 				3BF9E54BDAC6BE146ED26410 /* GoogleService-Info-Prod.plist in Resources */,
 				DECA4B8829A49FD0A9896B40 /* Skills.skillsbundle in Resources */,
+				1ECBCFDB6C408FDE80E506E6 /* PrivacyInfo.xcprivacy in Resources */,
 				24B72EE560CFC3050DA2FD19 /* week.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -497,7 +506,24 @@
 				0D3D5A174FECE7B465F18D25 /* GoogleService-Info-Dev.plist in Resources */,
 				F067DA630027C6864FB09B24 /* GoogleService-Info-Prod.plist in Resources */,
 				01F91B5D6D581615ACF57E21 /* Skills.skillsbundle in Resources */,
+				08C8ECB23738769A9C352DF1 /* PrivacyInfo.xcprivacy in Resources */,
 				63A8A8EB0F5773C2F0A6B24F /* week.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D29D3EDACFBA86B506042187 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A55F8F55F6D96721996723FA /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB09CCDEF557A852A216E742 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21B8F86AD6734F5190E8DABD /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -478,7 +478,7 @@ ${section === "app/" ? "" : `<aside class="app-banner" data-app-banner hidden ar
 ${wrap ? `<div class="wrap">\n${body}\n</div>` : body}
 </main>
 <footer class="site-foot"><div class="wrap">
-  <nav aria-label="More"><a href="${url("map/")}">Map</a><a href="${url("markets/")}">Farmers markets</a><a href="${url("shops/")}">Shops worth a trip</a><a href="${url("weeks/")}">Past weeks</a><a href="${url("app/")}">iPhone app</a>${cfg.site.mcp_url ? `<a href="${url("mcp/")}">AI assistants</a>` : ""}<a href="${url("how-it-works/")}">How it works</a><a href="${url("about/")}">About</a><a href="${url("food-help/")}" data-no-track>Food benefit programs</a><a href="${url("privacy/")}">Privacy</a><a href="${url("accessibility/")}">Accessibility</a>${SEASONS_NOW.map((s) => `<a href="${url(`${s.slug}/`)}">${esc(s.label)}</a>`).join("")}<a href="${esc(cfg.site.repo_url)}">Source</a></nav>
+  <nav aria-label="More"><a href="${url("map/")}">Map</a><a href="${url("markets/")}">Farmers markets</a><a href="${url("shops/")}">Shops worth a trip</a><a href="${url("weeks/")}">Past weeks</a><a href="${url("app/")}">iPhone app</a>${cfg.site.mcp_url ? `<a href="${url("mcp/")}">AI assistants</a>` : ""}<a href="${url("how-it-works/")}">How it works</a><a href="${url("about/")}">About</a><a href="${url("food-help/")}" data-no-track>Food benefit programs</a><a href="${url("support/")}">Help</a><a href="${url("privacy/")}">Privacy</a><a href="${url("accessibility/")}">Accessibility</a>${SEASONS_NOW.map((s) => `<a href="${url(`${s.slug}/`)}">${esc(s.label)}</a>`).join("")}<a href="${esc(cfg.site.repo_url)}">Source</a></nav>
   <p>Prices come from each store's own flyer and can change. Check in store. Not affiliated with any store.</p>
 </div></footer>
 <nav class="tabbar" aria-label="Main">${tabs}</nav>
@@ -1132,6 +1132,7 @@ function aboutPage() {
   <li><a href="${url("how-it-works/")}">How it works</a>: how a flyer gets from a store's website to this page, and <a href="${url("data/weeks/")}">the weekly data</a>, which is public.</li>
   <li><a href="${url("accessibility/")}">Accessibility</a>: the site aims for WCAG 2.2 AA and has display settings for theme, text size, contrast, font, spacing, motion and links.</li>
   <li><a href="${url("privacy/")}">Privacy</a>: what the site and the app collect, and how to turn it off.</li>
+  <li><a href="${url("support/")}">Help and support</a>: answers about prices, flyers, alerts, sync and tips.</li>
 </ul>`;
   write("about/", page({ title: "About", path: "about/", body, description: "Which Seattle stores Seattle Grocery Deals covers, what's listed, how standouts and store rankings are chosen, and how to get in touch." }));
 }
@@ -1190,6 +1191,41 @@ function privacyPage() {
     ogTitle: "Privacy at Seattle Grocery Deals",
     image: "assets/img/og-privacy.png",
     imageAlt: "Privacy at Seattle Grocery Deals: the crow beside the words No accounts, no ads, nothing sold.",
+  }));
+}
+
+// Support, at /support/: the App Store listing's support URL (Apple wants a page with a way to reach
+// us, not the tip page in config/site.json's support_url) and the app's Settings > About link. Keep the
+// answers true to the app: if alerts, sync, the list or tips change, change this page too.
+function supportPage() {
+  const mail = "hello@seattlegrocery.deals";
+  const mailto = (subject) => `mailto:${mail}?subject=${encodeURIComponent(subject)}`;
+  const body = `<div class="page-h"><h1>Help and support</h1></div>
+<p>For the website and the Grocery Deals app for iPhone and iPad. If your question isn't here, email <a href="${mailto("Help")}">${mail}</a> and you'll get an answer from a person, usually within a few days. In the app, Settings &gt; Send feedback opens that email with your app and iOS versions filled in.</p>
+
+<h2 id="prices">A price doesn't match the store</h2>
+<p>Prices come from each store's own weekly flyer, and one general Seattle-area flyer is used for each store, so another location may differ. Prices can also change or sell out. Check in store before you rely on one. If the flyer itself says something different from what's listed here, email <a href="${mailto("Wrong price")}">${mail}</a> with the store and item and it will be fixed.</p>
+
+<h2 id="flyer">A store's new flyer isn't up yet</h2>
+<p>Each flyer is read as the store posts it, and some stores post later than others. When a store's sale has ended and the new one isn't in, its page says so, with a "Think this is wrong?" button. Tapping it sends only the store's name, so the flyer gets checked.</p>
+
+<h2 id="alerts">Alerts don't arrive</h2>
+<p>Alerts are off until you turn them on. In the app, open Settings and look under Notify me, then check that notifications are allowed for Grocery Deals in your device's Settings &gt; Notifications. "New deals are in" is sent once a week for the stores you picked, so a quiet few days is normal.</p>
+
+<h2 id="sync">My list or stores aren't the same on my iPhone and iPad</h2>
+<p>They sync through your own iCloud. Both devices need to be signed in to the same Apple Account, with iCloud turned on for Grocery Deals. Settings &gt; Your devices in the app says whether syncing is on, and why not if it isn't. Price alerts are set on each device. A list kept in Reminders syncs the way your Reminders always do.</p>
+
+<h2 id="stores">A store I like is missing</h2>
+<p>Stores are included when they post a weekly flyer online and sell something the big chains don't. Suggest one at <a href="${mailto("Store suggestion")}">${mail}</a>. If you run a listed store and want a price corrected or the store removed, write to the same address; requests are handled within a week.</p>
+
+<h2 id="tips">Tips and refunds</h2>
+<p>Tips are optional and unlock nothing. Apple handles the payment, so for a refund, use <a href="https://reportaproblem.apple.com">Apple's Report a Problem page</a>.</p>
+
+<h2 id="data">Your data</h2>
+<p>There are no accounts. Your list, stores and settings stay on your device and in your own iCloud. Deleting the app removes what it saved on the device. The <a href="${url("privacy/")}">privacy page</a> has the details, and the <a href="${url("accessibility/")}">accessibility page</a> covers display settings and how to report a barrier.</p>`;
+  write("support/", page({
+    title: "Help and support", path: "support/", section: "about/", body,
+    description: "Help with Seattle Grocery Deals and the Grocery Deals app: prices, missing flyers, alerts, iCloud sync, tips, and how to reach us.",
   }));
 }
 
@@ -1900,6 +1936,7 @@ weekPages();
 storePages();
 aboutPage();
 privacyPage();
+supportPage();
 foodHelpPage();
 marketsPage();
 shopsPage();
