@@ -16,7 +16,7 @@
       "seen_at": "2026-12-02T18:08:48.777Z",
       "updated_at": "2026-12-03T19:56:42.486Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-08T07:36:16.093Z",
+      "error_at": "2026-12-08T19:46:04.741Z",
       "error_since": "2026-12-05T02:02:53.231Z"
     },
     "central-coop": {
@@ -34,7 +34,10 @@
         "Enjoy these deals 11/28 - 12/11"
       ],
       "seen_at": "2026-11-28T16:23:20.832Z",
-      "updated_at": "2026-11-28T22:35:20.721Z"
+      "updated_at": "2026-11-28T22:35:20.721Z",
+      "error": "the pattern matched nothing (page layout may have changed)",
+      "error_at": "2026-12-08T19:46:04.741Z",
+      "error_since": "2026-12-08T19:46:04.741Z"
     },
     "met-market": {
       "fingerprint": "2ab27b1caca4df2c",
