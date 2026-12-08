@@ -16,7 +16,7 @@
       "seen_at": "2026-12-02T18:08:48.777Z",
       "updated_at": "2026-12-03T19:56:42.486Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-07T21:45:38.034Z",
+      "error_at": "2026-12-08T07:36:16.093Z",
       "error_since": "2026-12-05T02:02:53.231Z"
     },
     "central-coop": {
@@ -74,10 +74,7 @@
         "img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg"
       ],
       "seen_at": "2026-12-04T19:24:59.998Z",
-      "updated_at": "2026-12-05T02:02:53.231Z",
-      "error": "HTTP 404",
-      "error_at": "2026-12-07T21:45:38.034Z",
-      "error_since": "2026-12-07T21:45:38.034Z"
+      "updated_at": "2026-12-05T02:02:53.231Z"
     },
     "viet-wah": {
       "fingerprint": "b7d80fa6118185c6",
