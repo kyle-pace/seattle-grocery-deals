@@ -9,15 +9,19 @@
       "updated_at": "2026-12-04T19:24:59.998Z"
     },
     "uwajimaya": {
-      "fingerprint": "79019138331954fe",
+      "fingerprint": "21213e7da995f9cf",
       "matches": [
-        "wp-content/uploads/2026/12/WeeklyAd-12.02.26.pdf"
+        "wp-content/uploads/2026/12/WeeklyAd-12.09.26.pdf"
       ],
-      "seen_at": "2026-12-02T18:08:48.777Z",
+      "seen_at": "2026-12-09T18:51:36.919Z",
       "updated_at": "2026-12-03T19:56:42.486Z",
-      "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-09T04:43:33.360Z",
-      "error_since": "2026-12-05T02:02:53.231Z"
+      "pending": {
+        "since": "2026-12-09T18:51:36.919Z",
+        "live_before": "2026-12-02|https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.02.26.pdf https://www.uwajimaya.com/wp-content/uploads/2026/12/December-2.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-22.jpg https://www.uwajimaya.com/weekly-specials/",
+        "fires": 1,
+        "fired_at": "2026-12-09T18:51:36.919Z",
+        "session": "https://claude.ai/code/cse_015KDcQC9eXH3ypH7YBGX7xw"
+      }
     },
     "central-coop": {
       "fingerprint": "d4788e1908a09917",
@@ -36,21 +40,28 @@
       "seen_at": "2026-11-28T16:23:20.832Z",
       "updated_at": "2026-11-28T22:35:20.721Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-09T04:43:33.360Z",
+      "error_at": "2026-12-09T18:51:36.919Z",
       "error_since": "2026-12-08T19:46:04.741Z"
     },
     "met-market": {
-      "fingerprint": "2ab27b1caca4df2c",
+      "fingerprint": "9c261984673354f9",
       "matches": [
-        "Weekly-Savings-120226-PG-1",
-        "Weekly-Savings-120226-PG-2",
-        "Weekly-Savings-120226-PG-3",
-        "Weekly-Savings-120226-PG-4",
-        "Weekly-Savings-120226-PG-5",
-        "Weekly-Savings-120226-PG-6"
+        "Weekly-Savings-120926-PG-1",
+        "Weekly-Savings-120926-PG-2",
+        "Weekly-Savings-120926-PG-3",
+        "Weekly-Savings-120926-PG-4",
+        "Weekly-Savings-120926-PG-5",
+        "Weekly-Savings-120926-PG-6"
       ],
-      "seen_at": "2026-12-02T18:08:48.777Z",
-      "updated_at": "2026-12-03T19:56:42.486Z"
+      "seen_at": "2026-12-09T18:51:36.919Z",
+      "updated_at": "2026-12-03T19:56:42.486Z",
+      "pending": {
+        "since": "2026-12-09T18:51:36.919Z",
+        "live_before": "2026-12-02|https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-1.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-2.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-3.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-4.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-5.webp https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-6.webp https://save.metropolitan-market.com/weekly-grocery-ads-coupons/",
+        "fires": 1,
+        "fired_at": "2026-12-09T18:51:36.919Z",
+        "session": "https://claude.ai/code/cse_015KDcQC9eXH3ypH7YBGX7xw"
+      }
     },
     "hmart": {
       "fingerprint": "e719f82dbc32890e",
@@ -99,23 +110,23 @@
   },
   "reports": {},
   "alerts": {
-    "watch:uwajimaya": {
-      "store": "uwajimaya",
-      "kind": "watch",
-      "title": "Uwajimaya: the flyer watcher can't read its page",
-      "body": "Since 2026-12-05 02:02 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-05T10:32:34.554Z",
-      "notified_at": "2026-12-05T10:32:41.896Z",
-      "issue": 76
-    },
     "watch:smith-brothers": {
       "store": "smith-brothers",
       "kind": "watch",
       "title": "Smith Brothers Farms: the flyer watcher can't read its page",
       "body": "Since 2026-12-08 19:46 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
       "since": "2026-12-09T04:43:33.360Z",
-      "issue": 79,
-      "notified_at": "2026-12-09T04:43:39.780Z"
+      "notified_at": "2026-12-09T04:43:39.780Z",
+      "issue": 79
+    },
+    "overdue:red-apple:2026-12-08": {
+      "store": "red-apple",
+      "kind": "overdue",
+      "title": "Red Apple Markets: sale ended Dec 8, no new flyer read",
+      "body": "The sale on the site ended Dec 8 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
+      "since": "2026-12-09T18:51:36.919Z",
+      "issue": 80,
+      "notified_at": "2026-12-09T18:51:44.845Z"
     }
   },
   "resolved": []
