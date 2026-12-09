@@ -24,20 +24,20 @@
     {
       "store": "uwajimaya",
       "status": "full",
-      "valid_from": "2026-12-02",
-      "valid_through": "2026-12-08",
+      "valid_from": "2026-12-09",
+      "valid_through": "2026-12-15",
       "links": [
         {
           "label": "Weekly ad (PDF)",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.02.26.pdf"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.09.26.pdf"
         },
         {
           "label": "Page 1",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-2.jpg"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-9.jpg"
         },
         {
           "label": "Page 2",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-22.jpg"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-92.jpg"
         },
         {
           "label": "Flyer page",
@@ -76,32 +76,32 @@
     {
       "store": "met-market",
       "status": "full",
-      "valid_from": "2026-12-02",
-      "valid_through": "2026-12-08",
+      "valid_from": "2026-12-09",
+      "valid_through": "2026-12-15",
       "links": [
         {
           "label": "Page 1",
-          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-1.webp"
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-1.webp"
         },
         {
           "label": "Page 2",
-          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-2.webp"
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-2.webp"
         },
         {
           "label": "Page 3",
-          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-3.webp"
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-3.webp"
         },
         {
           "label": "Page 4",
-          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-4.webp"
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-4.webp"
         },
         {
           "label": "Page 5",
-          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-5.webp"
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-5.webp"
         },
         {
           "label": "Page 6",
-          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10007/Metropolitan-Market-Weekly-Savings-120226-PG-6.webp"
+          "url": "https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-6.webp"
         },
         {
           "label": "Flyer page",
@@ -1588,1243 +1588,6 @@
       "member_price": false,
       "valid_through": "2026-12-11",
       "notes": "Home delivery add-on"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Kibun Oden Set Small, frozen",
-      "item_key": null,
-      "category": "frozen",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15.27,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.37,
-        "per": "lb"
-      },
-      "regular_price": 9.49,
-      "percent_off": 16,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Assorted fish cakes. Save $1.50"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Daikon",
-      "item_key": "daikon",
-      "category": "produce",
-      "price": 0.79,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.79,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save up to 60¢/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Wilcox Cage-Free Large White Eggs",
-      "item_key": "eggs",
-      "category": "dairy-eggs",
-      "price": 3.79,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "dozen"
-      },
-      "unit_price": {
-        "value": 3.79,
-        "per": "dozen"
-      },
-      "regular_price": 3.99,
-      "percent_off": 5,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save 20¢"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Shirakiku Shimonita Konjac, noodle or cake, 9.17-14.1 oz",
-      "item_key": null,
-      "category": "other",
-      "price": 0.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save up to $1.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Honey Tangerines",
-      "item_key": "mandarins",
-      "category": "produce",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save up to $1.50/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Hachiya Persimmon",
-      "item_key": "persimmons",
-      "category": "produce",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 1.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save up to $1.50"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "White Prawns, 16/20 count, peeled and deveined, tail on",
-      "item_key": "shrimp",
-      "category": "seafood",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 9.99,
-        "per": "lb"
-      },
-      "regular_price": 10.99,
-      "percent_off": 9,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $1.00/lb. 2 lb bag also $19.99"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Bluefin Tuna Sashimi Block",
-      "item_key": null,
-      "category": "seafood",
-      "price": 44.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 44.99,
-        "per": "lb"
-      },
-      "regular_price": 49.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $5.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Heritage Berkshire Kurobuta Ground Pork",
-      "item_key": "pork-ground",
-      "category": "meat",
-      "price": 4.59,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 4.59,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 23,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $1.40/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Painted Hills Tri Tip Steak, USDA Choice",
-      "item_key": "beef-steak",
-      "category": "meat",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 12.99,
-        "per": "lb"
-      },
-      "regular_price": 19.99,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $7.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Mary's Free Range Whole Chicken",
-      "item_key": "chicken-whole",
-      "category": "meat",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.99,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $1.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Daisho Hot Pot Soup Base, 1.65 lb",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.99,
-        "per": "each"
-      },
-      "regular_price": 4.59,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Assorted. Save $1.60"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Shirakiku Akita Otome Rice",
-      "item_key": "rice-short-grain",
-      "category": "pantry",
-      "price": 26.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 1.8,
-        "per": "lb"
-      },
-      "regular_price": 33.99,
-      "percent_off": 21,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $7.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Hikari Miso Soup, 8 pc",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.49,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 30,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Assorted. Save $1.50"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "House Foods Organic Tofu, 12-14 oz",
-      "item_key": "tofu",
-      "category": "other",
-      "price": 2.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.49,
-        "per": "each"
-      },
-      "regular_price": 3.19,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Soft, medium firm, firm or extra firm. Save 70¢"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Maruchan Yakisoba Noodles, frozen, 3 pc",
-      "item_key": null,
-      "category": "frozen",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.99,
-        "per": "each"
-      },
-      "regular_price": 3.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Shio salt, curry or original. Save $1.00",
-      "vegetarian": false
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Huy Fong Sriracha",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 28,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.28,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $2.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Huy Fong Chili Sauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 18,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.1,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Assorted. Save up to $1.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Yamasa Sukiyaki Senka Sauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.29,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 17,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.92,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 21,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $1.70"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "O'Tasty BBQ Pork Bun, frozen, 8 pc",
-      "item_key": null,
-      "category": "frozen",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.99,
-        "per": "each"
-      },
-      "regular_price": 7.39,
-      "percent_off": 19,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $1.40"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Nature's Soy Soymilk",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 0.5,
-        "unit": "gal"
-      },
-      "unit_price": {
-        "value": 2.11,
-        "per": "l"
-      },
-      "regular_price": 5.29,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Assorted. Save $1.30"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Boneless Pork Top Loin Roast",
-      "item_key": "pork-loin",
-      "category": "meat",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 6.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "All-natural, no antibiotics or added hormones. Save up to $2.00/lb"
-    },
-    {
-      "store": "met-market",
-      "item": "Cosmic Crisp Apples, organic",
-      "item_key": "apples",
-      "category": "produce",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 50,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Local. Grown in Washington"
-    },
-    {
-      "store": "met-market",
-      "item": "Yukon Gold Potatoes, organic",
-      "item_key": "potatoes-red-yellow",
-      "category": "produce",
-      "price": 1.29,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.29,
-        "per": "lb"
-      },
-      "regular_price": 2.29,
-      "percent_off": 44,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Local. Grown in Washington"
-    },
-    {
-      "store": "met-market",
-      "item": "Vital Farms Pasture-Raised Brown Eggs",
-      "item_key": "eggs",
-      "category": "dairy-eggs",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "dozen"
-      },
-      "unit_price": {
-        "value": 4.99,
-        "per": "dozen"
-      },
-      "regular_price": 8.89,
-      "percent_off": 44,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Wild Wheat Bakery Boule",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.99,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Rosemary garlic, hazelnut or Swiss peasant. Local"
-    },
-    {
-      "store": "met-market",
-      "item": "Darigold Eggnog",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.25,
-        "per": "lb"
-      },
-      "regular_price": 5.69,
-      "percent_off": 21,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Classic or old-fashioned. Local"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Wild Black Cod Fillet",
-      "item_key": "sablefish",
-      "category": "seafood",
-      "price": 18.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 18.99,
-        "per": "lb"
-      },
-      "regular_price": 22.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Fresh, line-caught in Alaska"
-    },
-    {
-      "store": "met-market",
-      "item": "Graza Extra Virgin Olive Oil",
-      "item_key": null,
-      "category": "pantry",
-      "price": 10.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 25.3,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.95,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save up to $4.50"
-    },
-    {
-      "store": "met-market",
-      "item": "Sun Luck Niko Niko Calrose Rice",
-      "item_key": "rice-medium-grain",
-      "category": "pantry",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 80,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.8,
-        "per": "lb"
-      },
-      "regular_price": 13.59,
-      "percent_off": 34,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Artikaas Aged Zola Gouda",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 19.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 19.99,
-        "per": "lb"
-      },
-      "regular_price": 26.99,
-      "percent_off": 26,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Napoleon Olives",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 6.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 12.28,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties. Save up to $3.20"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Russian Tea Cakes",
-      "item_key": null,
-      "category": "bakery",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 17.98,
-        "per": "lb"
-      },
-      "regular_price": 11.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Boon Boona Coffee Whole Bean Coffee",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 15.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 21.32,
-        "per": "lb"
-      },
-      "regular_price": 19.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties. Local"
-    },
-    {
-      "store": "met-market",
-      "item": "Colossal Pomegranates",
-      "item_key": null,
-      "category": "produce",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 6.99,
-        "per": "each"
-      },
-      "regular_price": 8.99,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Grown in USA"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Boneless Pork Shoulder Roast",
-      "item_key": "pork-shoulder",
-      "category": "meat",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 4.99,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 38,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
-    },
-    {
-      "store": "met-market",
-      "item": "Large Pink Grapefruit",
-      "item_key": null,
-      "category": "produce",
-      "price": 1.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.49,
-        "per": "lb"
-      },
-      "regular_price": 1.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Grown in USA"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Bone-In Leg of Lamb",
-      "item_key": null,
-      "category": "meat",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 13.99,
-        "per": "lb"
-      },
-      "regular_price": 15.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "No antibiotics or added hormones. Born, raised, harvested USA"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Fresh Manila Clams",
-      "item_key": "clams",
-      "category": "seafood",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 6.99,
-        "per": "lb"
-      },
-      "regular_price": 9.99,
-      "percent_off": 30,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Organic Girl Big Butter Lettuce, organic",
-      "item_key": null,
-      "category": "produce",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.99,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Unseasoned Ground Pork",
-      "item_key": "pork-ground",
-      "category": "meat",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.99,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Prepared in-house by the Butcher Shop"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Cod Parmesan",
-      "item_key": null,
-      "category": "seafood",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 12.99,
-        "per": "lb"
-      },
-      "regular_price": 19.99,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Ready-to-cook from the Fish Market"
-    },
-    {
-      "store": "met-market",
-      "item": "Desert Glory Cherub Tomatoes",
-      "item_key": "tomatoes",
-      "category": "produce",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 9,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.2,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 30,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market Pork Shoulder for Stew",
-      "item_key": "pork-shoulder",
-      "category": "meat",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.99,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market 26/30 White Prawn, peeled and deveined",
-      "item_key": null,
-      "category": "seafood",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 12.99,
-        "per": "each"
-      },
-      "regular_price": 16.99,
-      "percent_off": 24,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Previously frozen. Farm-raised, product of India. Package size not printed"
-    },
-    {
-      "store": "met-market",
-      "item": "Hothouse Bell Peppers",
-      "item_key": null,
-      "category": "produce",
-      "price": 4,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 2,
-        "per": "each"
-      },
-      "regular_price": 4.98,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save 98¢ on 2"
-    },
-    {
-      "store": "met-market",
-      "item": "Sliced White or Crimini Mushrooms",
-      "item_key": "mushrooms",
-      "category": "produce",
-      "price": 6,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6,
-        "per": "lb"
-      },
-      "regular_price": 7.98,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save $1.98 on 2"
-    },
-    {
-      "store": "met-market",
-      "item": "Tony's Coffee Coffee",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 18.65,
-        "per": "lb"
-      },
-      "regular_price": 17.99,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties. Local"
-    },
-    {
-      "store": "met-market",
-      "item": "Terra Breads Granola",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9.32,
-        "per": "lb"
-      },
-      "regular_price": 10.79,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Rustichella d'Abruzzo Pasta",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 17.6,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.45,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Metropolitan Market 00 Pizza Dough Ball",
-      "item_key": null,
-      "category": "bakery",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.99,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Dietz & Watson Corned Beef or Pastrami",
-      "item_key": null,
-      "category": "meat",
-      "price": 18.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 18.99,
-        "per": "lb"
-      },
-      "regular_price": 19.99,
-      "percent_off": 5,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Sliced to order"
-    },
-    {
-      "store": "met-market",
-      "item": "Mifroma Raclette Slices",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 7,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 29.69,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Franz Bread",
-      "item_key": null,
-      "category": "bakery",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.99,
-        "per": "lb"
-      },
-      "regular_price": 6.59,
-      "percent_off": 9,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Cedar's Hommus, organic",
-      "item_key": null,
-      "category": "other",
-      "price": 7,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.6,
-        "per": "lb"
-      },
-      "regular_price": 9.58,
-      "percent_off": 27,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties. Save $2.58 on 2"
-    },
-    {
-      "store": "met-market",
-      "item": "UMYUM Plant-Based Butter or Cheese",
-      "item_key": null,
-      "category": "other",
-      "price": 6.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 7.1,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 14.63,
-        "per": "lb"
-      },
-      "regular_price": 9.19,
-      "percent_off": 29,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Truly Grass-Fed Natural Creamy Butter",
-      "item_key": "butter",
-      "category": "dairy-eggs",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": 6.79,
-      "percent_off": 27,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Hummus Goodness Hummus",
-      "item_key": null,
-      "category": "other",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.98,
-        "per": "lb"
-      },
-      "regular_price": 5.49,
-      "percent_off": 27,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties"
-    },
-    {
-      "store": "met-market",
-      "item": "Southern Comfort Egg Nog",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.25,
-        "per": "lb"
-      },
-      "regular_price": 5.79,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Original or spiced vanilla. Non-alcoholic"
-    },
-    {
-      "store": "met-market",
-      "item": "Beecher's Soup",
-      "item_key": null,
-      "category": "frozen",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 20,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.99,
-        "per": "lb"
-      },
-      "regular_price": 12.99,
-      "percent_off": 23,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Selected varieties. Local"
-    },
-    {
-      "store": "met-market",
-      "item": "Field Roast Plant-Based Holiday Roast",
-      "item_key": null,
-      "category": "other",
-      "price": 19.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9.99,
-        "per": "lb"
-      },
-      "regular_price": 22.49,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": ""
-    },
-    {
-      "store": "met-market",
-      "item": "Dufour Puff Pastry or Pie Shells",
-      "item_key": null,
-      "category": "frozen",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.66,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Save up to $5.50"
     },
     {
       "store": "central-coop",
@@ -13279,6 +12042,1277 @@
       "member_price": false,
       "valid_through": "2026-12-10",
       "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Uwajimaya's Sukiyaki Beef, family value pack",
+      "item_key": null,
+      "category": "meat",
+      "price": 11.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 11.49,
+        "per": "lb"
+      },
+      "regular_price": 13.49,
+      "percent_off": 15,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Thinly sliced daily in-house. Save $2.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Yamasa Sukiyaki Senka Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.92,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save $1.70"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Shimonita Konjac, noodle or cake, 9.17-14.1 oz",
+      "item_key": null,
+      "category": "other",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save up to $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "House Foods Organic Tofu, 12-14 oz",
+      "item_key": "tofu",
+      "category": "other",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.49,
+        "per": "each"
+      },
+      "regular_price": 3.19,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Soft, medium firm, firm or extra firm. Save 70¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Nappa Cabbage",
+      "item_key": "cabbage-napa",
+      "category": "produce",
+      "price": 0.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save up to 40¢/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Satsuma Stem and Leaf Mandarins",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save up to $1.50/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Satsuma Imo Japanese Sweet Potatoes",
+      "item_key": "sweet-potatoes",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save up to $1.50/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Heritage Berkshire Arabiki Sausage",
+      "item_key": null,
+      "category": "meat",
+      "price": 9,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9,
+        "per": "lb"
+      },
+      "regular_price": 9.98,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Hot or mild. Save 98¢ when you buy 2"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Thin Sliced Pork Legs",
+      "item_key": "pork-leg",
+      "category": "meat",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "For hot pot and shabu-shabu. Save $1.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kasuzuke Black Cod",
+      "item_key": "sablefish",
+      "category": "seafood",
+      "price": 23.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 23.99,
+        "per": "lb"
+      },
+      "regular_price": 26.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Marinated in sake lees in-house. Longline caught. Save $3.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Live Manila Steamer Clams",
+      "item_key": "clams",
+      "category": "seafood",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Locally grown. Save $1.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Steamed Tako Legs (Octopus)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 28.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 28.99,
+        "per": "lb"
+      },
+      "regular_price": 29.99,
+      "percent_off": 3,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Sashimi quality. Product of Japan. Previously frozen. Save $1.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Akita Otome Rice",
+      "item_key": "rice-short-grain",
+      "category": "pantry",
+      "price": 26.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": 33.99,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save $7.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Hikari Instant Miso Soup, 8 pc",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.49,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Assorted. Save $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Daisho Hot Pot Soup Base, 1.65 lb",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.99,
+        "per": "each"
+      },
+      "regular_price": 4.59,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Assorted. Save $1.60"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Maruchan Yakisoba Noodles, frozen, 3 pc",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.99,
+        "per": "each"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Shio salt, curry or original. Save $1.00",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "O'Tasty BBQ Pork Bun, frozen, 8 pc",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": 7.39,
+      "percent_off": 19,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save $1.40"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Huy Fong Sriracha",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 28,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.28,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save $2.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Huy Fong Chili Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Assorted. Save up to $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Yuzuco Super Juice, yuzu juice blend",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 11.06,
+        "per": "lb"
+      },
+      "regular_price": 13.49,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Cold-pressed yuzu blend for dressings, sauces and marinades. Save $4.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Nature's Soy Soymilk",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 0.5,
+        "unit": "gal"
+      },
+      "unit_price": {
+        "value": 2.11,
+        "per": "l"
+      },
+      "regular_price": 5.29,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Assorted. Save $1.30"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Boneless Beef Chuck Shoulder Roast",
+      "item_key": null,
+      "category": "meat",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 10.99,
+        "per": "lb"
+      },
+      "regular_price": 13.99,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Tasteful Selections Creamer Potatoes, organic",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.33,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Local. Grown in Washington. Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Pacific Foods Broth, organic",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.75,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties. Save up to $2.58 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Challenge Butter Sticks",
+      "item_key": "butter",
+      "category": "dairy-eggs",
+      "price": 7.99,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "lb"
+      },
+      "regular_price": 15.98,
+      "percent_off": 50,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Buy one get one free. Salted or unsalted. Save $7.99 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market French Baguette",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.91,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Organic Valley U.P. Eggnog",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3,
+        "per": "lb"
+      },
+      "regular_price": 6.89,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Pasta Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Everyday price. Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Icelandic Cod Fillet",
+      "item_key": "cod",
+      "category": "seafood",
+      "price": 25.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 25.99,
+        "per": "lb"
+      },
+      "regular_price": 29.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Fresh, wild-caught. Product of Iceland"
+    },
+    {
+      "store": "met-market",
+      "item": "Bunched Orange Carrots, organic",
+      "item_key": "carrots",
+      "category": "produce",
+      "price": 6,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 3,
+        "per": "each"
+      },
+      "regular_price": 7.98,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Grown in USA. Save $1.98 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "PuraVida Vegetable Blends, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.38,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Flame-grilled. Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Mifroma Swiss Fondue",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.13,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "De Cecco Pasta",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 17.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.74,
+        "per": "lb"
+      },
+      "regular_price": 7.98,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties. Save $1.98 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Peet's Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 16.88,
+        "per": "lb"
+      },
+      "regular_price": 23.49,
+      "percent_off": 19,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Rubicon Bakers Cupcakes",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.58,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Colossal Pomegranates",
+      "item_key": null,
+      "category": "produce",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.99,
+        "per": "each"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Grown in USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Boneless Pork Shoulder Roast",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 38,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Large Pink Grapefruit",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": 2.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Grown in USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Bone-In Leg of Lamb",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 13.99,
+        "per": "lb"
+      },
+      "regular_price": 15.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "No antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Fresh Manila Clams",
+      "item_key": "clams",
+      "category": "seafood",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Organic Girl Big Butter Lettuce",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Organic"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Unseasoned Ground Pork",
+      "item_key": "pork-ground",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Prepared in-house by the Butcher Shop"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Cod Parmesan",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Ready-to-cook from the Fish Market"
+    },
+    {
+      "store": "met-market",
+      "item": "Desert Glory Cherub Tomatoes",
+      "item_key": "tomatoes",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.2,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market Pork Shoulder for Stew",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "All-natural, no antibiotics or added hormones. Born, raised, harvested USA"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market 26/30 White Prawn, peeled and deveined",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 12.99,
+        "per": "each"
+      },
+      "regular_price": 16.99,
+      "percent_off": 24,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Previously frozen. Farm-raised, product of India. Package size not printed"
+    },
+    {
+      "store": "met-market",
+      "item": "Hothouse Bell Peppers",
+      "item_key": null,
+      "category": "produce",
+      "price": 4,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2,
+        "per": "each"
+      },
+      "regular_price": 4.98,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save $0.98 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Sliced White or Crimini Mushrooms",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6,
+        "per": "lb"
+      },
+      "regular_price": 7.98,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save $1.98 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "Tony's Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.65,
+        "per": "lb"
+      },
+      "regular_price": 17.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Local. Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Terra Breads Granola",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.32,
+        "per": "lb"
+      },
+      "regular_price": 10.79,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Rustichella d'Abruzzo Pasta",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.45,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Metropolitan Market 00 Pizza Dough Ball",
+      "item_key": null,
+      "category": "bakery",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": ""
+    },
+    {
+      "store": "met-market",
+      "item": "Dietz and Watson Corned Beef or Pastrami",
+      "item_key": null,
+      "category": "meat",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 18.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 5,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Sliced to order"
+    },
+    {
+      "store": "met-market",
+      "item": "Mifroma Raclette Slices",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 29.69,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Franz Bread",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 6.59,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Cedar's Hommus, organic",
+      "item_key": null,
+      "category": "other",
+      "price": 7,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.6,
+        "per": "lb"
+      },
+      "regular_price": 9.58,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties. Save $2.58 on 2"
+    },
+    {
+      "store": "met-market",
+      "item": "UMYUM Plant-Based Butter or Cheese",
+      "item_key": null,
+      "category": "other",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.1,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.63,
+        "per": "lb"
+      },
+      "regular_price": 9.19,
+      "percent_off": 29,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Truly Grass-Fed Natural Creamy Butter",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.98,
+        "per": "lb"
+      },
+      "regular_price": 6.79,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Hummus Goodness Hummus",
+      "item_key": null,
+      "category": "other",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": 5.49,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Southern Comfort Egg Nog",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": 5.79,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Original or spiced vanilla. Non-alcoholic"
+    },
+    {
+      "store": "met-market",
+      "item": "Beecher's Soup, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 12.99,
+      "percent_off": 23,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Local. Selected varieties"
+    },
+    {
+      "store": "met-market",
+      "item": "Field Roast Plant-Based Holiday Roast",
+      "item_key": null,
+      "category": "other",
+      "price": 19.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.99,
+        "per": "lb"
+      },
+      "regular_price": 22.49,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Hazelnut and cranberry"
+    },
+    {
+      "store": "met-market",
+      "item": "Dufour Puff Pastry or Pie Shells, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.66,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Save up to $5.50"
     }
   ]
 }
