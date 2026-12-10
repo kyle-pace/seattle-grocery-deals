@@ -1582,1077 +1582,6 @@
       "notes": "Home delivery add-on"
     },
     {
-      "store": "central-coop",
-      "item": "Organic Acorn Squash",
-      "item_key": "squash-winter",
-      "category": "produce",
-      "price": 1.69,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.69,
-        "per": "lb"
-      },
-      "regular_price": 2.49,
-      "percent_off": 32,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Hachiya Persimmons",
-      "item_key": "persimmons",
-      "category": "produce",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 4.99,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Zucchini",
-      "item_key": null,
-      "category": "produce",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.99,
-        "per": "lb"
-      },
-      "regular_price": 3.49,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Opal Apples",
-      "item_key": "apples",
-      "category": "produce",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.99,
-        "per": "lb"
-      },
-      "regular_price": 3.49,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Clementines",
-      "item_key": "mandarins",
-      "category": "produce",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.49,
-        "per": "lb"
-      },
-      "regular_price": 4.49,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Bartlett Pears",
-      "item_key": "pears",
-      "category": "produce",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": 2.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Persian Cucumbers",
-      "item_key": "cucumbers",
-      "category": "produce",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.49,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 30,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Baby Broccoli",
-      "item_key": null,
-      "category": "produce",
-      "price": 5,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.5,
-        "per": "each"
-      },
-      "regular_price": 7.98,
-      "percent_off": 37,
-      "member_price": false,
-      "valid_through": "2026-12-08",
-      "notes": "Weekly Produce Sale, valid at both stores; regular $3.99 each"
-    },
-    {
-      "store": "central-coop",
-      "item": "Applegate Pork Bacon",
-      "item_key": "bacon",
-      "category": "meat",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Nancy's Organic Cream Cheese",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 3.69,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.38,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Bonne Maman Fruit Curd or Preserves, 12.7-13 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Miss Jones Baking Co. Organic Frosting",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.69,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 11.29,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.06,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 2, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Bob's Red Mill Organic Flour",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.39,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 5,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 1.08,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 2, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Wholesome Organic Molasses",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 10.55,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Navitas Organics Unsweetened Cacao Powder",
-      "item_key": null,
-      "category": "pantry",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 19.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Pamela's Gluten-free Pancake & Baking Mix",
-      "item_key": null,
-      "category": "pantry",
-      "price": 16.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 4.25,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Simply Organic Ground Cinnamon",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.45,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 32.59,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Silk Plant-based Creamer",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 4.22,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Toby's Dressing & Dip",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.32,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Meyenberg Goat Milk Butter",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 6.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 12.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 4; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Valley Pasture-raised Ghee",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 13,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 15.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 4; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Fage Greek Yogurt",
-      "item_key": "yogurt",
-      "category": "dairy-eggs",
-      "price": 6.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.25,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Alexia Frozen Potatoes, 15-19 oz",
-      "item_key": null,
-      "category": "frozen",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 5, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Udi's Gluten-free Hamburger Buns, 10.4-10.8 oz",
-      "item_key": null,
-      "category": "bakery",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 5, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Smart Chicken Boneless & Skinless Breasts",
-      "item_key": "chicken-breast-boneless",
-      "category": "meat",
-      "price": 6.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 6.49,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 5; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Thousand Hills 90/10 Grass-fed Ground Beef",
-      "item_key": "beef-ground",
-      "category": "meat",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 12.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 5; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Equal Exchange Organic Hot Cocoa Mix or Baking Chips, 10-12 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 7.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Equal Exchange Organic Teas",
-      "item_key": null,
-      "category": "pantry",
-      "price": 8,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 20,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.2,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Equal Exchange Organic Coffee, 10-12 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 12.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic India Tulsi Tea",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.69,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 18,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.26,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Bob's Red Mill Organic Gluten-free Rolled Oats, 28-32 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 6.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Pachamama Organic Coffee",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 20.78,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Tazo Tea, 15-20 ct",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.49,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Equal Exchange Organic Coffee, bulk",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 13.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 6, selected varieties; per pound in bulk; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Field Day Organic Original Applesauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.29,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.86,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 7; everyday low price, Co+op Basics; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Joolies Organic Medjool Dates, 9-12 oz",
-      "item_key": null,
-      "category": "produce",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 7, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Muir Glen Organic Tomatoes, 14.5-15 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 2,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Field Day Classic Unsweetened Coconut Milk",
-      "item_key": "coconut-milk",
-      "category": "pantry",
-      "price": 2.79,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 13.5,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 6.99,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8; everyday low price, Co+op Basics; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Maranatha Organic Peanut Butter",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Dr. Bronner's Organic Whole Kernel Virgin Coconut Oil",
-      "item_key": null,
-      "category": "pantry",
-      "price": 14.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 30,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 16.9,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Spectrum Organic Extra Virgin Olive Oil",
-      "item_key": null,
-      "category": "pantry",
-      "price": 16.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 25.4,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 22.62,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Rolled Oats, bulk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.69,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.69,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Light Brown Sugar, bulk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.19,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.19,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Organic Walnut Halves & Pieces, bulk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 7.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Field Day Organic Beans",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.69,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.8,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; everyday low price, Co+op Basics; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Pacific Foods Organic Broth",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.79,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 4,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op",
-      "vegetarian": false
-    },
-    {
-      "store": "central-coop",
-      "item": "Woodstock Organic Olives, 8.4-8.5 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Fishwife Tinned Fish, 1.73-4.2 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Montebello Organic Pasta",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.39,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.39,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Patagonia Provisions Tinned Seafood",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4.2,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 22.82,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Rao's Pasta Sauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.33,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "Kerrygold Pure Irish Butter",
-      "item_key": "butter",
-      "category": "dairy-eggs",
-      "price": 4.69,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9.38,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 12, selected varieties; not all items carried by Central Co-op"
-    },
-    {
-      "store": "central-coop",
-      "item": "King Arthur Baking Company Flour",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 5,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 1.1,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "NCG Co+op Deals flyer page 12; not all items carried by Central Co-op"
-    },
-    {
       "store": "lams",
       "item": "Savoy Coconut Cream, large",
       "item_key": "coconut-milk",
@@ -13119,6 +12048,1081 @@
       "member_price": false,
       "valid_through": "2026-12-15",
       "notes": "Page 4"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Kabocha Squash",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": 2.49,
+      "percent_off": 32,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Meyer Lemons",
+      "item_key": "lemons",
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.49,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Zucchini",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": 3.49,
+      "percent_off": 43,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Opal Apples",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.49,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Clementines",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.49,
+        "per": "lb"
+      },
+      "regular_price": 4.49,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Bunched Spinach",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.99,
+        "per": "each"
+      },
+      "regular_price": 3.49,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Raspberries",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 13.31,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores; the page prints the regular price as $5.99/lb against a per-container sale price, so it is left out"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Eggplant",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "Weekly Produce Sale, valid at both stores"
+    },
+    {
+      "store": "central-coop",
+      "item": "Applegate Pork Bacon",
+      "item_key": "bacon",
+      "category": "meat",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 11.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Nancy's Organic Cream Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.38,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Bonne Maman Fruit Curd or Preserves, 12.7-13 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 1, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Miss Jones Baking Co. Organic Frosting",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.29,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.06,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 2, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Bob's Red Mill Organic Flour",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.39,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.08,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 2, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Wholesome Organic Molasses",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 10.55,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Navitas Organics Unsweetened Cacao Powder",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 19.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Pamela's Gluten-free Pancake & Baking Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Simply Organic Ground Cinnamon",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.45,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 32.59,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 3; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Silk Plant-based Creamer",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 4.22,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Toby's Dressing & Dip",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.32,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Meyenberg Goat Milk Butter",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Valley Pasture-raised Ghee",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 15.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Fage Greek Yogurt",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 4, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Alexia Frozen Potatoes, 15-19 oz",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Udi's Gluten-free Hamburger Buns, 10.4-10.8 oz",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Smart Chicken Boneless & Skinless Breasts",
+      "item_key": "chicken-breast-boneless",
+      "category": "meat",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Thousand Hills 90/10 Grass-fed Ground Beef",
+      "item_key": "beef-ground",
+      "category": "meat",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 5; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Hot Cocoa Mix or Baking Chips, 10-12 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 7.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Teas",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.2,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Coffee, 10-12 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 12.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic India Tulsi Tea",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.26,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Bob's Red Mill Organic Gluten-free Rolled Oats, 28-32 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Pachamama Organic Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 20.78,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Tazo Tea, 15-20 ct",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.49,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Equal Exchange Organic Coffee, bulk",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 13.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 6, selected varieties; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Field Day Organic Original Applesauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.86,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 7; everyday low price, Co+op Basics; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Joolies Organic Medjool Dates, 9-12 oz",
+      "item_key": null,
+      "category": "produce",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 7, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Muir Glen Organic Tomatoes, 14.5-15 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Field Day Classic Unsweetened Coconut Milk",
+      "item_key": "coconut-milk",
+      "category": "pantry",
+      "price": 2.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13.5,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 6.99,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; everyday low price, Co+op Basics; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Maranatha Organic Peanut Butter",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Dr. Bronner's Organic Whole Kernel Virgin Coconut Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 30,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 16.9,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Spectrum Organic Extra Virgin Olive Oil",
+      "item_key": null,
+      "category": "pantry",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.4,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 22.62,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Rolled Oats, bulk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Light Brown Sugar, bulk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.19,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.19,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Organic Walnut Halves & Pieces, bulk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 8; per pound in bulk; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Field Day Organic Beans",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; everyday low price, Co+op Basics; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Pacific Foods Organic Broth",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op",
+      "vegetarian": false
+    },
+    {
+      "store": "central-coop",
+      "item": "Woodstock Organic Olives, 8.4-8.5 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Fishwife Tinned Fish, 1.73-4.2 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Montebello Organic Pasta",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.39,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.39,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Patagonia Provisions Tinned Seafood",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4.2,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.82,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Rao's Pasta Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 9, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "Kerrygold Pure Irish Butter",
+      "item_key": "butter",
+      "category": "dairy-eggs",
+      "price": 4.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.38,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 12, selected varieties; not all items carried by Central Co-op"
+    },
+    {
+      "store": "central-coop",
+      "item": "King Arthur Baking Company Flour",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-15",
+      "notes": "NCG Co+op Deals flyer page 12; not all items carried by Central Co-op"
     }
   ]
 }
