@@ -27,9 +27,9 @@
       "pending": {
         "since": "2026-12-10T08:13:38.536Z",
         "live_before": "2026-12-02|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_A.pdf https://www.centralcoop.coop/freshdeals",
-        "fires": 2,
-        "fired_at": "2026-12-11T01:58:28.919Z",
-        "session": "https://claude.ai/code/cse_015KDcQFCYEKxFwiNoqipBZ1"
+        "fires": 3,
+        "fired_at": "2026-12-11T17:59:41.933Z",
+        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
       }
     },
     "smith-brothers": {
@@ -40,7 +40,7 @@
       "seen_at": "2026-11-28T16:23:20.832Z",
       "updated_at": "2026-11-28T22:35:20.721Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-11T01:58:28.919Z",
+      "error_at": "2026-12-11T17:59:41.933Z",
       "error_since": "2026-12-08T19:46:04.741Z"
     },
     "met-market": {
@@ -63,49 +63,62 @@
         "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796941768158-A79MC9B1RRF0R0HSX01M/121126+WA+HMart+Weekly_eng.jpg"
       ],
       "seen_at": "2026-12-11T01:58:28.919Z",
-      "updated_at": "2026-12-04T19:24:59.998Z",
-      "pending": {
-        "since": "2026-12-11T01:58:28.919Z",
-        "live_before": "2026-12-04|https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796338510394-6CS2JHTW8LD0V8N268PX/120426+WA+HMart+Weekly_eng.jpg https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796338500149-YZPX5A9QUBH2EDWWF723/120426+WA+HMart+Weekly.jpg https://www.hmartus.com/weekly-sale-wa",
-        "fires": 1,
-        "fired_at": "2026-12-11T01:58:28.919Z",
-        "session": "https://claude.ai/code/cse_015KDcQFCYEKxFwiNoqipBZ1"
-      }
+      "updated_at": "2026-12-11T17:59:41.933Z"
     },
     "99-ranch": {
-      "fingerprint": "6e3a7b265e1a0cc1",
+      "fingerprint": "3216fdfd9d6f469a",
       "matches": [
-        "img.awsprod.99ranch.com/33853ffffd834200aa5d4346eaf6e316.jpeg",
-        "img.awsprod.99ranch.com/64c23924d6c04a59823e532786d54b66.jpeg",
-        "img.awsprod.99ranch.com/7c625d7104434948b9fc07de516208eb.jpeg",
-        "img.awsprod.99ranch.com/80175c344faf47dd9850eb3bc89f1e56.jpeg",
-        "img.awsprod.99ranch.com/938a64263a484efcb41ac27d6121e701.jpeg",
-        "img.awsprod.99ranch.com/9d57c6f2da4f42d18a98ef4ecaf20b13.jpeg",
-        "img.awsprod.99ranch.com/a575d35b56a74934b2601f80a33078f7.jpeg",
-        "img.awsprod.99ranch.com/a584a381193142dfbd05c22c991cad7b.jpeg",
-        "img.awsprod.99ranch.com/c4799eb58cb24d029ee2e4f769a17b7e.jpeg",
-        "img.awsprod.99ranch.com/c9c0ccf7acde4bb4970c5154aeaa0e25.jpeg",
-        "img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg"
+        "img.awsprod.99ranch.com/0eb19839d4e74665abbdfa330331c2d3.jpeg",
+        "img.awsprod.99ranch.com/1252be0375814dbf9ec2a1785074f72a.jpeg",
+        "img.awsprod.99ranch.com/153519247e324c299962788fc795e753.jpeg",
+        "img.awsprod.99ranch.com/3a36f34f77114f3cbea465ed8d7220bc.jpeg",
+        "img.awsprod.99ranch.com/59d5fbf5bbf847aea6735f0cf74cbc3b.jpeg",
+        "img.awsprod.99ranch.com/7a18dfb14479447e9b46c317a720064d.jpeg",
+        "img.awsprod.99ranch.com/a9878bbaa1fe46b8afbd7c910fbc2708.jpeg",
+        "img.awsprod.99ranch.com/afb7d8e991e74dc8a5367008db10f5ec.jpeg",
+        "img.awsprod.99ranch.com/c123d5dd04004ce8a884606dd9259c01.jpeg",
+        "img.awsprod.99ranch.com/e88978d6e2014656976b217354f7d174.jpeg"
       ],
-      "seen_at": "2026-12-04T19:24:59.998Z",
-      "updated_at": "2026-12-05T02:02:53.231Z"
+      "seen_at": "2026-12-11T17:59:41.933Z",
+      "updated_at": "2026-12-05T02:02:53.231Z",
+      "pending": {
+        "since": "2026-12-11T17:59:41.933Z",
+        "live_before": "2026-12-04|https://img.awsprod.99ranch.com/938a64263a484efcb41ac27d6121e701.jpeg https://img.awsprod.99ranch.com/c9c0ccf7acde4bb4970c5154aeaa0e25.jpeg https://img.awsprod.99ranch.com/c4799eb58cb24d029ee2e4f769a17b7e.jpeg https://img.awsprod.99ranch.com/7c625d7104434948b9fc07de516208eb.jpeg https://img.awsprod.99ranch.com/64c23924d6c04a59823e532786d54b66.jpeg https://img.awsprod.99ranch.com/a575d35b56a74934b2601f80a33078f7.jpeg https://img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg https://img.awsprod.99ranch.com/33853ffffd834200aa5d4346eaf6e316.jpeg https://img.awsprod.99ranch.com/80175c344faf47dd9850eb3bc89f1e56.jpeg https://img.awsprod.99ranch.com/9d57c6f2da4f42d18a98ef4ecaf20b13.jpeg https://img.awsprod.99ranch.com/a584a381193142dfbd05c22c991cad7b.jpeg https://www.99ranch.com/stores/promotions/1791",
+        "fires": 1,
+        "fired_at": "2026-12-11T17:59:41.933Z",
+        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
+      }
     },
     "viet-wah": {
-      "fingerprint": "b7d80fa6118185c6",
+      "fingerprint": "160ff12189e5c0ce",
       "matches": [
-        "single-post/weekly-ad-dec-4-10-2026",
-        "single-post/weekly-ad-nov-27-dec-3-2026"
+        "single-post/weekly-ad-dec-11-17-2026",
+        "single-post/weekly-ad-dec-4-10-2026"
       ],
-      "seen_at": "2026-12-04T10:14:14.064Z",
-      "updated_at": "2026-12-04T19:24:59.998Z"
+      "seen_at": "2026-12-11T17:59:41.933Z",
+      "updated_at": "2026-12-04T19:24:59.998Z",
+      "pending": {
+        "since": "2026-12-11T17:59:41.933Z",
+        "live_before": "2026-12-04|https://static.wixstatic.com/media/d268df_20c4afca2ea845a29646480bf1caa9e8~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-4-10-2026",
+        "fires": 1,
+        "fired_at": "2026-12-11T17:59:41.933Z",
+        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
+      }
     },
     "asian-family-market": {
-      "fingerprint": "cd0148946dc23317",
+      "fingerprint": "729b18169bb5e0b3",
       "matches": [
-        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-17\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/2298206dc291472532663a846fe76cf1_WA__124_124.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/b46237289fe5a3f91b54f13856d9d29d_WA__1127_129.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/6d73202c13a66816b65352e519398f3b_Bellevue1127_21.png\",\"display_order\":2}]"
+        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-24\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/ed236420d6b043acae64d9884a083691_pms.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/5e2f0878f9fc76a312013ad252ebd979_sea_geo_.png\",\"display_order\":1}]"
       ],
-      "seen_at": "2026-12-04T10:14:14.064Z",
-      "updated_at": "2026-12-04T19:24:59.998Z"
+      "seen_at": "2026-12-11T17:59:41.933Z",
+      "updated_at": "2026-12-04T19:24:59.998Z",
+      "pending": {
+        "since": "2026-12-11T17:59:41.933Z",
+        "live_before": "2026-12-04|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/2298206dc291472532663a846fe76cf1_WA__124_124.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/b46237289fe5a3f91b54f13856d9d29d_WA__1127_129.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/6d73202c13a66816b65352e519398f3b_Bellevue1127_21.png",
+        "fires": 1,
+        "fired_at": "2026-12-11T17:59:41.933Z",
+        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
+      }
     }
   },
   "reports": {},
@@ -118,15 +131,6 @@
       "since": "2026-12-09T04:43:33.360Z",
       "notified_at": "2026-12-09T04:43:39.780Z",
       "issue": 79
-    },
-    "overdue:seafood-city:2026-12-09": {
-      "store": "seafood-city",
-      "kind": "overdue",
-      "title": "Seafood City: sale ended Dec 9, no new flyer read",
-      "body": "The sale on the site ended Dec 9 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
-      "since": "2026-12-11T01:58:28.919Z",
-      "issue": 81,
-      "notified_at": "2026-12-11T01:58:38.216Z"
     }
   },
   "resolved": []
