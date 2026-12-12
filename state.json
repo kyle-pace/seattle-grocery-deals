@@ -1,12 +1,21 @@
 {
   "stores": {
     "lams": {
-      "fingerprint": "aac87cd5a2526898",
+      "fingerprint": "111c3fa9df38445c",
       "matches": [
-        "wp-content/uploads/2025/04/930213458_1854863019772184_2033458362774958137_n.jpg"
+        "wp-content/uploads/2019/06/929522391_1204559571998362_6141913309753476104_n.jpg",
+        "wp-content/uploads/2019/06/934775842_1628675208550701_8664607710295337189_n.jpg",
+        "wp-content/uploads/2025/04/929522587_1870599264094161_5933176197617936381_n.jpg"
       ],
-      "seen_at": "2026-12-04T10:14:14.064Z",
-      "updated_at": "2026-12-04T19:24:59.998Z"
+      "seen_at": "2026-12-12T09:25:49.136Z",
+      "updated_at": "2026-12-04T19:24:59.998Z",
+      "pending": {
+        "since": "2026-12-12T09:25:49.136Z",
+        "live_before": "2026-12-04|https://www.lamsseafood.com/wp-content/uploads/2019/06/1854862116438941.jpg https://www.lamsseafood.com/wp-content/uploads/2025/04/930213458_1854863019772184_2033458362774958137_n.jpg https://lamsseafood.com/specials",
+        "fires": 1,
+        "fired_at": "2026-12-12T09:25:49.136Z",
+        "session": "https://claude.ai/code/cse_015KDcQDxFjAAzWs5kCNK2Q4"
+      }
     },
     "uwajimaya": {
       "fingerprint": "21213e7da995f9cf",
@@ -40,7 +49,7 @@
       "seen_at": "2026-11-28T16:23:20.832Z",
       "updated_at": "2026-11-28T22:35:20.721Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-11T17:59:41.933Z",
+      "error_at": "2026-12-12T09:25:49.136Z",
       "error_since": "2026-12-08T19:46:04.741Z"
     },
     "met-market": {
@@ -80,14 +89,7 @@
         "img.awsprod.99ranch.com/e88978d6e2014656976b217354f7d174.jpeg"
       ],
       "seen_at": "2026-12-11T17:59:41.933Z",
-      "updated_at": "2026-12-05T02:02:53.231Z",
-      "pending": {
-        "since": "2026-12-11T17:59:41.933Z",
-        "live_before": "2026-12-04|https://img.awsprod.99ranch.com/938a64263a484efcb41ac27d6121e701.jpeg https://img.awsprod.99ranch.com/c9c0ccf7acde4bb4970c5154aeaa0e25.jpeg https://img.awsprod.99ranch.com/c4799eb58cb24d029ee2e4f769a17b7e.jpeg https://img.awsprod.99ranch.com/7c625d7104434948b9fc07de516208eb.jpeg https://img.awsprod.99ranch.com/64c23924d6c04a59823e532786d54b66.jpeg https://img.awsprod.99ranch.com/a575d35b56a74934b2601f80a33078f7.jpeg https://img.awsprod.99ranch.com/ea4fa585b37c4f7b81c02f16a95d2f5c.jpeg https://img.awsprod.99ranch.com/33853ffffd834200aa5d4346eaf6e316.jpeg https://img.awsprod.99ranch.com/80175c344faf47dd9850eb3bc89f1e56.jpeg https://img.awsprod.99ranch.com/9d57c6f2da4f42d18a98ef4ecaf20b13.jpeg https://img.awsprod.99ranch.com/a584a381193142dfbd05c22c991cad7b.jpeg https://www.99ranch.com/stores/promotions/1791",
-        "fires": 1,
-        "fired_at": "2026-12-11T17:59:41.933Z",
-        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
-      }
+      "updated_at": "2026-12-12T09:25:49.136Z"
     },
     "viet-wah": {
       "fingerprint": "160ff12189e5c0ce",
@@ -96,14 +98,7 @@
         "single-post/weekly-ad-dec-4-10-2026"
       ],
       "seen_at": "2026-12-11T17:59:41.933Z",
-      "updated_at": "2026-12-04T19:24:59.998Z",
-      "pending": {
-        "since": "2026-12-11T17:59:41.933Z",
-        "live_before": "2026-12-04|https://static.wixstatic.com/media/d268df_20c4afca2ea845a29646480bf1caa9e8~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-4-10-2026",
-        "fires": 1,
-        "fired_at": "2026-12-11T17:59:41.933Z",
-        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
-      }
+      "updated_at": "2026-12-12T09:25:49.136Z"
     },
     "asian-family-market": {
       "fingerprint": "729b18169bb5e0b3",
@@ -111,14 +106,7 @@
         "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-24\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/ed236420d6b043acae64d9884a083691_pms.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/5e2f0878f9fc76a312013ad252ebd979_sea_geo_.png\",\"display_order\":1}]"
       ],
       "seen_at": "2026-12-11T17:59:41.933Z",
-      "updated_at": "2026-12-04T19:24:59.998Z",
-      "pending": {
-        "since": "2026-12-11T17:59:41.933Z",
-        "live_before": "2026-12-04|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/2298206dc291472532663a846fe76cf1_WA__124_124.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/b46237289fe5a3f91b54f13856d9d29d_WA__1127_129.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/6d73202c13a66816b65352e519398f3b_Bellevue1127_21.png",
-        "fires": 1,
-        "fired_at": "2026-12-11T17:59:41.933Z",
-        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
-      }
+      "updated_at": "2026-12-12T09:25:49.136Z"
     }
   },
   "reports": {},
@@ -131,6 +119,15 @@
       "since": "2026-12-09T04:43:33.360Z",
       "notified_at": "2026-12-09T04:43:39.780Z",
       "issue": 79
+    },
+    "stuck:central-coop:aba0c35f21973d7f": {
+      "store": "central-coop",
+      "kind": "stuck",
+      "title": "Central Co-op: new flyer spotted, update never landed",
+      "body": "The routine was started 3 times since 2026-12-10 and the site still has the old flyer. Last run: https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x",
+      "since": "2026-12-12T09:25:49.136Z",
+      "issue": 82,
+      "notified_at": "2026-12-12T09:25:56.186Z"
     }
   },
   "resolved": []
