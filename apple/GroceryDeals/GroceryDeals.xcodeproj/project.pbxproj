@@ -505,7 +505,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX)";
 				PRODUCT_NAME = GroceryDeals;
 				SDKROOT = iphoneos;
@@ -527,7 +527,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX).widget";
 				PRODUCT_NAME = DealsWidget;
 				SDKROOT = iphoneos;
@@ -618,7 +618,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX).widget";
 				PRODUCT_NAME = DealsWidget;
 				SDKROOT = iphoneos;
@@ -708,7 +708,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX)";
 				PRODUCT_NAME = GroceryDeals;
 				SDKROOT = iphoneos;
