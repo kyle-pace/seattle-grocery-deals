@@ -38,6 +38,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
+import { liveKey } from "./live-key.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -59,11 +60,11 @@ state.stores ??= {};
 const now = new Date(option("now", "") || Date.now());
 const nowIso = now.toISOString();
 
-// The newest flyer start date per store in the latest week file: how we know an update landed.
+// What each store has live in the latest week file: how we know an update landed (live-key.mjs).
 const weeksDir = join(ROOT, "data", "weeks");
 const latestWeekFile = readdirSync(weeksDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().pop();
 const latestWeek = JSON.parse(readFileSync(join(weeksDir, latestWeekFile), "utf8"));
-const liveFrom = Object.fromEntries(latestWeek.flyers.map((f) => [f.store, `${f.valid_from ?? ""}|${(f.links ?? []).map((l) => l.url).join(" ")}`]));
+const liveFrom = Object.fromEntries(latestWeek.flyers.map((f) => [f.store, liveKey(latestWeek, f.store)]));
 
 let browser = null;
 async function rendered(url, click) {
