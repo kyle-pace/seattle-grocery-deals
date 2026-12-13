@@ -3,6 +3,7 @@
 tile.openstreetmap.org # map tiles on /map/ and store pages (in use before this file existed)
 # basemaps.cartocdn.com was approved 2026-11-14 but now needs an API key, so it isn't used.
 # The app's runtime calls are listed too, though the CI check only sees the site's HTML and CSS.
+# mcp.seattlegrocery.deals is this project's own Worker (reports, "Get in touch"), so it isn't listed. The Worker files contact messages in Jira (kylepace.atlassian.net) from the server; the browser never calls Jira. Kyle asked for a Jira space for it, 2026-12-13.
 
 # Findish's list lookup (POST recipeaha.com/api/with; it was kylepace.dev/recipe-search/ until 2026-11-16, same service, moved to its own domain), from the app's "Recipes with your list", only on a tap. Approved by Kyle, 2026-11-14.
 recipeaha.com

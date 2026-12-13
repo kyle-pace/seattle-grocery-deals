@@ -817,3 +817,24 @@ main .wrap > h3, .privacy-page h3 { font-size: 1.125rem; line-height: 1.3; margi
 .map-cta { margin: var(--s-l) 0 0; }
 .map .leaflet-bar a { background: var(--surface); color: var(--ink); border-color: var(--line); }
 .map .leaflet-control-attribution { background: color-mix(in srgb, var(--surface) 85%, transparent); color: var(--muted); }
+
+/* "Get in touch" (/contact/, contact.js). Plain fields in the page's own type, full width up to
+   the reading measure; the error says what's wrong in words, with a mark, not color alone. */
+.contact-form { display: grid; gap: var(--s-l); max-width: var(--measure); margin-top: var(--s-l); }
+.contact-form[hidden] { display: none; }
+.cf-field { display: grid; gap: 0.35rem; }
+.cf-field label { font-weight: 700; color: var(--ink); }
+.cf-optional { font-weight: 400; color: var(--muted); }
+.cf-hint { margin: 0; color: var(--muted); font-size: 0.9375rem; }
+.contact-form select, .contact-form textarea, .contact-form input { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--muted); border-radius: var(--r-m); padding: 0.65rem 0.8rem; min-height: 48px; width: 100%; box-sizing: border-box; }
+.contact-form textarea { resize: vertical; min-height: 9rem; line-height: 1.45; }
+.contact-form [aria-invalid="true"] { border: 2px solid var(--bad-mark); }
+.cf-error { margin: 0; color: var(--bad-text); font-weight: 600; }
+.cf-error:empty { display: none; }
+.cf-error::before { content: "⚠ "; }
+.contact-form .btn { justify-self: start; cursor: pointer; font: inherit; font-weight: 700; }
+.contact-form .btn[disabled] { opacity: 1; cursor: progress; }
+.cf-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.contact-done { margin-top: var(--s-l); }
+.contact-done p { margin: 0; }
+.contact-alt { margin-top: var(--s-xl); color: var(--text-body); max-width: var(--measure); }

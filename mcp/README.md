@@ -8,6 +8,8 @@ It is a small Cloudflare Worker with no data of its own. Every answer comes from
 
 It also takes "Think this is wrong?" reports from the site and the app (`src/reports.js`): `POST /report` with `{"store": "<id>", "about": "flyer"}`, and `GET /reports` for the flyer watcher, which checks each reported store and alerts the owner. Per store it keeps a count and the first and latest times, for a week, in the `REPORTS` KV namespace; nothing about who reported.
 
+It also carries the site's "Get in touch" form (`src/contact.js`, since 2026-12-13): `POST /contact` with `{"kind": "feedback", "note": "...", "email"?, "store"?, "deal"?, "page"?, "app"?}` files a request in Kyle's Jira Service Management, in the Seattle Grocery Deals space (project key `SGD`), as the request type named for its kind, with a label (`src/jira.js`, the one file that talks to Jira; ported from Recipe Aha's). It needs the Worker secrets `JIRA_EMAIL` and `JIRA_API_TOKEN` (from the key store, set with `npx wrangler secret put` in `mcp/`, never in Git) and the two rate limits in `wrangler.jsonc` (3 a minute per visitor, 20 a minute for everyone). Without them, or before the SGD space exists, it answers 503 or 502 and the form says to email hello@seattlegrocery.deals. Nothing about a message is logged but a status and a short reason.
+
 ## Tools
 
 | Tool | What it answers |
