@@ -1,20 +1,15 @@
-Thanks for trying Seattle Grocery Deals! It gathers this week's sales from Seattle-area Asian markets, seafood shops and co-ops, read from each store's own flyer, so you know where to shop before you go.
+This is Grocery Deals 1.0, the version going to the App Store. Thanks for testing it first.
 
-New in this build:
-- A shorter name on your Home Screen: Grocery Deals.
-- Recipe ideas: swipe up on a deal for recipes from independent cooks that use it. Tap Something else for more. Store pages and your list suggest recipes too.
-- Plan my trip: with two or more things on your list, the List tab shows which of your stores has the most of it on sale.
-- Your list and stores stay the same on your iPhone and iPad through your own iCloud.
-- Widgets: Best This Week (now following your stores, also on the Lock Screen) and your grocery list. Plus an Add to List control for Control Center and the Action button.
-- Ask Siri: "What's on sale in Grocery Deals", "Plan my trip in Grocery Deals", "What on my list is on sale in Grocery Deals".
-- Think a store's new flyer should be in by now? Tap "Think this is wrong?" under it.
-- The heart now has a tip jar, if you'd like to chip in. Send feedback moved to Settings.
+New since the last beta:
+- Get in touch: Settings has Send feedback and Report a problem, and every deal has Report a wrong price. Messages go straight to the help desk.
+- Weekly ads and recipe ideas now open in Safari.
+- Bigger tap targets for Report a wrong price, Something else under recipe ideas, and the arrows on your trip plan.
 
-Things to try:
-- Pick the stores you actually shop at, then check This week to see which one has the best week.
-- Tap + on a few deals to build a list, then open the app on your iPad.
-- Add a widget to your Home or Lock Screen.
+Please try:
+- Send a message from Settings > Report a problem, and report a wrong price from any deal.
+- Open a store's weekly ad and a recipe idea, then come back to the app.
+- Tap the small buttons above with VoiceOver or large text on, if you use them.
 
 Good to know: prices come straight from the flyers, so double-check in store.
 
-Tell me what's confusing, what's missing, or which store to add next. Take a screenshot in the app to send feedback through TestFlight, or email hello@seattlegrocery.deals.
+Take a screenshot in the app to send feedback through TestFlight, or email hello@seattlegrocery.deals.
