@@ -860,6 +860,7 @@ private struct TripCard: View {
             Button { openStore(s.store.id) } label: {
                 Image(systemName: "chevron.right").font(.app(.subheadline, .semibold)).foregroundStyle(Palette.muted)
                     .frame(minWidth: 44, minHeight: 44)
+                    .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Open \(s.store.name)")

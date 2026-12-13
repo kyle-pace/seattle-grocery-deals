@@ -332,9 +332,12 @@ struct DealDetail: View {
                         }
                         .buttonStyle(.glass)
                     }
-                    Button("Report a wrong price", systemImage: "exclamationmark.bubble") { reporting = true }
+                    Button { reporting = true } label: {
+                        Label("Report a wrong price", systemImage: "exclamationmark.bubble")
+                            .frame(minHeight: 44)
+                            .contentShape(Rectangle())
+                    }
                         .font(.app(.subheadline, .semibold))
-                        .frame(minHeight: 44)
                         .accessibilityHint("Opens a form to tell us this deal is wrong")
 
                     // Swipe the sheet up: what to cook with it (the recipe search's ideas).
@@ -533,6 +536,7 @@ struct RecipeIdeas: View {
         } label: {
             Label("Something else", systemImage: "arrow.triangle.2.circlepath")
                 .font(.app(.subheadline, .semibold)).frame(minHeight: 44)
+                .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .foregroundStyle(Palette.accent)
