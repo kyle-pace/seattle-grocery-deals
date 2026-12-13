@@ -394,6 +394,21 @@ const DISPLAY_PANEL = `<button class="dp-toggle" type="button" popovertarget="di
   <p class="dp-note">Saved in this browser only.</p>
 </div>`;
 
+// The app: public beta on TestFlight until it's in the App Store. Launch day is one setting:
+// put the app's Apple ID (the number in its App Store link, also in App Store Connect under
+// App Information) in config/site.json's "app_store_id". That turns the /app/ page's
+// TestFlight badge into Apple's App Store badge, swaps our own phone banner for Safari's
+// Smart App Banner (the apple-itunes-app meta tag on every page), and changes the "beta"
+// wording on About, How it works and the structured data. Empty means beta.
+const APP_STORE_ID = String(cfg.site.app_store_id ?? "").trim();
+if (APP_STORE_ID && !/^\d{6,12}$/.test(APP_STORE_ID)) throw new Error(`config/site.json app_store_id must be the app's numeric Apple ID, got "${APP_STORE_ID}"`);
+const APP_LIVE = Boolean(APP_STORE_ID);
+const APP_STORE_URL = APP_LIVE ? `https://apps.apple.com/us/app/seattle-grocery-deals/id${APP_STORE_ID}` : "";
+const TESTFLIGHT_URL = cfg.site.testflight_url;
+const APP_INSTALL_URL = APP_LIVE ? APP_STORE_URL : TESTFLIGHT_URL;
+// "Free on the App Store" once it's out, "Free beta" before.
+const APP_STATUS = APP_LIVE ? "Free for iPhone and iPad" : "Free beta for iPhone and iPad";
+
 function page({ title, path, section = path, body, wrap = true, description, map = false, extraScript = null, bodyClass = "", pageId = "", image = null, imageAlt = "", ogTitle = null, head = "", noindex = false, jsonld = null, analytics = true, fullTitle = null }) {
   // fullTitle replaces the whole <title> (the home page, so search results say what the site is).
   const full = fullTitle ?? (title ? `${title} | ${cfg.site.title}` : cfg.site.title);
@@ -414,7 +429,8 @@ function page({ title, path, section = path, body, wrap = true, description, map
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${esc(pageUrl)}">
+${APP_LIVE ? `<meta name="apple-itunes-app" content="app-id=${APP_STORE_ID}">
+` : ""}<link rel="canonical" href="${esc(pageUrl)}">
 <meta property="og:site_name" content="${esc(cfg.site.title)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -457,11 +473,11 @@ ${head}` : ""}${map ? `
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ""}${pageId ? ` data-page="${pageId}"` : ""}>
 <a class="skip" href="#main">Skip to content</a>
-${section === "app/" ? "" : `<aside class="app-banner" data-app-banner hidden aria-label="The app for iPhone and iPad">
+${section === "app/" || APP_LIVE ? "" : `<aside class="app-banner" data-app-banner hidden aria-label="The app for iPhone and iPad">
   <div class="wrap app-banner-in">
     <button type="button" class="app-banner-x" data-app-banner-close aria-label="Hide this banner"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     ${LOGO}
-    <p><strong>Seattle Grocery Deals app</strong><span>Free beta for iPhone and iPad</span></p>
+    <p><strong>Seattle Grocery Deals app</strong><span>${APP_STATUS}</span></p>
     <a class="app-banner-get" href="${url("app/")}">Get<span class="sr-only"> the app</span></a>
   </div>
 </aside>
@@ -478,7 +494,7 @@ ${section === "app/" ? "" : `<aside class="app-banner" data-app-banner hidden ar
 ${wrap ? `<div class="wrap">\n${body}\n</div>` : body}
 </main>
 <footer class="site-foot"><div class="wrap">
-  <nav aria-label="More"><a href="${url("map/")}">Map</a><a href="${url("markets/")}">Farmers markets</a><a href="${url("shops/")}">Shops worth a trip</a><a href="${url("weeks/")}">Past weeks</a><a href="${url("app/")}">iPhone app</a>${cfg.site.mcp_url ? `<a href="${url("mcp/")}">AI assistants</a>` : ""}<a href="${url("how-it-works/")}">How it works</a><a href="${url("about/")}">About</a>${cfg.site.mcp_url ? `<a href="${url("contact/")}">Get in touch</a>` : ""}<a href="${url("food-help/")}" data-no-track>Food benefit programs</a><a href="${url("privacy/")}">Privacy</a><a href="${url("accessibility/")}">Accessibility</a>${SEASONS_NOW.map((s) => `<a href="${url(`${s.slug}/`)}">${esc(s.label)}</a>`).join("")}<a href="${esc(cfg.site.repo_url)}">Source</a></nav>
+  <nav aria-label="More"><a href="${url("map/")}">Map</a><a href="${url("markets/")}">Farmers markets</a><a href="${url("shops/")}">Shops worth a trip</a><a href="${url("weeks/")}">Past weeks</a><a href="${url("app/")}">iPhone app</a>${cfg.site.mcp_url ? `<a href="${url("mcp/")}">AI assistants</a>` : ""}<a href="${url("how-it-works/")}">How it works</a><a href="${url("about/")}">About</a>${cfg.site.mcp_url ? `<a href="${url("contact/")}">Get in touch</a>` : ""}<a href="${url("food-help/")}" data-no-track>Food benefit programs</a><a href="${url("support/")}">Help</a><a href="${url("privacy/")}">Privacy</a><a href="${url("accessibility/")}">Accessibility</a>${SEASONS_NOW.map((s) => `<a href="${url(`${s.slug}/`)}">${esc(s.label)}</a>`).join("")}<a href="${esc(cfg.site.repo_url)}">Source</a></nav>
   <p>Prices come from each store's own flyer and can change. Check in store. Not affiliated with any store.</p>
 </div></footer>
 <nav class="tabbar" aria-label="Main">${tabs}</nav>
@@ -1086,7 +1102,7 @@ function aboutPage() {
   const jump = [["shown", "What you'll see"], ["know", "Good to know"], ["contact", "Get in touch"]];
   const body = `<div class="page-h"><h1>About</h1></div>
 <p>Groceries cost more than they used to, and some of the best prices in town are in flyers you'd never see. As each store posts its new flyer, this site lists what's on sale at Seattle's Asian markets, seafood shops, co-ops and specialty grocers, so you can see what's cheap where and plan where to shop. It links to every store's flyer for the week.</p>
-<p>There's a free app for iPhone and iPad, now in beta, with the same deals, a list that fills itself and alerts you choose: <a href="${url("app/")}">get the app</a>.${cfg.site.mcp_url ? ` You can also ask an AI assistant like Claude what's on sale: <a href="${url("mcp/")}">connect it to this site</a>.` : ""}</p>
+<p>There's a free app for iPhone and iPad${APP_LIVE ? "" : ", now in beta,"} with the same deals, a list that fills itself and alerts you choose: <a href="${url("app/")}">get the app</a>.${cfg.site.mcp_url ? ` You can also ask an AI assistant like Claude what's on sale: <a href="${url("mcp/")}">connect it to this site</a>.` : ""}</p>
 <nav class="about-jump" aria-label="On this page"><ul>${jump.map(([id, label]) => `<li><a href="#${id}">${label}</a></li>`).join("")}<li><a href="${url("privacy/")}">Privacy</a></li></ul></nav>
 
 <h2 class="about-part" id="shown">What you'll see</h2>
@@ -1134,6 +1150,7 @@ function aboutPage() {
   <li><a href="${url("how-it-works/")}">How it works</a>: how a flyer gets from a store's website to this page, and <a href="${url("data/weeks/")}">the weekly data</a>, which is public.</li>
   <li><a href="${url("accessibility/")}">Accessibility</a>: the site aims for WCAG 2.2 AA and has display settings for theme, text size, contrast, font, spacing, motion and links.</li>
   <li><a href="${url("privacy/")}">Privacy</a>: what the site and the app collect, and how to turn it off.</li>
+  <li><a href="${url("support/")}">Help and support</a>: answers about prices, flyers, alerts, sync and tips.</li>
 </ul>`;
   write("about/", page({ title: "About", path: "about/", body, description: "Which Seattle stores Seattle Grocery Deals covers, what's listed, how standouts and store rankings are chosen, and how to get in touch." }));
 }
@@ -1242,6 +1259,41 @@ ${cfg.site.mcp_url ? `<h3 id="messages">Messages you send</h3>
     ogTitle: "Privacy at Seattle Grocery Deals",
     image: "assets/img/og-privacy.png",
     imageAlt: "Privacy at Seattle Grocery Deals: the crow beside the words No accounts, no ads, nothing sold.",
+  }));
+}
+
+// Support, at /support/: the App Store listing's support URL (Apple wants a page with a way to reach
+// us, not the tip page in config/site.json's support_url) and the app's Settings > About link. Keep the
+// answers true to the app: if alerts, sync, the list or tips change, change this page too.
+function supportPage() {
+  const mail = "hello@seattlegrocery.deals";
+  const mailto = (subject) => `mailto:${mail}?subject=${encodeURIComponent(subject)}`;
+  const body = `<div class="page-h"><h1>Help and support</h1></div>
+<p>For the website and the Grocery Deals app for iPhone and iPad. If your question isn't here, email <a href="${mailto("Help")}">${mail}</a> and you'll get an answer from a person, usually within a few days. In the app, Settings &gt; Send feedback opens that email with your app and iOS versions filled in.</p>
+
+<h2 id="prices">A price doesn't match the store</h2>
+<p>Prices come from each store's own weekly flyer, and one general Seattle-area flyer is used for each store, so another location may differ. Prices can also change or sell out. Check in store before you rely on one. If the flyer itself says something different from what's listed here, email <a href="${mailto("Wrong price")}">${mail}</a> with the store and item and it will be fixed.</p>
+
+<h2 id="flyer">A store's new flyer isn't up yet</h2>
+<p>Each flyer is read as the store posts it, and some stores post later than others. When a store's sale has ended and the new one isn't in, its page says so, with a "Think this is wrong?" button. Tapping it sends only the store's name, so the flyer gets checked.</p>
+
+<h2 id="alerts">Alerts don't arrive</h2>
+<p>Alerts are off until you turn them on. In the app, open Settings and look under Notify me, then check that notifications are allowed for Grocery Deals in your device's Settings &gt; Notifications. "New deals are in" is sent once a week for the stores you picked, so a quiet few days is normal.</p>
+
+<h2 id="sync">My list or stores aren't the same on my iPhone and iPad</h2>
+<p>They sync through your own iCloud. Both devices need to be signed in to the same Apple Account, with iCloud turned on for Grocery Deals. Settings &gt; Your devices in the app says whether syncing is on, and why not if it isn't. Price alerts are set on each device. A list kept in Reminders syncs the way your Reminders always do.</p>
+
+<h2 id="stores">A store I like is missing</h2>
+<p>Stores are included when they post a weekly flyer online and sell something the big chains don't. Suggest one at <a href="${mailto("Store suggestion")}">${mail}</a>. If you run a listed store and want a price corrected or the store removed, write to the same address; requests are handled within a week.</p>
+
+<h2 id="tips">Tips and refunds</h2>
+<p>Tips are optional and unlock nothing. Apple handles the payment, so for a refund, use <a href="https://reportaproblem.apple.com">Apple's Report a Problem page</a>.</p>
+
+<h2 id="data">Your data</h2>
+<p>There are no accounts. Your list, stores and settings stay on your device and in your own iCloud. Deleting the app removes what it saved on the device. The <a href="${url("privacy/")}">privacy page</a> has the details, and the <a href="${url("accessibility/")}">accessibility page</a> covers display settings and how to report a barrier.</p>`;
+  write("support/", page({
+    title: "Help and support", path: "support/", section: "about/", body,
+    description: "Help with Seattle Grocery Deals and the Grocery Deals app: prices, missing flyers, alerts, iCloud sync, tips, and how to reach us.",
   }));
 }
 
@@ -1550,10 +1602,11 @@ function accessibilityPage() {
 // Laid out like henwood.app: the buddy, the name, one line, the badge, then a few cards.
 // The TestFlight badge is our own (TESTFLIGHT_BADGE, styled in style.css): Apple has no
 // official one, so it's plain text in the site's type with no Apple artwork. When the app is
-// on the App Store, put Apple's badge back (site/assets/img/app-store-black.svg) as a link.
+// on the App Store (APP_LIVE), Apple's own badge (site/assets/img/app-store-black.svg) takes its place.
 // Screenshots are off for now; captures stay in site/assets/img/app/ for later.
-const TESTFLIGHT_URL = "https://testflight.apple.com/join/NbQ9pXvw";
 const TESTFLIGHT_BADGE = `<a class="tf-badge" href="${TESTFLIGHT_URL}"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M21.5 2.5 2.8 9.9l6.3 2.9m12.4-10.3L9.1 12.8m12.4-10.3-5.9 18.3-3.6-6.1m-2.9-1.9v6l2.9-4.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="tf-small">Free beta for iPhone and iPad</span><span class="tf-big">Get it on TestFlight</span></span></a>`;
+// Apple's badge, unchanged as its guidelines ask; its alt text is the words on it.
+const APP_STORE_BADGE = `<a class="store-badge" href="${APP_STORE_URL}"><img src="${asset("assets/img/app-store-black.svg")}" alt="Download on the App Store" width="180" height="60"></a>`;
 function appsPage() {
   const features = [
     ["newspaper", "This week, sorted", "The same deals as this site, with the best stores to shop this week first. Browse by aisle, search across stores, or hide meat and seafood with Vegetarian."],
@@ -1566,15 +1619,15 @@ function appsPage() {
   ${buddy("happy", 160, "bd-hop")}
   <h1>Seattle Grocery Deals</h1>
   <p class="app-tag">This week's grocery sales, in your pocket.</p>
-  <p class="app-badge">${TESTFLIGHT_BADGE}</p>
-  <p class="app-platforms">TestFlight is Apple's free app for trying apps before they reach the App Store. Tap the button on your iPhone or iPad and it walks you through installing both.</p>
+  <p class="app-badge">${APP_LIVE ? APP_STORE_BADGE : TESTFLIGHT_BADGE}</p>
+  <p class="app-platforms">${APP_LIVE ? "Free, with no ads and no account. For iPhone and iPad." : "TestFlight is Apple's free app for trying apps before they reach the App Store. Tap the button on your iPhone or iPad and it walks you through installing both."}</p>
   <ul class="app-features">${features.map(([icon, title, text]) => `<li class="card app-feature">${ic(icon)}<div><h2>${esc(title)}</h2><p>${esc(text)}</p></div></li>`).join("")}</ul>
   <p class="app-note">No account, and your list stays on your phone. More on the <a href="${url("privacy/")}">privacy page</a>.</p>
   <p class="app-note">Everything in the app is on this site too. <a class="go" href="${url()}">See this week's deals</a></p>
 </div>`;
-  write("app/", page({ title: "iPhone app", path: "app/", section: "app/", body, description: "The Seattle Grocery Deals app for iPhone and iPad: this week's deals, the best of your stores, a list that knows the sale, and alerts you choose. In beta on TestFlight." ,
+  write("app/", page({ title: "iPhone app", path: "app/", section: "app/", body, description: `The Seattle Grocery Deals app for iPhone and iPad: this week's deals, the best of your stores, a list that knows the sale, and alerts you choose.${APP_LIVE ? " Free on the App Store." : " In beta on TestFlight."}` ,
     // Tells search engines this page is about a free iPhone and iPad app.
-    jsonld: { "@context": "https://schema.org", "@type": "MobileApplication", name: cfg.site.title, operatingSystem: "iOS, iPadOS", applicationCategory: "ShoppingApplication", description: "This week's grocery sales at Seattle Asian markets, seafood shops and co-ops, with a shopping list and alerts for your stores. In beta on TestFlight.", url: cfg.site.origin + cfg.site.base_path + "app/", installUrl: TESTFLIGHT_URL, image: `${cfg.site.origin}${cfg.site.base_path}assets/logo-512.png`, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } }));
+    jsonld: { "@context": "https://schema.org", "@type": "MobileApplication", name: cfg.site.title, operatingSystem: "iOS, iPadOS", applicationCategory: "ShoppingApplication", description: `This week's grocery sales at Seattle Asian markets, seafood shops and co-ops, with a shopping list and alerts for your stores.${APP_LIVE ? "" : " In beta on TestFlight."}`, url: cfg.site.origin + cfg.site.base_path + "app/", installUrl: APP_INSTALL_URL, image: `${cfg.site.origin}${cfg.site.base_path}assets/logo-512.png`, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } }));
   // The old address.
   const to = url("app/");
   write("apps/", `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>iPhone app</title><link rel="canonical" href="${esc(cfg.site.origin + to)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"></head><body><p><a href="${to}">The iPhone app has moved here.</a></p></body></html>`);
@@ -1779,7 +1832,7 @@ function howPage() {
   ];
   const places = [
     ["newspaper", "This site", `Plain pages from GitHub Pages. Your list, your stores and your display settings are kept in your browser and nowhere else.`, url(), "See this week"],
-    ["widget", "The app", `For iPhone and iPad, in beta on TestFlight. It fetches the same feed when you open it, and matches your list and price watches on the phone.`, url("app/"), "About the app"],
+    ["widget", "The app", `For iPhone and iPad${APP_LIVE ? ", free on the App Store" : ", in beta on TestFlight"}. It fetches the same feed when you open it, and matches your list and price watches on the phone.`, url("app/"), "About the app"],
     ...(cfg.site.mcp_url ? [["search", "AI assistants", `A small Cloudflare Worker reads the same feed and answers questions from Claude or another assistant. It keeps nothing.`, url("mcp/"), "Connect an assistant"]] : []),
   ];
   const parts = [
@@ -1952,6 +2005,7 @@ weekPages();
 storePages();
 aboutPage();
 privacyPage();
+supportPage();
 foodHelpPage();
 marketsPage();
 shopsPage();

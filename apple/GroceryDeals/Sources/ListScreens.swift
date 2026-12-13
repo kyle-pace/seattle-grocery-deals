@@ -348,6 +348,9 @@ struct SettingsView: View {
     /// The page about the MCP server, and the server's own address (config/site.json's mcp_url).
     private static let assistantsPage = URL(string: "https://seattlegrocery.deals/mcp/")!
     private static let assistantsAddress = "https://mcp.seattlegrocery.deals"
+    /// The site's help and privacy pages, also the App Store listing's support and privacy links.
+    private static let supportPage = URL(string: "https://seattlegrocery.deals/support/")!
+    private static let privacyPage = URL(string: "https://seattlegrocery.deals/privacy/")!
     /// The address with Your stores on it (`?stores=uwajimaya,pcc`), so an assistant ranks
     /// those first without being told. The server keeps nothing: the address carries them.
     private var assistantsAddress: String {
@@ -489,6 +492,23 @@ struct SettingsView: View {
 
                 Section {
                     Button("Show the tour again", systemImage: "sparkles.rectangle.stack") { replayingTour = true }
+                }
+
+                // Help, privacy and where prices come from. The App Store listing's support and
+                // privacy links go to the same two pages, and the footer is the site's own wording.
+                Section {
+                    Link(destination: Self.supportPage) {
+                        labeled("Help and support", "Answers to common questions, and how to reach us")
+                    }
+                    .foregroundStyle(Palette.ink)
+                    .accessibilityHint("Opens a page in your browser")
+                    Link(destination: Self.privacyPage) {
+                        labeled("Privacy", "What the app collects, and how to turn it off")
+                    }
+                    .foregroundStyle(Palette.ink)
+                    .accessibilityHint("Opens a page in your browser")
+                } header: { Text("About") } footer: {
+                    Text("Prices come from each store's own flyer and can change, so check in store. Grocery Deals isn't affiliated with any store, and store names belong to their owners.")
                 }
 
                 // Which build this is: internal and public TestFlight builds share one app, so the

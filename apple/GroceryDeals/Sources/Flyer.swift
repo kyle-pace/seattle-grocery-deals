@@ -1,10 +1,11 @@
-import SafariServices
 import SwiftUI
 import UIKit
 
 // The weekly ad is never shown inside the app: no page images, no PDFs, no thumbnails. The app
-// links out to the store's own flyer page and opens it in Safari's viewer, so the flyer stays
-// on the store's site (decided 2026-11-01).
+// links out to the store's own flyer page, so the flyer stays on the store's site (decided
+// 2026-11-01). It opens in Safari itself, not Safari's in-app viewer (2026-12-13): a viewer
+// that can browse anywhere counts as "unrestricted web access" on Apple's age rating, which
+// would rate the app above 4+. Recipe Aha made the same call.
 
 /// The card at the top of a store page: "Weekly ad · On H Mart's site · 2 days left".
 struct FlyerCard: View {
@@ -50,20 +51,19 @@ struct FlyerCard: View {
     }
 }
 
-/// Opens the store's flyer page in Safari's viewer.
+/// Opens the store's flyer page in Safari. Setting `isPresented` opens it once and resets.
 struct FlyerPresenter: ViewModifier {
     let store: Store
     @Binding var isPresented: Bool
+    @Environment(\.openURL) private var openURL
 
     func body(content: Content) -> some View {
         content
-            .fullScreenCover(isPresented: $isPresented) {
-                if let url = store.flyerLinkURL {
-                    SafariView(url: url) { isPresented = false }.ignoresSafeArea()
-                }
-            }
             .onChange(of: isPresented) { _, open in
-                if open { Analytics.track("Opened Weekly Ad", ["store": store.id]) }
+                guard open else { return }
+                Analytics.track("Opened Weekly Ad", ["store": store.id])
+                if let url = store.flyerLinkURL { openURL(url) }
+                isPresented = false
             }
     }
 }
@@ -72,32 +72,4 @@ extension View {
     func flyer(for store: Store, isPresented: Binding<Bool>) -> some View {
         modifier(FlyerPresenter(store: store, isPresented: isPresented))
     }
-}
-
-/// Safari's own viewer: proper chrome, Reader, and the store's page in its own look instead of
-/// a bare web view.
-struct SafariView: UIViewControllerRepresentable {
-    let url: URL
-    /// Safari's Done button dismisses from UIKit; this tells SwiftUI so the binding resets.
-    var onDone: () -> Void = {}
-
-    func makeCoordinator() -> Coordinator { Coordinator(onDone: onDone) }
-
-    @MainActor final class Coordinator: NSObject, @MainActor SFSafariViewControllerDelegate {
-        let onDone: () -> Void
-        init(onDone: @escaping () -> Void) { self.onDone = onDone }
-        func safariViewControllerDidFinish(_ controller: SFSafariViewController) { onDone() }
-    }
-
-    func makeUIViewController(context: Context) -> SFSafariViewController {
-        let config = SFSafariViewController.Configuration()
-        config.entersReaderIfAvailable = false
-        let vc = SFSafariViewController(url: url, configuration: config)
-        vc.preferredControlTintColor = UIColor(Palette.accent)
-        vc.dismissButtonStyle = .close
-        vc.delegate = context.coordinator
-        return vc
-    }
-
-    func updateUIViewController(_ vc: SFSafariViewController, context: Context) {}
 }
