@@ -20,11 +20,11 @@ Drafted 2026-12-06 for the first App Store release. Paste into App Store Connect
 
 - **Support URL:** https://seattlegrocery.deals/support/
 - **Marketing URL:** https://seattlegrocery.deals/app/
-- **Keywords** (100): `bellevue,tukwila,kent,renton,burien,lynnwood,edmonds,kirkland,federal way,tacoma,flyer,asian,seafood` (100).
-  The towns with the most stores in config/, so people searching "grocery sale Bellevue" find it. Apple
-  combines keyword words with the name and subtitle ("Seattle", "grocery", "deals", "sales", "markets"),
-  so "asian" makes "asian market". No store names: Apple rejects other companies' names in keywords
-  (guideline 2.3.7).
+- **Keywords** (100): `asian market,seafood,produce,meat,fish,weekly ad,flyer,coupon,supermarket,food,bellevue,tacoma,kent` (99).
+  Mostly food and grocery words (Kyle, 2026-12-13), plus three towns with many stores. "Seattle",
+  "grocery" and "deals" are already in the name, and "weekly", "sales", "local" and "markets" are in the
+  subtitle. Apple counts those words, so repeating them here wastes space. No store names: Apple rejects
+  other companies' names in keywords (guideline 2.3.7).
 - **Promotional text** (170):
   > This week's sales from Seattle's Asian markets, seafood shops and co-ops, read from each store's own flyer. Pick your stores and see which one is worth the trip.
 - **Description:**
