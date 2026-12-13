@@ -77,8 +77,11 @@ jobs:
   # minutes while Pages catches up). If they still don't match it posts to #sgd on Discord, goes
   # red, and starts one automatic redeploy (heal=true), which runs this check again and posts
   # whether that fixed it. It's its own job so a failure never stops the "New deals are in" push.
+  # When Pages turns the deploy down ("Deployment failed, try again later", as it did twice on
+  # 2026-12-13), this still runs: it posts that the deploy failed and whether the live site is
+  # still up, and doesn't redeploy (the next push or hourly rebuild tries again).
   verify:
-    if: github.event_name != 'pull_request'
+    if: always() && github.event_name != 'pull_request' && needs.build.result == 'success' && needs.deploy.result != 'cancelled' && needs.deploy.result != 'skipped'
     needs: [build, deploy]
     runs-on: ubuntu-latest
     permissions:
@@ -97,10 +100,11 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          if [ "${{ inputs.heal }}" = "true" ]; then extra="--healed"; else extra="--will-redeploy"; fi
+          if [ "${{ needs.deploy.result }}" != "success" ]; then extra="--deploy-failed"
+          elif [ "${{ inputs.heal }}" = "true" ]; then extra="--healed"; else extra="--will-redeploy"; fi
           node scripts/check-live.mjs --check "$MANIFEST" $extra
       - name: Redeploy once
-        if: failure() && inputs.heal != 'true'
+        if: failure() && needs.deploy.result == 'success' && inputs.heal != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref main -f heal=true

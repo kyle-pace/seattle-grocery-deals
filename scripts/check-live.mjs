@@ -13,6 +13,9 @@
 //     retried (Pages can take a minute to serve a new deploy) for up to --wait seconds. Exits 1
 //     if any page still doesn't match, and posts to Discord (#sgd) either way it ends badly.
 //     --healed: this run is the automatic redeploy, so say "fixed" in Discord when it passes.
+//     --deploy-failed: Pages turned this run's deploy down, so the live site is still the last
+//     one. Checks only that each page loads and isn't empty, posts that the deploy failed and
+//     whether the site is still up, and exits 1.
 
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
@@ -68,6 +71,15 @@ async function loadLive(path, stamp) {
   }
 }
 
+// For when the deploy didn't happen: the live pages are an older build, so only check that
+// each one loads and isn't empty.
+export function stillUp(path, live) {
+  if (live.error) return `${path}: couldn't load it (${live.error})`;
+  if (live.status !== 200) return `${path}: HTTP ${live.status}`;
+  if (live.bytes === 0) return `${path}: served as an empty file`;
+  return null;
+}
+
 // Checks every page, retrying the ones that don't match until they do or time runs out.
 // Returns the list of problems still left (empty when everything matches).
 export async function checkLive(manifest, { waitSeconds = 300, everySeconds = 20, load = loadLive, sleep } = {}) {
@@ -99,11 +111,28 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
     process.stdout.write(JSON.stringify(await makeManifest(flag("--manifest") || "dist")) + "\n");
   } else if (flag("--check") !== undefined) {
     const manifest = JSON.parse(flag("--check"));
+    const post = (content) => postToDiscord(content, { username: "Site monitor" });
+    const runUrlEarly = process.env.GITHUB_RUN_URL ?? "";
+    if (args.includes("--deploy-failed")) {
+      const stamp = `${Date.now()}-df`;
+      const down = [];
+      for (const path of Object.keys(manifest)) {
+        const p = stillUp(path, await loadLive(path, stamp));
+        if (p) down.push(p);
+      }
+      await post([
+        "**Deploy failed: GitHub Pages didn't take this run's deploy**",
+        down.length ? "The live site has problems too:" : "The live site is still up, showing the last good deploy. The next push or the hourly rebuild tries again.",
+        ...down.map((p) => `- ${p}`),
+        runUrlEarly ? `Run: <${runUrlEarly}>` : "",
+      ].filter(Boolean).join("\n"));
+      console.error(`::error::The deploy failed. ${down.length ? down.join("; ") : "Live site still up."}`);
+      process.exit(1);
+    }
     const healed = args.includes("--healed");
     const willHeal = args.includes("--will-redeploy");
     const runUrl = process.env.GITHUB_RUN_URL ?? "";
     const problems = await checkLive(manifest, { waitSeconds: Number(flag("--wait") ?? 300) });
-    const post = (content) => postToDiscord(content, { username: "Site monitor" });
     if (!problems.length) {
       console.log(`Live site matches this deploy (${Object.keys(manifest).length} pages checked).`);
       if (healed) await post(`**Fixed: seattlegrocery.deals is serving the right pages again** after an automatic redeploy.${runUrl ? `\nRun: <${runUrl}>` : ""}`);
