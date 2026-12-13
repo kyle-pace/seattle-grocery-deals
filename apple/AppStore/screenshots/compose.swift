@@ -15,7 +15,7 @@ import ImageIO
 import UniformTypeIdentifiers
 
 let headlines = [
-    "Seattle's best grocery sales, all in one place",
+    "Sales from Seattle's local and specialty grocers",
     "See what's cheap, and what to cook with it",
     "Find the one store that covers your list",
     "Search every store's flyer at once",
@@ -89,19 +89,25 @@ for device in devices {
                             bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue)!
         ctx.setFillColor(ground); ctx.fill(CGRect(x: 0, y: 0, width: W, height: H))
 
-        // Headline: about 7.4% of the width tall, centered, up to two lines.
-        let font = CTFontCreateWithGraphicsFont(cgFont, W * 0.074, nil, nil)
-        let para = NSMutableParagraphStyle(); para.alignment = .center; para.lineHeightMultiple = 1.02
-        let text = NSAttributedString(string: headline, attributes: [
-            .font: font, .foregroundColor: NSColor(cgColor: ink)!, .paragraphStyle: para])
-        let framesetter = CTFramesetterCreateWithAttributedString(text)
+        // Headline: about 7.4% of the width tall, centered, up to two lines; a longer one steps
+        // down a little until it fits in two.
         let textWidth = W * 0.88
-        let size = CTFramesetterSuggestFrameSizeWithConstraints(framesetter, CFRange(), nil,
-                                                                CGSize(width: textWidth, height: .greatestFiniteMagnitude), nil)
         let top = H * 0.05
-        let textRect = CGRect(x: (W - textWidth) / 2, y: H - top - ceil(size.height), width: textWidth, height: ceil(size.height))
-        let frame = CTFramesetterCreateFrame(framesetter, CFRange(), CGPath(rect: textRect, transform: nil), nil)
-        let lines = (CTFrameGetLines(frame) as! [CTLine]).count
+        var scale: CGFloat = 0.074
+        var frame: CTFrame, textRect: CGRect, lines: Int
+        repeat {
+            let font = CTFontCreateWithGraphicsFont(cgFont, W * scale, nil, nil)
+            let para = NSMutableParagraphStyle(); para.alignment = .center; para.lineHeightMultiple = 1.02
+            let text = NSAttributedString(string: headline, attributes: [
+                .font: font, .foregroundColor: NSColor(cgColor: ink)!, .paragraphStyle: para])
+            let framesetter = CTFramesetterCreateWithAttributedString(text)
+            let size = CTFramesetterSuggestFrameSizeWithConstraints(framesetter, CFRange(), nil,
+                                                                    CGSize(width: textWidth, height: .greatestFiniteMagnitude), nil)
+            textRect = CGRect(x: (W - textWidth) / 2, y: H - top - ceil(size.height), width: textWidth, height: ceil(size.height))
+            frame = CTFramesetterCreateFrame(framesetter, CFRange(), CGPath(rect: textRect, transform: nil), nil)
+            lines = (CTFrameGetLines(frame) as! [CTLine]).count
+            scale -= 0.001
+        } while lines > 2 && scale > 0.06
         precondition(lines <= 2, "\(name): headline runs to \(lines) lines")
         CTFrameDraw(frame, ctx)
 
@@ -122,6 +128,6 @@ for device in devices {
         let dest = CGImageDestinationCreateWithURL(out, UTType.png.identifier as CFString, 1, nil)!
         CGImageDestinationAddImage(dest, ctx.makeImage()!, nil)
         precondition(CGImageDestinationFinalize(dest), "Couldn't write final/\(name)")
-        print("final/\(name) \(w)x\(h), \(lines) line(s), device \(Int(dw))x\(Int(dh)), bottom \(Int(rect.minY))")
+        print("final/\(name) \(w)x\(h), \(lines) line(s) at \(String(format: "%.3f", scale + 0.001)), device \(Int(dw))x\(Int(dh)), bottom \(Int(rect.minY))")
     }
 }
