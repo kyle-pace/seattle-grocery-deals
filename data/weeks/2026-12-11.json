@@ -68,8 +68,8 @@
     {
       "store": "smith-brothers",
       "status": "full",
-      "valid_from": "2026-11-28",
-      "valid_through": "2026-12-11",
+      "valid_from": "2026-12-14",
+      "valid_through": "2026-12-24",
       "links": [
         {
           "label": "On special",
@@ -311,1272 +311,6 @@
     }
   ],
   "items": [
-    {
-      "store": "smith-brothers",
-      "item": "Stiebrs Farms 18 Pack Cage Free Large White Eggs",
-      "item_key": "eggs",
-      "category": "dairy-eggs",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1.5,
-        "unit": "dozen"
-      },
-      "unit_price": {
-        "value": 3.99,
-        "per": "dozen"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Stiebrs Farms Cage Free Large Brown Eggs",
-      "item_key": "eggs",
-      "category": "dairy-eggs",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "dozen"
-      },
-      "unit_price": {
-        "value": 4.99,
-        "per": "dozen"
-      },
-      "regular_price": 5.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Wilcox Family Farms Cage Free Liquid Egg Whites",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3,
-        "per": "lb"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Wilcox Family Farms Organic Hard-Boiled Eggs",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 1.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.75,
-        "per": "each"
-      },
-      "regular_price": 1.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Brussels Sprouts",
-      "item_key": null,
-      "category": "produce",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 3.5,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Broccoli",
-      "item_key": null,
-      "category": "produce",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 2,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Earthbound Farm Organic Broccoli Slaw",
-      "item_key": null,
-      "category": "produce",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 9,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.98,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Crimini Mushrooms",
-      "item_key": "mushrooms",
-      "category": "produce",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.98,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Crimini Mushrooms Sliced",
-      "item_key": "mushrooms",
-      "category": "produce",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.98,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Baby Cucumbers",
-      "item_key": null,
-      "category": "produce",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.65,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Butter Lettuce",
-      "item_key": null,
-      "category": "produce",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.49,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Oranges",
-      "item_key": null,
-      "category": "produce",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 3,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2.66,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Bosc Pears",
-      "item_key": "pears",
-      "category": "produce",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2.5,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Bartlett Pears",
-      "item_key": "pears",
-      "category": "produce",
-      "price": 5.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2.75,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 8,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Organic Granny Smith Apples",
-      "item_key": "apples",
-      "category": "produce",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Pomegranate",
-      "item_key": null,
-      "category": "produce",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.49,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Pomegranate Arils",
-      "item_key": null,
-      "category": "produce",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 19.96,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Mary's Medium Organic Frozen Turkey, 14-16 lb",
-      "item_key": null,
-      "category": "meat",
-      "price": 95.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 95.99,
-        "per": "each"
-      },
-      "regular_price": 115.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Medium Antibiotic Free Frozen Turkey, 14-16 lb",
-      "item_key": null,
-      "category": "meat",
-      "price": 62.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 62.99,
-        "per": "each"
-      },
-      "regular_price": 74.99,
-      "percent_off": 16,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Large All-Natural Frozen Turkey, 18-20 lb",
-      "item_key": null,
-      "category": "meat",
-      "price": 59.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 59.99,
-        "per": "each"
-      },
-      "regular_price": 69.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Medium All-Natural Frozen Turkey, 14-16 lb",
-      "item_key": null,
-      "category": "meat",
-      "price": 49.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 49.99,
-        "per": "each"
-      },
-      "regular_price": 59.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Small All-Natural Frozen Turkey, 10-12 lb",
-      "item_key": null,
-      "category": "meat",
-      "price": 39.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 39.99,
-        "per": "each"
-      },
-      "regular_price": 49.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Barbacoa Beef with Sauce",
-      "item_key": null,
-      "category": "meat",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 14.92,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 7,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Carnitas Slow Cooked Pork",
-      "item_key": null,
-      "category": "meat",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 14.92,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 7,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Carso’s Pasta Co. Butternut Squash Ravioli",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.65,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Carso’s Pasta Co. Ravioli, Smoked Gouda Chicken / Five Cheese / Pumpkin",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.65,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Delices Petits Mini Cakes, Vanilla Bean Snowman / Chocolate Peppermint Tree",
-      "item_key": null,
-      "category": "bakery",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 3.25,
-        "per": "each"
-      },
-      "regular_price": 13.99,
-      "percent_off": 7,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Europastry Pumpkin Brioche Twist",
-      "item_key": null,
-      "category": "bakery",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.99,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Europastry Pumpkin Brioche Rolls",
-      "item_key": null,
-      "category": "bakery",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 1.25,
-        "per": "each"
-      },
-      "regular_price": 6.99,
-      "percent_off": 29,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Europastry Cinnamon Brioche Tree",
-      "item_key": null,
-      "category": "bakery",
-      "price": 11.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 19.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9.84,
-        "per": "lb"
-      },
-      "regular_price": 12.99,
-      "percent_off": 8,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Europastry Sliced Cranberry Orange Brioche Loaf",
-      "item_key": null,
-      "category": "bakery",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 17.6,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.26,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Europastry Chocolate Hazelnut Mini Beignets",
-      "item_key": null,
-      "category": "bakery",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 7.05,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 22.67,
-        "per": "lb"
-      },
-      "regular_price": 10.99,
-      "percent_off": 9,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Beecher’s Yule Käse Flagship Reserve Cheddar Cheese",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 15.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 31.98,
-        "per": "lb"
-      },
-      "regular_price": 16.99,
-      "percent_off": 6,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Marin French Cheese Co. Triple Creme Brie Cheese",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 27.98,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 7,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Marin French Cheese Co. Brie En Croute Cheese",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 18.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 9.4,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 32.32,
-        "per": "lb"
-      },
-      "regular_price": 20.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Jasper Hill Farm Vault NO. 5 Cave Aged Cheddar",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 6.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 22.13,
-        "per": "lb"
-      },
-      "regular_price": 9.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Tillamook Medium Cheddar Cheese Loaf",
-      "item_key": "cheese-cheddar",
-      "category": "dairy-eggs",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 7,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Tillamook Cheddar Cheese, Medium / Extra Sharp",
-      "item_key": "cheese-cheddar",
-      "category": "dairy-eggs",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.99,
-        "per": "lb"
-      },
-      "regular_price": 9.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Tillamook Thick Cut Mozzarella Shredded / Cheddar Jack Shredded Cheese",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.98,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Divina Spread, Fig / Sour Cherry",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 9,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 14.2,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "De Casa Flour Tortillas 10\" Burrito Size",
-      "item_key": null,
-      "category": "bakery",
-      "price": 4.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.45,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "De Casa Flour Tortillas 8\" Fajita & Taco Size",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.4,
-        "per": "each"
-      },
-      "regular_price": 4.49,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "De Casa Flour Tortillas 6\" Snack Size",
-      "item_key": null,
-      "category": "bakery",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.3,
-        "per": "each"
-      },
-      "regular_price": 3.49,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "De Casa Organic Yellow Corn Tortillas",
-      "item_key": null,
-      "category": "bakery",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.78,
-        "per": "lb"
-      },
-      "regular_price": 3.49,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Fisher Scone Mix, Cranberry Orange / Blueberry",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.99,
-        "per": "lb"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Fisher Maple Cinnamon Scone Mix",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.99,
-        "per": "each"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Fisher Original Fair Scone Mix",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 18,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.32,
-        "per": "lb"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Snoqualmie Falls Lodge Pancake & Waffle Mix",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.66,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Fisher Fair Raspberry Jam",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.65,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Nancy’s Organic Cream Cheese",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Tony’s Organic Coffee, selected varieties",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 17.32,
-        "per": "lb"
-      },
-      "regular_price": 17.99,
-      "percent_off": 28,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Tony’s Organic Decaf Cafe Carmelita Ground Coffee",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 18.65,
-        "per": "lb"
-      },
-      "regular_price": 18.99,
-      "percent_off": 26,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Smith Brothers Dark Roast Coffee, Whole Bean / Ground",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 17.32,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Califia Holiday Nog Almond Milk",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 48,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 4.92,
-        "per": "l"
-      },
-      "regular_price": 7.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Chobani Peppermint Mocha Coffee Creamer",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 11.26,
-        "per": "l"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Califia Peppermint Bark Almond Creamer",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 25.4,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 7.97,
-        "per": "l"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Nancy’s Organic Whole Milk Plain Yogurt",
-      "item_key": "yogurt",
-      "category": "dairy-eggs",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.5,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Nancy’s Organic Grass Fed Whole Milk Vanilla Yogurt",
-      "item_key": "yogurt",
-      "category": "dairy-eggs",
-      "price": 6.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.66,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
-    {
-      "store": "smith-brothers",
-      "item": "Chobani Greek Yogurt Drink, Mixed Berry / Strawberry Banana / Mango",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 3.29,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 7,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 15.89,
-        "per": "l"
-      },
-      "regular_price": 3.59,
-      "percent_off": 8,
-      "member_price": false,
-      "valid_through": "2026-12-11",
-      "notes": "Home delivery add-on"
-    },
     {
       "store": "pcc",
       "item": "Oregon Country Beef Flat Cut Beef Brisket, non-GMO",
@@ -13007,6 +11741,1528 @@
       "member_price": false,
       "valid_through": "2026-12-17",
       "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Mixed Medley Potatoes",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Iceberg Lettuce",
+      "item_key": "lettuce-iceberg",
+      "category": "produce",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.49,
+        "per": "each"
+      },
+      "regular_price": 2.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Carrots",
+      "item_key": "carrots",
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Earthbound Farm Organic Celery Heart",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.75,
+        "per": "each"
+      },
+      "regular_price": 3.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Tomato on the vine",
+      "item_key": "tomatoes",
+      "category": "produce",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 6.49,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Avocado",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.5,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.5,
+        "per": "each"
+      },
+      "regular_price": 3,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Avocados",
+      "item_key": "avocados",
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.25,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Wholly Guacamole Classic",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.58,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Lemons",
+      "item_key": "lemons",
+      "category": "produce",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Lemon",
+      "item_key": "lemons",
+      "category": "produce",
+      "price": 0.69,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.69,
+        "per": "each"
+      },
+      "regular_price": 0.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Lime",
+      "item_key": "limes",
+      "category": "produce",
+      "price": 0.69,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.69,
+        "per": "each"
+      },
+      "regular_price": 0.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Pineapple",
+      "item_key": null,
+      "category": "produce",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Mandarins",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.75,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Cosmic Crisp Apples",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.5,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Red Seedless Grapes",
+      "item_key": null,
+      "category": "produce",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.5,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Green Seedless Grapes",
+      "item_key": null,
+      "category": "produce",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.5,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Wilcox Family Farms Free Range Hard-Boiled Eggs",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 0.5,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 10.98,
+        "per": "dozen"
+      },
+      "regular_price": 5.99,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Wilcox Family Farms Organic Hard-Boiled Eggs",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 1.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.75,
+        "per": "each"
+      },
+      "regular_price": 1.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Garden Fresh Foods Hash Brown Potatoes",
+      "item_key": null,
+      "category": "produce",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Mary's Medium Organic Frozen Turkey, 14-16 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 95.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 95.99,
+        "per": "each"
+      },
+      "regular_price": 115.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Medium Antibiotic Free Frozen Turkey, 14-16 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 62.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 62.99,
+        "per": "each"
+      },
+      "regular_price": 74.99,
+      "percent_off": 16,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Medium All-Natural Frozen Turkey, 14-16 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 49.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 49.99,
+        "per": "each"
+      },
+      "regular_price": 59.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Small All-Natural Frozen Turkey, 10-12 lb",
+      "item_key": null,
+      "category": "meat",
+      "price": 39.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 39.99,
+        "per": "each"
+      },
+      "regular_price": 49.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Carlton Farms Bacon, Applewood Sliced / Premium Smoked Pepper",
+      "item_key": "bacon",
+      "category": "meat",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 10.99,
+        "per": "lb"
+      },
+      "regular_price": 12.99,
+      "percent_off": 15,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Schaller & Weber Kasekrainer Cocktail Franks with Jarlsberg",
+      "item_key": null,
+      "category": "meat",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 15.98,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Barbacoa Beef with Sauce",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.92,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Carnitas Slow Cooked Pork",
+      "item_key": null,
+      "category": "meat",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 14.92,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Washington State University Cougar Gold Cheddar Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 59.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 30,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 31.99,
+        "per": "lb"
+      },
+      "regular_price": 79.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Marin French Cheese Co. Brie En Croute Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9.4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 32.32,
+        "per": "lb"
+      },
+      "regular_price": 20.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Marin French Cheese Co. Triple Creme Brie Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 27.98,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Beecher’s Yule Käse Flagship Reserve Cheddar Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 31.98,
+        "per": "lb"
+      },
+      "regular_price": 16.99,
+      "percent_off": 6,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Jasper Hill Farm Vault NO. 5 Cave Aged Cheddar",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.13,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 10,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Appel Farms Smoked Gouda Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.26,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Laura Chenel Marinated Goat Cheese, Thyme & Rosemary / Jalapeno Chili",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.2,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 30.94,
+        "per": "lb"
+      },
+      "regular_price": 12.99,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook Cream Cheese Brick",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "BelGioioso Parmesan Cheese Shredded / Grated",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.77,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Organic Valley Finely Shredded Organic Mozzarella",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 15.97,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook Snack Portions, Sharp Cheddar / Medium Cheddar Cheese / Whole Milk Mozzarella Cheese / Colby Jack Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.5,
+        "per": "each"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Polly-O Part Skim String Cheese Mozzarella",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.58,
+        "per": "each"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Nancy’s Organic Whole Milk Yogurt Pouches, Strawberry Banana / Blueberry Spinach",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.75,
+        "per": "each"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook Vanilla Bean Low Fat Yogurt",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.5,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tillamook California Peach Greek Yogurt",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 1.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5.3,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.89,
+        "per": "lb"
+      },
+      "regular_price": 1.79,
+      "percent_off": 28,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Califia Holiday Nog Almond Milk",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 48,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 4.22,
+        "per": "l"
+      },
+      "regular_price": 7.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Chobani Peppermint Mocha Coffee Creamer",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 9.85,
+        "per": "l"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Califia Almond Creamer, Peppermint Bark / Horchata / Pumpkin Spice / French Vanilla",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.4,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 7.97,
+        "per": "l"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Califia Organic Vanilla Creme Coconut Creamer",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25.4,
+        "unit": "fl-oz"
+      },
+      "unit_price": {
+        "value": 9.31,
+        "per": "l"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Carso’s Pasta Co. Pumpkin Ravioli",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.65,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Divina Spread, Fig / Sour Cherry",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.43,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Fair Raspberry Jam",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.65,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Snoqualmie Falls Lodge Pancake & Waffle Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.66,
+        "per": "lb"
+      },
+      "regular_price": 7.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Scone Mix, Cranberry Orange / Blueberry",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Maple Cinnamon Scone Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.99,
+        "per": "each"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Fisher Original Fair Scone Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.32,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Jacobsen Salt Co. Six Infused Sea Salt Slide Tin Collection",
+      "item_key": null,
+      "category": "pantry",
+      "price": 37.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 6.33,
+        "per": "each"
+      },
+      "regular_price": 39.99,
+      "percent_off": 5,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Haxan Ferments Hot Sauce Gift Set",
+      "item_key": null,
+      "category": "pantry",
+      "price": 37.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 9.5,
+        "per": "each"
+      },
+      "regular_price": 39.99,
+      "percent_off": 5,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "11 Olives Olive Oil & Balsamic Vinegar Gift Set",
+      "item_key": null,
+      "category": "pantry",
+      "price": 42.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 8.6,
+        "per": "each"
+      },
+      "regular_price": 44.99,
+      "percent_off": 4,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Ground Up Holiday Nut Butter Tasting Flight Gift Set",
+      "item_key": null,
+      "category": "pantry",
+      "price": 30.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 10.33,
+        "per": "each"
+      },
+      "regular_price": 32.99,
+      "percent_off": 6,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Ground Up Classic Nut Butter Tasting Flight Gift Set",
+      "item_key": null,
+      "category": "pantry",
+      "price": 30.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 10.33,
+        "per": "each"
+      },
+      "regular_price": 32.99,
+      "percent_off": 6,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Delices Petits Mini Cakes, Vanilla Bean Snowman / Chocolate Peppermint Tree",
+      "item_key": null,
+      "category": "bakery",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 3.25,
+        "per": "each"
+      },
+      "regular_price": 13.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Cinnamon Brioche Tree",
+      "item_key": null,
+      "category": "bakery",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 19.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.02,
+        "per": "lb"
+      },
+      "regular_price": 12.99,
+      "percent_off": 15,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Sliced Cranberry Orange Brioche Loaf",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.26,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Chocolate Hazelnut Mini Beignets",
+      "item_key": null,
+      "category": "bakery",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.05,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.67,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Pumpkin Brioche Twist",
+      "item_key": null,
+      "category": "bakery",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Europastry Pumpkin Brioche Rolls",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.25,
+        "per": "each"
+      },
+      "regular_price": 6.99,
+      "percent_off": 29,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Zaro's Family Bakery Raspberry Rugelach",
+      "item_key": null,
+      "category": "bakery",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 19.98,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Smith Brothers Dark Roast Coffee, Whole Bean / Ground",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.32,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Stumptown Evergreen Whole Bean Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.65,
+        "per": "lb"
+      },
+      "regular_price": 18.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Stumptown Whole Bean Coffee, Hair Bender / Organic Holler Mtn. / Organic French Roast / Decaf Trapper Creek",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 21.32,
+        "per": "lb"
+      },
+      "regular_price": 17.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Caffe Vita Whole Bean Coffee, Caffe Del Sol / Organic Theo Blend",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 17.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 23.32,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tony’s Organic Coffee, selected varieties",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.32,
+        "per": "lb"
+      },
+      "regular_price": 17.99,
+      "percent_off": 28,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
+    },
+    {
+      "store": "smith-brothers",
+      "item": "Tony’s Organic Decaf Cafe Carmelita Ground Coffee",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.65,
+        "per": "lb"
+      },
+      "regular_price": 18.99,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Home delivery add-on"
     }
   ]
 }
