@@ -11,12 +11,16 @@ Drafted 2026-12-06 for App Store Connect > App Privacy. Must match the privacy m
 | Usage Data > Product Interaction | Amplitude, only after the person says yes | Analytics | No | No |
 | Purchases > Purchase History | Amplitude (Finished Tip), only after yes | Analytics | No | No |
 | Identifiers > Device ID | Amplitude's random ID (after yes); Firebase's push token and installation ID | Analytics, App Functionality | No | No |
+| Contact Info > Email Address | "Get in touch" form, only when the person types one | App Functionality (replying) | No | No |
+| User Content > Customer Support | "Get in touch" form: what they write | App Functionality | No | No |
+| Diagnostics > Other Diagnostic Data | "Get in touch" form: app version, device model, iOS version | App Functionality | No | No |
 
 Not collected, and why:
 
 - **Name, email, contacts, location, IDFA, IDFV, IP address:** never sent (Amplitude has IP, carrier,
-  IDFV, city and DMA off in `Analytics.swift`). Feedback emails are sent by the person from Mail, which
-  Apple doesn't count as collection by the app.
+  IDFV, city and DMA off in `Analytics.swift`). An email address only arrives through the
+  "Get in touch" form (2026-12-13), when someone types one, and is declared above. Emails sent from
+  Mail (the tip sheet's link) aren't counted as collection by the app.
 - **The list, Your stores, settings:** stay on the device and in the person's own iCloud (CloudKit
   private database, key-value store). Apple doesn't count data the developer can't read.
 - **"Find recipes" under the list:** sends ingredient names that matched deals to the recipe search,

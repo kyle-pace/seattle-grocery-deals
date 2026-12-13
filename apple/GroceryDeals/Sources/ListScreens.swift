@@ -330,6 +330,7 @@ struct SettingsView: View {
     @State private var replayingTour = false
     @State private var copiedAddress = false
     @State private var tipping = false
+    @State private var contacting: ContactKind?
 
     private var syncTitle: String {
         switch ListSync.shared.status {
@@ -369,7 +370,24 @@ struct SettingsView: View {
                 // Feedback, and tips too (the same sheet as the heart in the top bar), so both
                 // can be found here as well as from the heart (2026-11-15).
                 Section {
-                    SendFeedback(style: .row, from: "settings")
+                    // "Get in touch" (Contact.swift): the website's contact form, filed in the
+                    // help desk. Two rows in plain words, as Recipe Aha's Settings has them.
+                    Button { contacting = .feedback } label: {
+                        HStack(spacing: Space.m) {
+                            labeled("Send feedback", "Tell me what's working, what isn't, or which store to add next")
+                                .foregroundStyle(Palette.ink)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                            Image(systemName: "envelope").foregroundStyle(Palette.accent).accessibilityHidden(true)
+                        }
+                    }
+                    Button { contacting = .broken } label: {
+                        HStack(spacing: Space.m) {
+                            labeled("Report a problem", "A bug, a wrong price, or something else not working")
+                                .foregroundStyle(Palette.ink)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                            Image(systemName: "exclamationmark.bubble").foregroundStyle(Palette.accent).accessibilityHidden(true)
+                        }
+                    }
                     Button {
                         tipping = true
                         Analytics.track("Opened Tips", ["from": "settings"])
@@ -533,6 +551,7 @@ struct SettingsView: View {
             .toolbar { ToolbarItem(placement: .cancellationAction) { Button(role: .close) { dismiss() } } }
             .fullScreenCover(isPresented: $replayingTour) { Welcome.view(.tourOnly) { replayingTour = false }.environment(store).environment(alerts) }
             .sheet(isPresented: $tipping) { TipSheet() }
+            .sheet(item: $contacting) { ContactView(kind: $0, from: "settings").environment(store) }
         }
     }
 
