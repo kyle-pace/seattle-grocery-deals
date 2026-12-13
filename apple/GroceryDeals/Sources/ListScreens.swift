@@ -414,6 +414,7 @@ struct SettingsView: View {
                     }
                 } header: { Text("Notify me") }
                 .tint(Palette.accent)
+                .id("alerts")
 
                 Section {
                     if alerts.watches.isEmpty {
@@ -539,10 +540,11 @@ struct SettingsView: View {
             }
             .scrollContentBackground(.hidden)
             .task {
-                // `-scroll devices` (Debug only): show the sync line, for simulator checks.
-                guard DebugArgs.value("-scroll") == "devices" else { return }
+                // `-scroll devices` or `-scroll alerts` (Debug only): show the sync line or the
+                // alert settings, for simulator checks and store screenshots.
+                guard let target = DebugArgs.value("-scroll"), ["devices", "alerts"].contains(target) else { return }
                 try? await Task.sleep(for: .seconds(1))
-                proxy.scrollTo("devices", anchor: .top)
+                proxy.scrollTo(target, anchor: .top)
             }
             }
             .background(Palette.ground)
