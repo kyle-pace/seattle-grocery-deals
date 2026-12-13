@@ -7,6 +7,7 @@ name: Watch for new flyers
 #
 # Secrets: ROUTINE_FIRE_URL and ROUTINE_FIRE_TOKEN, from the update routine's API trigger at
 # claude.ai/code/routines. Without them the job only reports what it would start.
+# DISCORD_WEBHOOK_URL: the #sgd channel's webhook in Kai's server; flyer alerts post there too.
 
 on:
   schedule:
@@ -22,7 +23,7 @@ on:
         required: false
         default: ""
       test_alert:
-        description: "Only send a test alert push to Deals Dev"
+        description: "Only send a test alert (Deals Dev push and #sgd on Discord)"
         type: boolean
         default: false
 
@@ -86,6 +87,7 @@ jobs:
           FCM_ACCESS_TOKEN: ${{ steps.google.outputs.access_token }}
           FIREBASE_PROJECT_ID: seattle-grocery-deals-dev
           GITHUB_TOKEN: ${{ github.token }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
           if [ "${{ inputs.test_alert }}" = "true" ]; then node scripts/flyer-alerts.mjs --test; exit 0; fi
           node scripts/flyer-alerts.mjs --state ../state/state.json

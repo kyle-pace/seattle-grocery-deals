@@ -5,17 +5,20 @@
 //   node scripts/flyer-alerts.mjs --state /tmp/s.json --dry-run     # print only
 //   node scripts/flyer-alerts.mjs --test                            # one test alert
 //
-// Two channels, so one failing doesn't lose an alert:
+// Three channels, so one failing doesn't lose an alert:
 // - A push to ALERT_TOPIC (default new-deals-test, which only Deals Dev on the owner's phones
 //   joins; see Push.swift). Several new alerts in one run go out as one push.
 // - A GitHub issue per alert, labeled flyer-alert, closed with a comment when the problem goes
 //   away. The issue is the record; the push is the nudge.
+// - A message in the #sgd Discord channel for each new alert, repeat report and fix
+//   (scripts/discord.mjs), so it sits with the rest of the project's activity.
 //
 // Needs FCM_ACCESS_TOKEN and FIREBASE_PROJECT_ID for the push (the workflow signs in through
 // Workload Identity Federation, like pages.yml), and GITHUB_TOKEN and GITHUB_REPOSITORY for
-// issues. Whatever is missing is skipped with a note.
+// issues, and DISCORD_WEBHOOK_URL for Discord. Whatever is missing is skipped with a note.
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { postToDiscord, alertMessage, resolvedMessage } from "./discord.mjs";
 
 const args = process.argv.slice(2);
 const flag = (n) => args.includes(`--${n}`);
@@ -27,6 +30,7 @@ const repo = process.env.GITHUB_REPOSITORY;
 const gh = process.env.GITHUB_TOKEN;
 const runUrl = process.env.GITHUB_RUN_ID && repo ? `https://github.com/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}` : "";
 const SITE = "https://seattlegrocery.deals";
+const issueUrl = (n) => (n && repo ? `https://github.com/${repo}/issues/${n}` : "");
 
 async function push(title, body, stores) {
   const token = process.env.FCM_ACCESS_TOKEN;
@@ -77,6 +81,7 @@ const issueBody = (a) => [
 
 if (flag("test")) {
   await push("Flyer alert (test)", "If you can read this on Deals Dev, flyer alerts reach you.", []);
+  await postToDiscord("**Flyer alert (test)**\nIf you can read this in #sgd, flyer alerts reach Discord.", { dryRun });
   process.exit(0);
 }
 
@@ -92,6 +97,7 @@ if (fresh.length) {
   const pushed = await push(title, body, [...new Set(fresh.map(([, a]) => a.store))]);
   for (const [key, a] of fresh) {
     let opened = false;
+    const again = Boolean(a.issue && a.renotify);
     if (!a.issue) {
       const issue = await github("POST", "/issues", { title: `Flyer alert: ${a.title}`, body: issueBody(a), labels: ["flyer-alert"] });
       if (issue?.number) { a.issue = issue.number; opened = true; console.log(`Opened #${issue.number}: ${a.title}`); }
@@ -99,7 +105,8 @@ if (fresh.length) {
       await github("POST", `/issues/${a.issue}/comments`, { body: `Another report: ${a.body}` });
       opened = true;
     }
-    if (!dryRun && (pushed || opened)) { a.notified_at = new Date().toISOString(); delete a.renotify; }
+    const posted = await postToDiscord(alertMessage(a, { issueUrl: issueUrl(a.issue), runUrl, again }), { dryRun });
+    if (!dryRun && (pushed || opened || posted)) { a.notified_at = new Date().toISOString(); delete a.renotify; }
     state.alerts[key] = a;
   }
 }
@@ -112,6 +119,7 @@ for (const r of state.resolved) {
     if (!closed && !dryRun && gh) { stillOpen.push(r); continue; }
     console.log(`Closed #${r.issue}: ${r.title}`);
   }
+  await postToDiscord(resolvedMessage(r, { issueUrl: issueUrl(r.issue) }), { dryRun });
 }
 if (!fresh.length && !state.resolved.length) console.log("No new or resolved alerts.");
 state.resolved = dryRun ? state.resolved : stillOpen;
