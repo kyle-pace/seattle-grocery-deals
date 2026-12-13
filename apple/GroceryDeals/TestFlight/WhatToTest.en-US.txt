@@ -1,14 +1,14 @@
 This is Grocery Deals 1.0, the version going to the App Store. Thanks for testing it first.
 
-New since the last beta:
-- Get in touch: Settings has Send feedback and Report a problem, and every deal has Report a wrong price. Messages go straight to the help desk.
-- Weekly ads and recipe ideas now open in Safari.
-- Bigger tap targets for Report a wrong price, Something else under recipe ideas, and the arrows on your trip plan.
+New in this build:
+- See where your list lives, and change it: My List has a line at the top ("Synced with Reminders · Change list" or "Kept in this app · Use Reminders"), and Settings has a new Your list section.
+- Get in touch: Settings has Send feedback and Report a problem, and every deal has Report a wrong price.
+- Weekly ads and recipe ideas open in Safari.
 
 Please try:
-- Send a message from Settings > Report a problem, and report a wrong price from any deal.
-- Open a store's weekly ad and a recipe idea, then come back to the app.
-- Tap the small buttons above with VoiceOver or large text on, if you use them.
+- Switch your list to a Reminders list and back from Settings > Your list, then add something from a deal and check it shows up in Reminders.
+- Send a message from Settings > Report a problem.
+- If you use VoiceOver or large text, try My List and Settings with it on.
 
 Good to know: prices come straight from the flyers, so double-check in store.
 
