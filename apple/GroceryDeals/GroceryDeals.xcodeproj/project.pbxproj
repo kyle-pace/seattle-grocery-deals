@@ -26,6 +26,7 @@
 		279FC44A5E8CC1D270CCA0FA /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7685CC51CA8311DC803DA0 /* Models.swift */; };
 		2BB2D6BA2B52C049C6BC69BA /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939655B568CDDBEC846860FB /* SharedState.swift */; };
 		2D701AB29DD8BFECFDA8656A /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900666ED70B2F3E6A406669D /* Screens.swift */; };
+		318A7DE8231BF625F083A879 /* AccessibilityAudit.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D259162E6A3939C3E20F7B /* AccessibilityAudit.swift */; };
 		31994F28F4317BAEABC93F9A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 34735269F5815222E4BC1057 /* PrivacyInfo.xcprivacy */; };
 		319CCC3880CC49BC27D872E6 /* Analytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30268FA30809DBA50C0E7 /* Analytics.swift */; };
 		31E0AEDA41356B154BDE22BF /* Aisles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4A3B8F3ECEA1275AAF3090 /* Aisles.swift */; };
@@ -118,6 +119,13 @@
 			remoteGlobalIDString = C3338F5F1F4248E6BD36D4C6;
 			remoteInfo = DealsWidget;
 		};
+		893ADF87CC6DD09455E2DBBC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D2A15B5007A01FEA358BCC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38B76EF8F9D3A8F64C0F819A;
+			remoteInfo = GroceryDeals;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -148,6 +156,7 @@
 /* Begin PBXFileReference section */
 		030270E4AFF9913A0A8A86E3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		069718A8617D2802951445EA /* DealsDev.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DealsDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		124BF5D3278BD190F596B9F1 /* AccessibilityAudit.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AccessibilityAudit.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		158EA5D150749B2D78AAA07F /* GroceryDeals.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GroceryDeals.entitlements; sourceTree = "<group>"; };
 		16919D4F6B29C60454AF3D0D /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
 		1B4A3B8F3ECEA1275AAF3090 /* Aisles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aisles.swift; sourceTree = "<group>"; };
@@ -182,6 +191,7 @@
 		BD7C5AF83BA056B2D9EF2BE5 /* Seasons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Seasons.swift; sourceTree = "<group>"; };
 		C3AE446641359777F4910468 /* ListSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListSync.swift; sourceTree = "<group>"; };
 		C556EEC67D6A3F5385285613 /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		C5D259162E6A3939C3E20F7B /* AccessibilityAudit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityAudit.swift; sourceTree = "<group>"; };
 		CB1B9CD189C14496D79B9A60 /* Welcome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Welcome.swift; sourceTree = "<group>"; };
 		CC8FD9277FD1B4926AFB0E64 /* Messages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Messages.swift; sourceTree = "<group>"; };
 		D1CC4EC141D46A4AC691FE66 /* DealsDevWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DealsDevWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -241,6 +251,14 @@
 			);
 			name = GroceryDeals;
 			path = .;
+			sourceTree = "<group>";
+		};
+		44DAE8DB14AFB77E20F8B34A /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				C5D259162E6A3939C3E20F7B /* AccessibilityAudit.swift */,
+			);
+			path = UITests;
 			sourceTree = "<group>";
 		};
 		4E61624D376C35F18A2C4CEB /* Widget */ = {
@@ -304,6 +322,7 @@
 				EDDEB32C30EF772A83CC907E /* Resources */,
 				F277DC93CAC0C4A562BA7EA8 /* Shared */,
 				4F5D7D77730F85828D6884E7 /* Sources */,
+				44DAE8DB14AFB77E20F8B34A /* UITests */,
 				4E61624D376C35F18A2C4CEB /* Widget */,
 				D8857578EBE926F51C17A868 /* Products */,
 			);
@@ -312,6 +331,7 @@
 		D8857578EBE926F51C17A868 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				124BF5D3278BD190F596B9F1 /* AccessibilityAudit.xctest */,
 				069718A8617D2802951445EA /* DealsDev.app */,
 				D1CC4EC141D46A4AC691FE66 /* DealsDevWidget.appex */,
 				FF981C7805200162BB6BACE8 /* DealsWidget.appex */,
@@ -344,6 +364,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		0415B9187366A7ECF95B70C0 /* AccessibilityAudit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A95E25D36CF141109B18505 /* Build configuration list for PBXNativeTarget "AccessibilityAudit" */;
+			buildPhases = (
+				A7129C5B7FC8DA8A309DA5E2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				929D7160F269705DBC07FBBB /* PBXTargetDependency */,
+			);
+			name = AccessibilityAudit;
+			packageProductDependencies = (
+			);
+			productName = AccessibilityAudit;
+			productReference = 124BF5D3278BD190F596B9F1 /* AccessibilityAudit.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		10F549E487E1DDCFEAC8B898 /* DealsDevWidget */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A7691D719CAA953205672D44 /* Build configuration list for PBXNativeTarget "DealsDevWidget" */;
@@ -443,6 +481,11 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					0415B9187366A7ECF95B70C0 = {
+						DevelopmentTeam = 9BF66MY8TQ;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 38B76EF8F9D3A8F64C0F819A;
+					};
 					10F549E487E1DDCFEAC8B898 = {
 						DevelopmentTeam = 9BF66MY8TQ;
 						ProvisioningStyle = Automatic;
@@ -484,6 +527,7 @@
 				C3338F5F1F4248E6BD36D4C6 /* DealsWidget */,
 				7853489B420C6C839A34C49C /* DealsDev */,
 				10F549E487E1DDCFEAC8B898 /* DealsDevWidget */,
+				0415B9187366A7ECF95B70C0 /* AccessibilityAudit */,
 			);
 		};
 /* End PBXProject section */
@@ -630,6 +674,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A7129C5B7FC8DA8A309DA5E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				318A7DE8231BF625F083A879 /* AccessibilityAudit.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -642,6 +694,11 @@
 			isa = PBXTargetDependency;
 			target = C3338F5F1F4248E6BD36D4C6 /* DealsWidget */;
 			targetProxy = 520495FB85A5E04976FF3BA3 /* PBXContainerItemProxy */;
+		};
+		929D7160F269705DBC07FBBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 38B76EF8F9D3A8F64C0F819A /* GroceryDeals */;
+			targetProxy = 893ADF87CC6DD09455E2DBBC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -934,6 +991,23 @@
 			};
 			name = Debug;
 		};
+		ABD0B086E27B2FDC8BCE6DC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = deals.seattlegrocery.accessibilityaudit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GroceryDeals;
+			};
+			name = Debug;
+		};
 		C030CD16549938437A571C50 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -956,6 +1030,23 @@
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E0F46BF604C5B1136B6B8413 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = deals.seattlegrocery.accessibilityaudit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GroceryDeals;
 			};
 			name = Release;
 		};
@@ -1008,6 +1099,15 @@
 			buildConfigurations = (
 				A4E7805FE3E3B26244B7578C /* Debug */,
 				EA10CE27CF0ECDFB10DB4A00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8A95E25D36CF141109B18505 /* Build configuration list for PBXNativeTarget "AccessibilityAudit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABD0B086E27B2FDC8BCE6DC8 /* Debug */,
+				E0F46BF604C5B1136B6B8413 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
