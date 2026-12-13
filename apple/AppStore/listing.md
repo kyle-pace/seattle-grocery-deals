@@ -29,22 +29,22 @@ Drafted 2026-12-06 for the first App Store release. Paste into App Store Connect
 
   > Some of the best grocery prices in Seattle are in flyers you'd never see. Seattle Grocery Deals reads the weekly flyers from the city's Asian markets, seafood shops, co-ops and specialty grocers, so you can see what's cheap where before you go.
   >
-  > PICK YOUR STORES
+  > Pick your stores
   > Choose the stores you actually shop at. This week ranks them by how good their week is, and points out a store elsewhere when it's having a far better one.
   >
-  > A LIST THAT KNOWS WHAT'S ON SALE
+  > A list that knows what's on sale
   > Add a deal, or type what you need, and the list shows where it's on sale. Plan my trip tells you which of your stores covers the most of it. Keep the list in the app or in a Reminders list you already share.
   >
-  > ALERTS YOU CHOOSE
+  > Alerts you choose
   > Hear when new deals are in for your stores, when a sale is about to end, or when something you watch goes on sale.
   >
-  > RECIPE IDEAS
+  > Recipe ideas
   > Swipe up on a deal for recipes from independent cooks that use it.
   >
-  > WIDGETS, SIRI AND iPAD
+  > Widgets, Siri and iPad
   > Best This Week and your list on the Home and Lock Screens. Ask Siri what's on sale. Your list and stores stay the same on your iPhone and iPad through your own iCloud.
   >
-  > PRIVATE BY DESIGN
+  > Private by design
   > No accounts, no ads, nothing sold. Usage is only shared if you say yes, and you can change that anytime.
   >
   > Prices come from each store's flyer and can change, so check in store. Seattle Grocery Deals isn't affiliated with any store.
