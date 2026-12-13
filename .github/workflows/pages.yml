@@ -10,6 +10,10 @@ on:
         description: "Also send a test push to this FCM topic (leave empty to skip)"
         required: false
         default: ""
+      heal:
+        description: "Set by the live-site check when it redeploys after a bad deploy (don't set by hand)"
+        required: false
+        default: ""
   schedule:
     # Hourly rebuild: refreshes /api/popular.json (what people are adding, from Amplitude) and
     # keeps previews and freshness notes on today's date.
@@ -27,6 +31,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      manifest: ${{ steps.manifest.outputs.json }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,6 +51,10 @@ jobs:
           # build writes an empty list and the app shows top picks instead.
           AMPLITUDE_API_KEY: ${{ secrets.AMPLITUDE_API_KEY }}
           AMPLITUDE_SECRET_KEY: ${{ secrets.AMPLITUDE_SECRET_KEY }}
+      # Size and SHA-256 of the key pages, so the verify job can tell if Pages serves them right.
+      - id: manifest
+        if: github.event_name != 'pull_request'
+        run: echo "json=$(node scripts/check-live.mjs --manifest dist)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
@@ -60,6 +70,40 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Is the live site serving what this run built? On 2026-12-13 a green deploy left the homepage
+  # served as an empty file for about 90 minutes. This loads the key pages from
+  # seattlegrocery.deals and compares them byte for byte with the build (retrying for up to five
+  # minutes while Pages catches up). If they still don't match it posts to #sgd on Discord, goes
+  # red, and starts one automatic redeploy (heal=true), which runs this check again and posts
+  # whether that fixed it. It's its own job so a failure never stops the "New deals are in" push.
+  verify:
+    if: github.event_name != 'pull_request'
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write # start the one automatic redeploy
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Live site matches this deploy
+        env:
+          MANIFEST: ${{ needs.build.outputs.manifest }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ "${{ inputs.heal }}" = "true" ]; then extra="--healed"; else extra="--will-redeploy"; fi
+          node scripts/check-live.mjs --check "$MANIFEST" $extra
+      - name: Redeploy once
+        if: failure() && inputs.heal != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref main -f heal=true
 
   # "New deals are in": after a deploy, tell the people who picked a store when that store's
   # new flyer goes live (scripts/new-flyers.mjs finds them; send-push.mjs sends to store-<id>
