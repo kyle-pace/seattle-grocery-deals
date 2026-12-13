@@ -40,7 +40,5 @@ else
   echo "warning: couldn't refresh the bundled week; shipping the committed copy."
 fi
 
-# Internal TestFlight builds are their own app now, Deals Dev (the DealsDev target and the
-# "Deals Dev" scheme, its own App Store Connect record and Xcode Cloud product): its bundle ID,
-# name, DEV icon and developer menu come from project.yml, so nothing is switched here. Deals
-# itself is only ever built for the public TestFlight and the App Store.
+# One app since 2026-12-13: Deals (deals.seattlegrocery) for internal and public TestFlight and
+# the App Store. The Deals Dev app is gone, so nothing is switched here.

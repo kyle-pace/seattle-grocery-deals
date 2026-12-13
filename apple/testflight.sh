@@ -1,27 +1,25 @@
 #!/bin/sh
-# Send Grocery Deals to TestFlight. Tags the current commit and pushes the tag; Xcode Cloud
-# builds it, archives it and uploads it to App Store Connect. Xcode Cloud sets the build number.
-# Two apps, so both can be on a phone at once:
+# Send Grocery Deals to TestFlight. Tags the current commit beta-<version> and pushes the tag;
+# Xcode Cloud's "TestFlight External" workflow on the Deals product builds it, archives it and
+# uploads it to App Store Connect, with the Amplitude key from the workflow's secrets. Xcode Cloud
+# sets the build number.
 #
-#   dev-<version>  Deals Dev (deals.seattlegrocery.dev, DEV icon, developer menu): the
-#                  "TestFlight" workflow on the Deals Dev product, internal testers only. The
-#                  main channel: every build worth trying goes here first.
-#   beta-<version> Deals (deals.seattlegrocery): the "TestFlight External" workflow, the External
-#                  Testers group after Apple's beta review, from a commit that already ran as
-#                  Deals Dev. Notes for testers come from TestFlight/WhatToTest.en-US.txt
+# One app since 2026-12-13 (Kyle: "get rid of the dev app", as Recipe Aha did): Deals,
+# deals.seattlegrocery. Internal testers get each build as soon as it's processed; the External
+# Testers group gets it after Apple's beta review. Notes for testers come from
+# TestFlight/WhatToTest.en-US.txt.
 #
-# Usage: apple/testflight.sh                       internal build: tag and push
-#        apple/testflight.sh --external            external build: tag and push
-#        apple/testflight.sh [--external] --dry-run  show the version and tag, do nothing
+# Usage: apple/testflight.sh            tag and push
+#        apple/testflight.sh --dry-run  show the version and tag, do nothing
 #
 # The version comes from MARKETING_VERSION in project.yml. A second build of the same version
 # gets <tag>-2, then -3 and so on (each kind counts on its own).
 set -e
-PREFIX=dev-
+PREFIX=beta-
 DRY=no
 for arg in "$@"; do
   case "$arg" in
-    --external) PREFIX=beta- ;;
+    --external) ;;  # the old way to ask for this; every build goes this way now
     --dry-run) DRY=yes ;;
     *) echo "Unknown option: $arg"; exit 1 ;;
   esac
@@ -61,8 +59,7 @@ if [ "$PREFIX" = beta- ]; then
   echo "External testers will see this under What to Test:"
   sed 's/^/  /' TestFlight/WhatToTest.en-US.txt
 fi
-APP="Deals Dev (internal)"; [ "$PREFIX" = beta- ] && APP="Deals (public)"
-echo "$APP $VERSION from $(git rev-parse --short HEAD): tag $TAG"
+echo "Grocery Deals $VERSION from $(git rev-parse --short HEAD): tag $TAG"
 [ "$DRY" = yes ] && exit 0
 
 git tag -a "$TAG" -m "TestFlight $VERSION"
