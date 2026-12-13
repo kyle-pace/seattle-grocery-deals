@@ -9,6 +9,8 @@ struct ListView: View {
     @State private var newItem = ""
     @State private var selected: Deal?
     @State private var choosing = false
+    @State private var pickerPrompt = "list_tab"
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var celebrate = false
     @State private var matches = DealMatches()
     @State private var trips = TripPlans()
@@ -28,6 +30,31 @@ struct ListView: View {
                         .listRowInsets(EdgeInsets(top: 0, leading: 0, bottom: 8, trailing: 0))
                         .listRowBackground(Color.clear)
                 }
+                // Where the list lives, as a line you can tap to change it (it was only in the
+                // menu, and Kyle couldn't find it, 2026-12-13).
+                Section {
+                    Button { pickReminders(prompt: "list_header") } label: {
+                        // The list's name is the title above, so this line says only where it lives.
+                        let layout = dynamicTypeSize.isAccessibilitySize
+                            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.xs))
+                            : AnyLayout(HStackLayout(spacing: Space.m))
+                        layout {
+                            Label(list.usesReminders ? "Synced with Reminders" : "Kept in this app",
+                                  systemImage: list.usesReminders ? "checklist" : deviceSymbol)
+                                .font(.app(.subheadline, .semibold)).foregroundStyle(Palette.ink)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                            Text(list.usesReminders ? "Change list" : "Use Reminders")
+                                .font(.app(.subheadline, .semibold)).foregroundStyle(Palette.accent)
+                        }
+                        .frame(minHeight: 44)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(list.usesReminders ? "Synced with the Reminders list \(list.title)" : "List kept in this app")
+                    .accessibilityHint(list.usesReminders ? "Choose a different Reminders list" : "Keep the list in Reminders instead")
+                }
+                .listRowBackground(Palette.surface)
+
                 // Plan my trip: which one store has the most of this list on sale. Worth showing
                 // from two things to get; it can be minimized to a line.
                 if let plan = tripPlan {
@@ -105,7 +132,7 @@ struct ListView: View {
                             Label("By store", systemImage: "storefront").tag(true)
                         }
                         Section("Where it lives") {
-                            Button(list.usesReminders ? "Change Reminders list" : "Use a Reminders list", systemImage: "checklist") { pickReminders() }
+                            Button(list.usesReminders ? "Change Reminders list" : "Use a Reminders list", systemImage: "checklist") { pickReminders(prompt: "list_tab") }
                             if list.usesReminders {
                                 Button("Keep it in this app instead", systemImage: "iphone") { list.useApp(prompt: "list_tab") }
                             }
@@ -127,7 +154,7 @@ struct ListView: View {
                 for text in sample.split(separator: ",") { list.request(String(text).trimmingCharacters(in: .whitespaces)) }
             }
             .sheet(item: $selected) { DealDetail(deal: $0, openStore: openStore) }
-            .sheet(isPresented: $choosing) { RemindersPicker(prompt: "list_tab") }
+            .sheet(isPresented: $choosing) { RemindersPicker(prompt: pickerPrompt) }
             .sheet(isPresented: $editingStores) { YourStoresSheet() }
         }
     }
@@ -287,7 +314,8 @@ struct ListView: View {
         typing = true
     }
 
-    private func pickReminders() {
+    private func pickReminders(prompt: String) {
+        pickerPrompt = prompt
         Task { if await list.loadRemindersLists() { choosing = true } else { list.lastError = list.lastError ?? "Allow Reminders access in Settings > Deals." } }
     }
 }
@@ -331,6 +359,9 @@ struct SettingsView: View {
     @State private var copiedAddress = false
     @State private var tipping = false
     @State private var contacting: ContactKind?
+    @Environment(ListStore.self) private var list
+    @State private var choosingList = false
+    @State private var remindersRefused = false
 
     private var syncTitle: String {
         switch ListSync.shared.status {
@@ -436,6 +467,34 @@ struct SettingsView: View {
                     Text("Watches are checked on your phone each time the deals update, so your prices stay with you.")
                 }
 
+                // Where the list lives, also in the List tab's menu and on the line at the top of
+                // the list (2026-12-13: Kyle couldn't find how to change it).
+                Section {
+                    labeled(list.usesReminders ? "Reminders: \(list.title)" : "In this app",
+                            list.usesReminders ? "Things you add here show up in that Reminders list, and the other way around"
+                                               : "Or keep it in a Reminders list, to share it or ask Siri to add to it")
+                        .foregroundStyle(Palette.ink)
+                        .accessibilityElement(children: .combine)
+                    Button(list.usesReminders ? "Change Reminders list" : "Use a Reminders list", systemImage: "checklist") {
+                        Task {
+                            if await list.loadRemindersLists() { remindersRefused = false; choosingList = true }
+                            else { remindersRefused = true }
+                        }
+                    }
+                    .font(.app(.headline))
+                    .frame(minHeight: 44)
+                    if list.usesReminders {
+                        Button("Keep it in this app instead", systemImage: deviceSymbol) { list.useApp(prompt: "settings") }
+                            .font(.app(.headline))
+                            .frame(minHeight: 44)
+                    }
+                    if remindersRefused {
+                        Text("Grocery Deals can't see your Reminders. Allow it in the Settings app, under Apps, then Grocery Deals.")
+                            .font(.app(.subheadline)).foregroundStyle(Palette.text(.warn))
+                    }
+                } header: { Text("Your list") }
+                .id("list")
+
                 Section {
                     NavigationLink {
                         YourStoresPicker()
@@ -539,12 +598,13 @@ struct SettingsView: View {
                 .listRowBackground(Palette.surface)
             }
             .scrollContentBackground(.hidden)
+            .sheet(isPresented: $choosingList) { RemindersPicker(prompt: "settings") }
             .task {
-                // `-scroll devices` or `-scroll alerts` (Debug only): show the sync line or the
-                // alert settings, for simulator checks and store screenshots.
-                guard let target = DebugArgs.value("-scroll"), ["devices", "alerts"].contains(target) else { return }
+                // `-scroll devices`, `alerts` or `list` (Debug only): show the sync line, the alert
+                // settings or where the list lives, for simulator checks and store screenshots.
+                guard let target = DebugArgs.value("-scroll"), ["devices", "alerts", "list"].contains(target) else { return }
                 try? await Task.sleep(for: .seconds(1))
-                proxy.scrollTo(target, anchor: .top)
+                proxy.scrollTo(target, anchor: target == "list" ? .center : .top)
             }
             }
             .background(Palette.ground)
@@ -1007,3 +1067,6 @@ private struct BuildLabel: View {
             .onAppear { BuildInfo.shared.resolve() }
     }
 }
+
+/// "iphone" or "ipad", for "kept in this app" lines.
+@MainActor var deviceSymbol: String { UIDevice.current.userInterfaceIdiom == .pad ? "ipad" : "iphone" }
