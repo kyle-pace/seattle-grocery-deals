@@ -4,14 +4,14 @@ The iPhone and iPad app (SwiftUI). It replaced an earlier Expo app (decided 2026
 
 ## Build channels
 
-Two channels, both TestFlight (owner's call, 2026-11-13; the rule for all his apps is in the principles block of `AGENTS.md`), and since 2026-11-14 two apps, so both sit on a phone at once:
+Two channels, both TestFlight (owner's call, 2026-11-13; the rule for all his apps is in the principles block of `AGENTS.md`), and **one app** since 2026-12-13 (Kyle: "get rid of the dev app and just use the main app", as Recipe Aha did on 2026-12-12): Deals, the `GroceryDeals` target and scheme, bundle ID `deals.seattlegrocery`.
 
-1. **Deals Dev on internal TestFlight** (`apple/testflight.sh`, tags beginning with `dev-`): the main channel. Every build worth trying on a device goes here. It's its own app: the `DealsDev` target (widget `DealsDevWidget`, scheme "Deals Dev"), bundle ID `deals.seattlegrocery.dev`, the name "Deals Dev", the DEV icon, and Settings, Developer always on (`KitchenInternalBuild` in `Dev/Info.plist`). It joins the `new-deals-test` push topic, so test pushes and flyer alerts reach it. Own App Store Connect record and Xcode Cloud product.
-2. **Deals on public TestFlight** (`apple/testflight.sh --external`, tags beginning with `beta-`): the `GroceryDeals` target, bundle ID `deals.seattlegrocery`, from a commit that has already run as Deals Dev. Later the App Store build comes from here too.
+1. **Internal TestFlight** (`apple/testflight.sh`, tags beginning with `beta-`): the main channel. Every build worth trying on a device goes here first, and internal testers get it as soon as App Store Connect has processed it.
+2. **Public TestFlight**: the same build, added to the External Testers group in App Store Connect (TestFlight, the build, Groups) once it has run on internal. Apple reviews the first external build of each version. The App Store release is picked from these builds.
 
-Both targets come from one template in `project.yml` (`DealsApp`, `DealsWidgetBase`), so they always have the same code; only the bundle ID, name, icon and Info.plist differ.
+Deals Dev (`deals.seattlegrocery.dev`, its DEV icon, its `DealsDev` targets and "Deals Dev" scheme) was taken out of the project on 2026-12-13. What it did that the main app now doesn't: Settings, Developer is no longer in TestFlight builds (only Debug and development-signed builds, KitchenUI's `BuildKind`), test pushes to the `new-deals-test` topic only reach Debug builds, and a TestFlight build on Kyle's own devices uses his real iCloud list.
 
-Before tagging, build and run on the Mac's iPhone and iPad simulators, so Xcode Cloud's hours aren't spent on compile errors. Installing Deals Dev straight onto a device (next section) is no longer routine: use it only when TestFlight can't do the job, like debugging on the device or an iOS beta the cloud can't build for. It installs over the TestFlight Deals Dev (same bundle ID).
+Before tagging, build and run on the Mac's iPhone and iPad simulators, so Xcode Cloud's hours aren't spent on compile errors. Installing straight onto a device (next section) is not routine: use it only when TestFlight can't do the job, like debugging on the device or an iOS beta the cloud can't build for.
 
 ## Build and install on your iPhone (the exception)
 
@@ -22,7 +22,7 @@ apple/install-on-iphone.sh            # build what's checked out, install, open 
 apple/install-on-iphone.sh --no-open
 ```
 
-It builds the "Deals Dev" scheme: bundle ID `deals.seattlegrocery.dev` (widget `.dev.widget`), the name "Deals Dev" and a DEV icon (`AppIconDev`), the same app internal TestFlight delivers, so it replaces that one on the device. The build settings `BUNDLE_ID_SUFFIX`, `APP_NAME_SUFFIX` and `APP_ICON_SUFFIX` in `project.yml` are set only on the `DealsDev` targets.
+It builds the `GroceryDeals` scheme (Release), the same app TestFlight delivers, so it replaces that one on the device until the next TestFlight or App Store update. The build settings `BUNDLE_ID_SUFFIX`, `APP_NAME_SUFFIX` and `APP_ICON_SUFFIX` in `project.yml` are empty; they stay in case a side-by-side variant is ever needed again.
 
 The phone can be plugged in or paired over Wi-Fi (Xcode, Devices and Simulators, "Connect via network"), unlocked and trusted. Needs the KitchenUI package checked out at `~/Developer/KitchenUI` (next to this repo), Xcode (the beta while the phone runs an iOS beta) and XcodeGen (`brew install xcodegen`). The Xcode project is generated from `GroceryDeals/project.yml`; edit that, not the `.xcodeproj`. Signed with the paid developer account, so a phone build keeps opening for a year.
 
@@ -31,35 +31,26 @@ The phone can be plugged in or paired over Wi-Fi (Xcode, Devices and Simulators,
 TestFlight builds come from Xcode Cloud, not this Mac. Commit and push, then:
 
 ```bash
-apple/testflight.sh            # tag the pushed commit dev-<version> and push the tag (Deals Dev)
-apple/testflight.sh --dry-run  # show the version and tag only
+apple/testflight.sh            # tag the pushed commit beta-<version> and push the tag
+apple/testflight.sh --dry-run  # show the version, the tag and the notes for testers only
 ```
 
-The Deals Dev product's **TestFlight** workflow starts on any tag beginning with `dev-`, so weekly data merges and everyday pushes to `main` never make a TestFlight build. It archives the "Deals Dev" scheme (Release) on the latest release Xcode and uploads to the Deals Dev app in App Store Connect for internal testers. The version is `MARKETING_VERSION` in `project.yml`, the same for both apps; a second build of the same version is tagged `dev-<version>-2` and so on. **Xcode Cloud sets the build number** (its own counter, one per app), so don't upload from this Mac any more: a local upload would collide with those numbers. Tags beginning with `v` were the old internal builds of Deals itself (up to 2026-11-14).
+The Deals product's **TestFlight External** workflow starts on any tag beginning with `beta-`, so weekly data merges and everyday pushes to `main` never make a TestFlight build. It archives the `GroceryDeals` scheme (Release) on the latest release Xcode, with the distribution **TestFlight and App Store**, and uploads it to the "Seattle Grocery Deals" app. The version is `MARKETING_VERSION` in `project.yml`; a second build of the same version is tagged `beta-<version>-2` and so on. **Xcode Cloud sets the build number** (its own counter), so don't upload from a Mac: a local upload would collide with those numbers. Old tags: `v` (internal builds of Deals, up to 2026-11-14) and `dev-` (Deals Dev, up to 2026-12-13).
 
-### External testers
-
-The Deals product's Xcode Cloud workflow, **TestFlight External**, builds tags that start with `beta-` (the `GroceryDeals` scheme) and sends them to the **External Testers** group. Apple reviews the first external build of each version (usually within a day); later builds of the same version mostly go straight out.
-
-```bash
-apple/testflight.sh --external            # tag beta-<version> and push
-apple/testflight.sh --external --dry-run  # show the tag and the notes for testers
-```
-
-- Notes for testers ("What to Test") come from `GroceryDeals/TestFlight/WhatToTest.en-US.txt`, next to `ci_scripts`. Update it before each external build.
-- The two workflows are on two Xcode Cloud products (Deals Dev and Deals). They differ in the scheme ("Deals Dev" or `GroceryDeals`), the start condition (tags beginning with `dev-` or with `beta-`), the archive's distribution (**TestFlight (Internal Testing Only)** or **TestFlight and App Store**), and the post-action (**TestFlight Internal Testing** or **TestFlight External Testing** with the External Testers group). Both need two secrets (see `ci_post_clone.sh`): `KITCHEN_GITHUB_TOKEN`, and `AMPLITUDE_API_KEY` (the Grocery Deals Amplitude key, from the key store). A build without the Amplitude key stops in `ci_post_clone.sh` instead of shipping with analytics off.
+- Notes for testers ("What to Test") come from `GroceryDeals/TestFlight/WhatToTest.en-US.txt`, next to `ci_scripts`. Update it before each build that goes to public testers.
+- The workflow needs two secrets (see `ci_post_clone.sh`): `KITCHEN_GITHUB_TOKEN`, and `AMPLITUDE_API_KEY` (the Grocery Deals Amplitude key). They live on the workflow in Xcode Cloud, so the Mac needs neither to make a TestFlight build. A build without the Amplitude key stops in `ci_post_clone.sh` instead of shipping with analytics off.
 - External testing also needs App Store Connect's Test Information (beta description, feedback email, privacy policy link) and a contact for Apple's reviewer.
-- Each external build is a second Xcode Cloud run, on the same 25 free hours a month.
+- The Deals Dev product and its **TestFlight** workflow (tags `dev-`) belonged to the retired app; delete them in Xcode Cloud along with the Deals Dev record.
 
 How it fits together:
 - `GroceryDeals/ci_scripts/ci_post_clone.sh` clones KitchenUI's `main` next to the repo, where `project.yml` expects the local package (`../../../KitchenUI`). Push KitchenUI changes before tagging.
-- The `GroceryDeals` and "Deals Dev" schemes are shared (committed under `xcshareddata`) because Xcode Cloud only sees shared schemes; it's defined in `project.yml`.
+- The `GroceryDeals` scheme is shared (committed under `xcshareddata`) because Xcode Cloud only sees shared schemes; it's defined in `project.yml`.
 - Packages resolve from the committed `Package.resolved` (Xcode Cloud turns automatic resolution off), so commit it after changing package versions.
 - Free plan: 25 compute hours a month across all the account's apps.
 
-Xcode Cloud can't register bundle IDs. Every app and extension bundle ID has to exist at https://developer.apple.com/account/resources/identifiers/list before its first cloud build, or the export fails with "Automatic signing cannot register bundle identifier" (Deals Dev's widget, `deals.seattlegrocery.dev.widget`, was registered by hand on 2026-11-14 for that reason). A new extension target means registering its ID there first. The same goes for capabilities: the iCloud containers (`iCloud.deals.seattlegrocery`, `iCloud.deals.seattlegrocery.dev`) and iCloud on each App ID are created by a signed build from the Mac with `-allowProvisioningUpdates`, or by hand at https://developer.apple.com/account/resources/identifiers/list/cloudContainer. CloudKit's schema is made in Development by the first save; deploy it to Production at https://icloud.developer.apple.com/dashboard/ before a public build.
+Xcode Cloud can't register bundle IDs. Every app and extension bundle ID has to exist at https://developer.apple.com/account/resources/identifiers/list before its first cloud build, or the export fails with "Automatic signing cannot register bundle identifier". A new extension target means registering its ID there first. The same goes for capabilities: the iCloud container (`iCloud.deals.seattlegrocery`) and iCloud on each App ID are created by a signed build from the Mac with `-allowProvisioningUpdates`, or by hand at https://developer.apple.com/account/resources/identifiers/list/cloudContainer. CloudKit's schema is made in Development by the first save; deploy it to Production at https://icloud.developer.apple.com/dashboard/ before a public build.
 
-App Store Connect: app "Seattle Grocery Deals", SKU `seattle-grocery-deals`. First build: 0.1.0 (1), 2026-10-26, uploaded from the Mac. Deals Dev is a second app record for `deals.seattlegrocery.dev`, never released; it only exists for internal TestFlight.
+App Store Connect: app "Seattle Grocery Deals", SKU `seattle-grocery-deals`. First build: 0.1.0 (1), 2026-10-26, uploaded from the Mac. Deals Dev was a second record for `deals.seattlegrocery.dev`, never released, used for internal TestFlight until 2026-12-13.
 
 ## Code
 

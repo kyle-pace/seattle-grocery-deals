@@ -61,8 +61,9 @@ enum Analytics {
         if isInternal { setUser(["internal_user": true]) }
     }
 
-    /// Kyle's own installs: Deals Dev (an internal build) and the Simulator. They carry the user
-    /// property internal_user = true so charts can leave them out of real-visitor counts.
+    /// Kyle's own installs: the Simulator, and any build with KitchenInternalBuild (Deals Dev had it
+    /// until it was retired on 2026-12-13). They carry the user property internal_user = true so
+    /// charts can leave them out of real-visitor counts.
     private static var isInternal: Bool {
         #if targetEnvironment(simulator)
         return true

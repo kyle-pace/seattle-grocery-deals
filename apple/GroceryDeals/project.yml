@@ -18,13 +18,13 @@ settings:
     SWIFT_VERSION: "6.0"
     DEVELOPMENT_TEAM: 9BF66MY8TQ
     CODE_SIGN_STYLE: Automatic
-    # Empty for Deals (the public TestFlight and App Store app). The DealsDev and DealsDevWidget
-    # targets set them to ".dev", " Dev" and "Dev": "Deals Dev", its own app with a DEV icon,
-    # which internal TestFlight builds go to (apple/testflight.sh).
+    # Empty: one app, Deals (deals.seattlegrocery), for internal and public TestFlight and the
+    # App Store (2026-12-13, Kyle: "get rid of the dev app", as Recipe Aha did). The Deals Dev
+    # targets that set ".dev", " Dev" and "Dev" are gone; the suffixes stay so a variant is easy.
     BUNDLE_ID_SUFFIX: ""
     APP_NAME_SUFFIX: ""
     # The Home Screen name: "Grocery Deals" (owner's call, 2026-11-14; it matches the site's Home
-    # Screen name). Deals Dev keeps its short name so it fits under the icon.
+    # Screen name).
     APP_DISPLAY_NAME: Grocery Deals
     APP_ICON_SUFFIX: ""
 schemes:
@@ -33,16 +33,6 @@ schemes:
     build:
       targets:
         GroceryDeals: all
-    run:
-      config: Debug
-    archive:
-      config: Release
-  # Deals Dev: the internal TestFlight app (its own App Store Connect record and Xcode Cloud
-  # product), installed next to Deals. Also what install-on-iphone.sh builds.
-  Deals Dev:
-    build:
-      targets:
-        DealsDev: all
     run:
       config: Debug
     archive:
@@ -92,7 +82,7 @@ targetTemplates:
         # Your stores, the filters and the list, for the widgets (Shared/SharedState.swift).
         com.apple.security.application-groups: [group.deals.seattlegrocery$(BUNDLE_ID_SUFFIX)]
         # iCloud: settings in the key-value store (CloudSettings.swift) and the list in CloudKit
-        # (ListSync.swift), in the person's own iCloud. Deals and Deals Dev each have their own
+        # (ListSync.swift), in the person's own iCloud. Each bundle ID has its own
         # container, so testing never touches a real list.
         com.apple.developer.icloud-container-identifiers: [iCloud.deals.seattlegrocery$(BUNDLE_ID_SUFFIX)]
         com.apple.developer.icloud-services: [CloudKit]
@@ -174,58 +164,6 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         DealsAppGroup: group.deals.seattlegrocery$(BUNDLE_ID_SUFFIX)
         DealsLinkScheme: grocerydeals
-        NSExtension:
-          NSExtensionPointIdentifier: com.apple.widgetkit-extension
-  DealsDev:
-    templates: [DealsApp]
-    dependencies:
-      - target: DealsDevWidget
-    settings:
-      base:
-        PRODUCT_NAME: DealsDev
-        BUNDLE_ID_SUFFIX: .dev
-        APP_NAME_SUFFIX: " Dev"
-        APP_DISPLAY_NAME: Deals Dev
-        APP_ICON_SUFFIX: Dev
-    info:
-      path: Dev/Info.plist
-      properties:
-        CFBundleShortVersionString: $(MARKETING_VERSION)
-        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        ITSAppUsesNonExemptEncryption: false
-        DealsAppGroup: group.deals.seattlegrocery$(BUNDLE_ID_SUFFIX)
-        AmplitudeAPIKey: $(AMPLITUDE_API_KEY)
-        DealsCloudContainer: iCloud.deals.seattlegrocery$(BUNDLE_ID_SUFFIX)
-        # Links from the widgets and from a deal's Reminders item (DealsLink). Each app has its
-        # own scheme, so a link opens the app it came from when both are installed.
-        DealsLinkScheme: grocerydealsdev
-        CFBundleURLTypes:
-          - CFBundleURLName: deals.seattlegrocery.dev
-            CFBundleURLSchemes: [grocerydealsdev]
-        # Lets a search started in iPhone Spotlight continue in the app's Search tab.
-        CoreSpotlightContinuation: true
-        UILaunchScreen:
-          UIColorName: ""
-        UIBackgroundModes: [remote-notification]
-        # Push.swift hands the APNs token to Firebase itself; no app delegate swizzling.
-        FirebaseAppDelegateProxyEnabled: false
-        # Deals Dev always shows the developer menu (KitchenUI's BuildKind).
-        KitchenInternalBuild: true
-  DealsDevWidget:
-    templates: [DealsWidgetBase]
-    settings:
-      base:
-        PRODUCT_NAME: DealsDevWidget
-        BUNDLE_ID_SUFFIX: .dev
-        APP_NAME_SUFFIX: " Dev"
-        APP_DISPLAY_NAME: Deals Dev
-    info:
-      path: DevWidget/Info.plist
-      properties:
-        CFBundleShortVersionString: $(MARKETING_VERSION)
-        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        DealsAppGroup: group.deals.seattlegrocery$(BUNDLE_ID_SUFFIX)
-        DealsLinkScheme: grocerydealsdev
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
   # UI test: Xcode's accessibility audit on every main screen, run from the Accessibility Audit scheme.
