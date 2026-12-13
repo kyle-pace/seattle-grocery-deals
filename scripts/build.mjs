@@ -494,7 +494,7 @@ ${section === "app/" || APP_LIVE ? "" : `<aside class="app-banner" data-app-bann
 ${wrap ? `<div class="wrap">\n${body}\n</div>` : body}
 </main>
 <footer class="site-foot"><div class="wrap">
-  <nav aria-label="More"><a href="${url("map/")}">Map</a><a href="${url("markets/")}">Farmers markets</a><a href="${url("shops/")}">Shops worth a trip</a><a href="${url("weeks/")}">Past weeks</a><a href="${url("app/")}">iPhone app</a>${cfg.site.mcp_url ? `<a href="${url("mcp/")}">AI assistants</a>` : ""}<a href="${url("how-it-works/")}">How it works</a><a href="${url("about/")}">About</a><a href="${url("food-help/")}" data-no-track>Food benefit programs</a><a href="${url("support/")}">Help</a><a href="${url("privacy/")}">Privacy</a><a href="${url("accessibility/")}">Accessibility</a>${SEASONS_NOW.map((s) => `<a href="${url(`${s.slug}/`)}">${esc(s.label)}</a>`).join("")}<a href="${esc(cfg.site.repo_url)}">Source</a></nav>
+  <nav aria-label="More"><a href="${url("map/")}">Map</a><a href="${url("markets/")}">Farmers markets</a><a href="${url("shops/")}">Shops worth a trip</a><a href="${url("weeks/")}">Past weeks</a><a href="${url("app/")}">iPhone app</a>${cfg.site.mcp_url ? `<a href="${url("mcp/")}">AI assistants</a>` : ""}<a href="${url("how-it-works/")}">How it works</a><a href="${url("about/")}">About</a>${cfg.site.mcp_url ? `<a href="${url("contact/")}">Get in touch</a>` : ""}<a href="${url("food-help/")}" data-no-track>Food benefit programs</a><a href="${url("support/")}">Help</a><a href="${url("privacy/")}">Privacy</a><a href="${url("accessibility/")}">Accessibility</a>${SEASONS_NOW.map((s) => `<a href="${url(`${s.slug}/`)}">${esc(s.label)}</a>`).join("")}<a href="${esc(cfg.site.repo_url)}">Source</a></nav>
   <p>Prices come from each store's own flyer and can change. Check in store. Not affiliated with any store.</p>
 </div></footer>
 <nav class="tabbar" aria-label="Main">${tabs}</nav>
@@ -1140,9 +1140,11 @@ function aboutPage() {
 
 <h2 class="about-part" id="contact">Get in touch</h2>
 <h3>Suggest a store</h3>
-<p>Know a Seattle-area store that fits and has a public weekly flyer? Email <a href="mailto:${mail}?subject=Store%20suggestion">${mail}</a>, or <a href="${esc(cfg.site.suggest_store_url)}">open a suggestion on GitHub</a>.</p>
+<p>Know a Seattle-area store that fits and has a public weekly flyer? ${cfg.site.mcp_url ? `<a href="${url("contact/")}?kind=store">Suggest it here</a>, or email` : "Email"} <a href="mailto:${mail}?subject=Store%20suggestion">${mail}</a>.</p>
 <h3>For stores</h3>
-<p>If you run a store listed here and want a price corrected or the store removed, email <a href="mailto:${mail}?subject=Store%20request">${mail}</a>. Requests are handled within a week. You can also <a href="${esc(cfg.site.repo_url)}/issues/new?title=Store+request">open a request on GitHub</a>.</p>
+<p>If you run a store listed here and want a price corrected or the store removed, ${cfg.site.mcp_url ? `<a href="${url("contact/")}?kind=owner">send a request</a> or email` : "email"} <a href="mailto:${mail}?subject=Store%20request">${mail}</a>. Requests are handled within a week.</p>${cfg.site.mcp_url ? `
+<h3>Anything else</h3>
+<p>Feedback, a bug or a price that looks wrong: <a href="${url("contact/")}">get in touch</a>.</p>` : ""}
 <h3>More</h3>
 <ul>
   <li><a href="${url("how-it-works/")}">How it works</a>: how a flyer gets from a store's website to this page, and <a href="${url("data/weeks/")}">the weekly data</a>, which is public.</li>
@@ -1153,11 +1155,59 @@ function aboutPage() {
   write("about/", page({ title: "About", path: "about/", body, description: "Which Seattle stores Seattle Grocery Deals covers, what's listed, how standouts and store rankings are chosen, and how to get in touch." }));
 }
 
+// "Get in touch", at /contact/: one form for feedback, bugs, wrong prices, store suggestions and
+// store owners. It posts to the MCP Worker's /contact (mcp/src/contact.js), which files each
+// message in Kyle's Jira Service Management, in the Seattle Grocery Deals space (SGD).
+// Modeled on Recipe Aha's /contact/ (2026-12-12). Needs JavaScript to send; without it, or if
+// sending fails, the page points to the email address. ?kind=price&store=hmart picks the menu
+// and the store, so other pages can link straight to the right choice.
+const CONTACT_KINDS = [
+  ["feedback", "Share feedback or an idea"],
+  ["broken", "Report a bug or something not working"],
+  ["price", "Report a wrong price or deal"],
+  ["store", "Suggest a store, market or shop"],
+  ["owner", "I run a store listed here"],
+  ["other", "Something else"],
+];
+function contactPage() {
+  if (!cfg.site.mcp_url) return;
+  const mail = "hello@seattlegrocery.deals";
+  const stores = cfg.stores.filter((s) => s.active).sort((a, b) => a.name.localeCompare(b.name));
+  const body = `${pageHead("Get in touch", "Feedback, a bug, a price that looks wrong, or a store we should add. Every message is read, and if you leave your email you'll get an answer.")}
+<form class="contact-form" data-contact data-contact-url="${esc(cfg.site.mcp_url)}/contact" novalidate>
+  <div class="cf-field">
+    <label for="cf-kind">What's it about?</label>
+    <select id="cf-kind" name="kind" required>${CONTACT_KINDS.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join("")}</select>
+  </div>
+  <div class="cf-field">
+    <label for="cf-store">Which store? <span class="cf-optional">(optional)</span></label>
+    <select id="cf-store" name="store"><option value="">Not about one store</option>${stores.map((s) => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join("")}</select>
+  </div>
+  <div class="cf-field">
+    <label for="cf-note">Your message</label>
+    <p class="cf-hint" id="cf-note-hint">For a price, say the item and what the flyer or shelf says.</p>
+    <textarea id="cf-note" name="note" rows="6" maxlength="2000" aria-describedby="cf-note-hint"></textarea>
+  </div>
+  <div class="cf-field">
+    <label for="cf-email">Your email <span class="cf-optional">(optional)</span></label>
+    <p class="cf-hint" id="cf-email-hint">Only if you'd like a reply. It's used for nothing else.</p>
+    <input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" aria-describedby="cf-email-hint">
+  </div>
+  <div class="cf-trap" aria-hidden="true"><label for="cf-website">Leave this empty</label><input id="cf-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <p class="cf-error" role="alert" data-contact-error></p>
+  <button type="submit" class="btn btn-primary" data-contact-send>Send</button>
+  <noscript><p class="cf-hint">This form needs JavaScript. You can email <a href="mailto:${mail}">${mail}</a> instead.</p></noscript>
+</form>
+<div class="note-card contact-done" data-contact-done tabindex="-1" hidden><p><strong>Thanks, it's sent.</strong></p><p data-contact-done-line>Every message is read.</p><p><a class="go" href="${url()}">Back to this week's deals</a></p></div>
+<p class="contact-alt">Rather email? Write to <a href="mailto:${mail}">${mail}</a>. What you send goes to the Seattle Grocery Deals help desk in Jira, run by Atlassian; the <a href="${url("privacy/")}#messages">privacy page</a> has the details.</p>`;
+  write("contact/", page({ title: "Get in touch", path: "contact/", body, extraScript: "assets/contact.js", description: "Send feedback, report a bug or a wrong price, or suggest a store for Seattle Grocery Deals." }));
+}
+
 // Privacy, at /privacy/: the website and the app in one place. Also the privacy policy URL for
 // App Store Connect. If analytics, push, storage or tips change (client/analytics.js, Analytics.swift,
 // Push.swift, the sgd.* browser keys, KitchenUI's TipJar), change this page too, and its date.
 function privacyPage() {
-  const updated = "November 14, 2026";
+  const updated = "December 13, 2026";
   const body = `<div class="privacy-page">
 <div class="page-h"><h1>Privacy</h1><p class="page-sub">For the website and the app. Updated ${updated}.</p></div>
 <div class="note-card"><p>No accounts, no ads, nothing sold. Nothing asks for your name, email or location. The site and the app collect anonymous usage, like which screens get opened, and you can turn that off.</p></div>
@@ -1174,7 +1224,9 @@ function privacyPage() {
 <h3>Other sites it loads from</h3>
 <p>The maps load their map images (tiles) from OpenStreetMap, which receives your IP address the way any website does. "Near me" on the map uses your location only on your device, to sort the list; it isn't sent to this site, OpenStreetMap or Amplitude. Apart from Amplitude and the map tiles, everything, fonts included, is served from this site. Flyer links take you to each store's own site, which has its own privacy rules.</p>
 
-<h2 id="app">The app</h2>
+${cfg.site.mcp_url ? `<h3 id="messages">Messages you send</h3>
+<p>The <a href="${url("contact/")}">Get in touch</a> form sends what you write, the store you pick, the page you came from and, only if you give it, your email address. It goes to the Seattle Grocery Deals help desk in <a href="https://www.atlassian.com/legal/privacy-policy">Jira</a> (Atlassian), where it's kept so it can be answered. Your email is used only to reply. The form records a count of messages sent, by kind, and never the words or the address. Your connection's address is used for a minute to stop floods of messages and isn't stored.</p>
+` : ""}<h2 id="app">The app</h2>
 <h3>Getting the deals</h3>
 <p>The app downloads each week's deals from this site, the same public list anyone can see. Like any website, the server sees your device's IP address when it sends them; nothing about you is in the request. The widget and the deals that show up when you search from your Home Screen use that same list, kept on your device.</p>
 <p>Recipe ideas on a deal, a season or a store's page come in the same way, as one list that's the same for everyone, so looking at them doesn't tell anyone what you looked at. Each idea's photo loads from the recipe's own site when it comes on screen, and that site sees your device's IP address, as with any picture on the web. Tapping an idea opens the recipe on its site.</p>
@@ -1962,6 +2014,7 @@ placesApi();
 accessibilityPage();
 yourListPage();
 appsPage();
+contactPage();
 mcpPage();
 howPage();
 for (const s of SEASONS) seasonPage(s);

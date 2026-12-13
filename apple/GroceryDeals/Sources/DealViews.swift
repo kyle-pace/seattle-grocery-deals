@@ -295,6 +295,7 @@ struct DealDetail: View {
     @Environment(\.dismiss) private var dismiss
     @State private var priming = false
     @State private var scrolled = false
+    @State private var reporting = false
     /// Half height to start. For simulator screenshots, -dealDetent large opens it full height.
     @State private var detent: PresentationDetent = DebugArgs.value("-dealDetent") == "large" ? .large : .medium
     let deal: Deal
@@ -331,6 +332,10 @@ struct DealDetail: View {
                         }
                         .buttonStyle(.glass)
                     }
+                    Button("Report a wrong price", systemImage: "exclamationmark.bubble") { reporting = true }
+                        .font(.app(.subheadline, .semibold))
+                        .frame(minHeight: 44)
+                        .accessibilityHint("Opens a form to tell us this deal is wrong")
 
                     // Swipe the sheet up: what to cook with it (the recipe search's ideas).
                     if let shelf = store.recipeShelf(for: deal.key, from: "deal") {
@@ -381,6 +386,7 @@ struct DealDetail: View {
                 if allowed { startWatching() }
             }
         }
+        .sheet(isPresented: $reporting) { ContactView(kind: .price, deal: deal, from: "deal").environment(store) }
         .onAppear { Analytics.track("Viewed Deal", Analytics.deal(deal)) }
     }
 
