@@ -25,25 +25,22 @@
         "SALES FOR 12.09.26 - 12.15.26"
       ],
       "seen_at": "2026-12-10T08:13:38.536Z",
-      "updated_at": "2026-12-04T10:14:14.064Z",
-      "pending": {
-        "since": "2026-12-10T08:13:38.536Z",
-        "live_before": "2026-12-02|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_A.pdf https://www.centralcoop.coop/freshdeals",
-        "fires": 3,
-        "fired_at": "2026-12-11T17:59:41.933Z",
-        "session": "https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x"
-      }
+      "updated_at": "2026-12-13T14:58:55.632Z"
     },
     "smith-brothers": {
-      "fingerprint": "966cde975a818e8f",
+      "fingerprint": "c880fa458bfd99c9",
       "matches": [
-        "Enjoy these deals 11/28 - 12/11"
+        "Enjoy these discounts 12/14 - 12/24"
       ],
-      "seen_at": "2026-11-28T16:23:20.832Z",
+      "seen_at": "2026-12-13T14:58:55.632Z",
       "updated_at": "2026-11-28T22:35:20.721Z",
-      "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-13T01:30:39.809Z",
-      "error_since": "2026-12-08T19:46:04.741Z"
+      "pending": {
+        "since": "2026-12-13T14:58:55.632Z",
+        "live_before": "2026-11-28|https://www.smithbrothersfarms.com/on-special|80c3e993d680",
+        "fires": 1,
+        "fired_at": "2026-12-13T14:58:55.632Z",
+        "session": "https://claude.ai/code/cse_015KDcQFEHfCdK38c9bRRs5F"
+      }
     },
     "met-market": {
       "fingerprint": "9c261984673354f9",
@@ -103,34 +100,6 @@
     }
   },
   "reports": {},
-  "alerts": {
-    "watch:smith-brothers": {
-      "store": "smith-brothers",
-      "kind": "watch",
-      "title": "Smith Brothers Farms: the flyer watcher can't read its page",
-      "body": "Since 2026-12-08 19:46 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-09T04:43:33.360Z",
-      "notified_at": "2026-12-09T04:43:39.780Z",
-      "issue": 79
-    },
-    "stuck:central-coop:aba0c35f21973d7f": {
-      "store": "central-coop",
-      "kind": "stuck",
-      "title": "Central Co-op: new flyer spotted, update never landed",
-      "body": "The routine was started 3 times since 2026-12-10 and the site still has the old flyer. Last run: https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x",
-      "since": "2026-12-12T09:25:49.136Z",
-      "notified_at": "2026-12-12T09:25:56.186Z",
-      "issue": 82
-    },
-    "overdue:smith-brothers:2026-12-11": {
-      "store": "smith-brothers",
-      "kind": "overdue",
-      "title": "Smith Brothers Farms: sale ended Dec 11, no new flyer read",
-      "body": "The sale on the site ended Dec 11 and no newer flyer has been read in. The watcher can't read the page: the pattern matched nothing (page layout may have changed).",
-      "since": "2026-12-13T01:30:39.809Z",
-      "issue": 83,
-      "notified_at": "2026-12-13T01:30:46.265Z"
-    }
-  },
+  "alerts": {},
   "resolved": []
 }
