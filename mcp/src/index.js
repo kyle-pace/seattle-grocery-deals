@@ -10,6 +10,7 @@ import { createMcpHandler } from "agents/mcp/server";
 import { z } from "zod";
 import { findPlaces, listStores, planTrip, searchDeals, thisWeek } from "./deals.js";
 import { REPORT_PATHS, handleReports } from "./reports.js";
+import { CONTACT_PATHS, handleContact } from "./contact.js";
 
 const VERSION = "0.3.0";
 const DEFAULT_FEED = "https://seattlegrocery.deals/api/week.json";
@@ -240,6 +241,8 @@ const MCP_PATHS = new Set(["/", "/mcp"]);
 export default {
   fetch(request, env, ctx) {
     const url = new URL(request.url);
+    // "Get in touch" messages from the site's /contact/ form, filed in Jira (src/contact.js).
+    if (CONTACT_PATHS.has(url.pathname)) return handleContact(request, env);
     // "Think this is wrong?" reports from the site and the app (src/reports.js).
     if (REPORT_PATHS.has(url.pathname)) {
       const knownStore = async (id) => {

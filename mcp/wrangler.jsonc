@@ -17,6 +17,15 @@
   // "Think this is wrong?" reports (src/reports.js): per store, a count and two times, kept a
   // week. The flyer watcher reads them.
   "kv_namespaces": [{ "binding": "REPORTS", "id": "44d2574c33fe4a639ef0ad94db34a1c4" }],
+  // "Get in touch" (src/contact.js, 2026-12-13): 3 messages a minute per visitor and 20 a
+  // minute for everyone, so nobody can flood the Jira queue. Recipe Aha's Worker uses
+  // namespaces 1001 to 1004 in the same account; these are separate counters.
+  "ratelimits": [
+    { "name": "CONTACT_PER_VISITOR", "namespace_id": "2001", "simple": { "limit": 3, "period": 60 } },
+    { "name": "CONTACT_EVERYONE", "namespace_id": "2002", "simple": { "limit": 20, "period": 60 } }
+  ],
+  // Secrets, set in Cloudflare from the key store (never in Git): JIRA_EMAIL and JIRA_API_TOKEN,
+  // the account src/jira.js files "Get in touch" messages as. Without them the form says to email.
   "vars": {
     // The same feed the iPhone app reads.
     "FEED_URL": "https://seattlegrocery.deals/api/week.json",

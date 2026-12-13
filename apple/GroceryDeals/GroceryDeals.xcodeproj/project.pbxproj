@@ -7,108 +7,57 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1ECBCFDB6C408FDE80E506E6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
-		08C8ECB23738769A9C352DF1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
-		A55F8F55F6D96721996723FA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
-		21B8F86AD6734F5190E8DABD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */; };
-		00D4BAE77D3BEA7DD7B44A53 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7685CC51CA8311DC803DA0 /* Models.swift */; };
-		012DD2B6A2B26176077F15CE /* AddToListControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BCBA650EB48900CDCD45E /* AddToListControl.swift */; };
-		01F91B5D6D581615ACF57E21 /* Skills.skillsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 757EDBCF924E5B8377A28E8D /* Skills.skillsbundle */; };
-		051401D7ADE75C5FE68230FA /* Entities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCBD4AD379ACFB22957A99D /* Entities.swift */; };
-		069C8D60614CDA6963140D8C /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900666ED70B2F3E6A406669D /* Screens.swift */; };
 		08DF113380BEFCF2577DA776 /* DealsDevMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300DBA4829773DD2932CF1E8 /* DealsDevMenu.swift */; };
-		099A21DE4D4947ADEBDECFED /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939655B568CDDBEC846860FB /* SharedState.swift */; };
-		0D3D5A174FECE7B465F18D25 /* GoogleService-Info-Dev.plist in Resources */ = {isa = PBXBuildFile; fileRef = F47E0D9D9A3272DED6A7D1E8 /* GoogleService-Info-Dev.plist */; };
-		0E7459DEBFA11F8EDAFEABEA /* SiriTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480088491012D8F80C71FBC2 /* SiriTools.swift */; };
-		19707FBEC0DD0C101BC86585 /* AmplitudeSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A13E1322C7DAAFC4E2B6E7C4 /* AmplitudeSwift */; };
 		1A864B3865C064653B8EEAC1 /* DealViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34300759905B9585BA88F72D /* DealViews.swift */; };
-		1B09BDCDACA9B8DFC2C92FF2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7685CC51CA8311DC803DA0 /* Models.swift */; };
-		223150913BD81A39D255EDB6 /* Messages.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8FD9277FD1B4926AFB0E64 /* Messages.swift */; };
 		24B72EE560CFC3050DA2FD19 /* week.json in Resources */ = {isa = PBXBuildFile; fileRef = 84F994427923C400F45DB70C /* week.json */; };
 		25670551F4B4D6949FA87F65 /* CloudSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792A9CB42DF8A70568A8FC9A /* CloudSettings.swift */; };
 		279FC44A5E8CC1D270CCA0FA /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7685CC51CA8311DC803DA0 /* Models.swift */; };
 		2BB2D6BA2B52C049C6BC69BA /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939655B568CDDBEC846860FB /* SharedState.swift */; };
 		2D701AB29DD8BFECFDA8656A /* Screens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 900666ED70B2F3E6A406669D /* Screens.swift */; };
+		318A7DE8231BF625F083A879 /* AccessibilityAudit.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D259162E6A3939C3E20F7B /* AccessibilityAudit.swift */; };
+		31994F28F4317BAEABC93F9A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 34735269F5815222E4BC1057 /* PrivacyInfo.xcprivacy */; };
 		319CCC3880CC49BC27D872E6 /* Analytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30268FA30809DBA50C0E7 /* Analytics.swift */; };
 		31E0AEDA41356B154BDE22BF /* Aisles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4A3B8F3ECEA1275AAF3090 /* Aisles.swift */; };
-		32288BD8D3C6D92E0C9C6C90 /* AlertsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86AA4CAB211032CCCE8B2648 /* AlertsStore.swift */; };
+		32913004DD28B267B5B8E143 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 34735269F5815222E4BC1057 /* PrivacyInfo.xcprivacy */; };
 		3BF9E54BDAC6BE146ED26410 /* GoogleService-Info-Prod.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8E8236BCBF2152E14F6D0D55 /* GoogleService-Info-Prod.plist */; };
-		3D8004C2E37B0C76E50CB6AB /* DealViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34300759905B9585BA88F72D /* DealViews.swift */; };
-		4223539DD6F5C149441470E6 /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = C556EEC67D6A3F5385285613 /* Trip.swift */; };
 		44B284A97AAE39A18625645A /* Moments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51539486FC8A1B3336B12EA1 /* Moments.swift */; };
-		4BECCE19728673056D7FA3CD /* KitchenUI in Frameworks */ = {isa = PBXBuildFile; productRef = E1F19DC8488DC2DBA2A173E0 /* KitchenUI */; };
-		4E882DFF45AC68275CF3F35E /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16919D4F6B29C60454AF3D0D /* Intents.swift */; };
 		500C56FA3C65439734AE49CC /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = C556EEC67D6A3F5385285613 /* Trip.swift */; };
-		51502FA1E74029D0D05B3789 /* DealsDevWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D1CC4EC141D46A4AC691FE66 /* DealsDevWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		57CA4FA8B6A96CFB42E17BF0 /* Moments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51539486FC8A1B3336B12EA1 /* Moments.swift */; };
 		5A8489E809B0F75B9037BFA5 /* FeedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 798C68EBCFB1CEFA5669A6DE /* FeedStore.swift */; };
 		5E5F214F5EDC5B27AF9195C5 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = BE555C74D8DBB3947396CE77 /* FirebaseMessaging */; };
 		5FBC4EBEC7FDF4E4EE6E5913 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 030270E4AFF9913A0A8A86E3 /* Assets.xcassets */; };
-		63A8A8EB0F5773C2F0A6B24F /* week.json in Resources */ = {isa = PBXBuildFile; fileRef = 84F994427923C400F45DB70C /* week.json */; };
 		64267422E7D9136407CEA5F4 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5CE2E4258193F86182E0754 /* Theme.swift */; };
-		68080FA3FFD5D192253FEF58 /* Seasons.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD7C5AF83BA056B2D9EF2BE5 /* Seasons.swift */; };
-		6991D2B2E925DB35CC2C4D1E /* Aisles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4A3B8F3ECEA1275AAF3090 /* Aisles.swift */; };
 		6AD8120EBC698BA715815AD6 /* Entities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCBD4AD379ACFB22957A99D /* Entities.swift */; };
 		6E48E52EA001EF290CC57FB3 /* DealsWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FF981C7805200162BB6BACE8 /* DealsWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		71006036CBAE1B7E2564D2A3 /* ListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352F5BB18C8111F694A1DAFE /* ListStore.swift */; };
 		72F70D482F19FF82F3AB318B /* AlertsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86AA4CAB211032CCCE8B2648 /* AlertsStore.swift */; };
 		7F321984D31A4686A13826EF /* GoogleService-Info-Dev.plist in Resources */ = {isa = PBXBuildFile; fileRef = F47E0D9D9A3272DED6A7D1E8 /* GoogleService-Info-Dev.plist */; };
 		80E17AC2615817662C8535AE /* Push.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53827BED375495D006304F00 /* Push.swift */; };
-		80F7364F614A663112915AC2 /* Welcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1B9CD189C14496D79B9A60 /* Welcome.swift */; };
-		83E866BE122D3DE33C0C245B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5CE2E4258193F86182E0754 /* Theme.swift */; };
-		8D189ED3EFBFBF4065583423 /* FeedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 798C68EBCFB1CEFA5669A6DE /* FeedStore.swift */; };
 		8FE0D28ADE1638539D3A5CC1 /* AmplitudeSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 995D521E5B5C312585E6EF90 /* AmplitudeSwift */; };
-		905068AD083CEBEED612CFBD /* Search.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECE3BB430AA4E2AEA88A042 /* Search.swift */; };
 		9842BD348DDB6C6BCECFA4B9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5CE2E4258193F86182E0754 /* Theme.swift */; };
 		98B87E7A494B40032CC179EE /* Flyer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4199622464029D424B8C09 /* Flyer.swift */; };
 		98ED1814CAB3F5726E8075A2 /* Search.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECE3BB430AA4E2AEA88A042 /* Search.swift */; };
-		9CE300640F51CC7DD47EF9F5 /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939655B568CDDBEC846860FB /* SharedState.swift */; };
+		9D039EC6BDAEB81F1E0FEC27 /* Contact.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2DC6421D7C7F3BD68F6EEC8 /* Contact.swift */; };
 		A103AC61F9DA0A0F219DB8F7 /* AddToListControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BCBA650EB48900CDCD45E /* AddToListControl.swift */; };
-		A104DB96F4DD3B14326BEFC6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 030270E4AFF9913A0A8A86E3 /* Assets.xcassets */; };
-		A6C8D806DE7C7238654010B3 /* CloudSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792A9CB42DF8A70568A8FC9A /* CloudSettings.swift */; };
-		AE4BC665855B93EF086D1A4D /* Push.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53827BED375495D006304F00 /* Push.swift */; };
 		AFEA23B455ED3D816F0A195A /* Messages.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8FD9277FD1B4926AFB0E64 /* Messages.swift */; };
-		B01F1D8961DF92330D5F33F7 /* Lines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40DA8A41D719580DE66FCDC /* Lines.swift */; };
 		B41321EE0E14E0636C02635F /* ListSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3AE446641359777F4910468 /* ListSync.swift */; };
 		B8190E6162641899C00C0B7F /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = E91339D213554CB89C434FE8 /* FirebaseRemoteConfig */; };
 		B9FD70CC4DB7BD79A056FAF9 /* SiriTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480088491012D8F80C71FBC2 /* SiriTools.swift */; };
 		BAC926E8225A0C6CC94B6CF5 /* Welcome.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1B9CD189C14496D79B9A60 /* Welcome.swift */; };
-		C09ACF0AA4B1F03EDA2EF292 /* Analytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6B30268FA30809DBA50C0E7 /* Analytics.swift */; };
-		C4B677787D0192C55180692B /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 61344042E5F45C9F4C275ECD /* FirebaseMessaging */; };
 		C96B814B6EDB28A81B8CFAA6 /* AddToListControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BCBA650EB48900CDCD45E /* AddToListControl.swift */; };
 		CBE3462C2BBEFC0122C3A962 /* KitchenUI in Frameworks */ = {isa = PBXBuildFile; productRef = 91E71391CC336A9B1BC351B8 /* KitchenUI */; };
 		CE4B3C4674C1B91A1540C238 /* Intents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16919D4F6B29C60454AF3D0D /* Intents.swift */; };
-		CFCF32DE2DF0B4FCF15A5AF5 /* ListSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3AE446641359777F4910468 /* ListSync.swift */; };
 		D2A24DEA6CA3F8DF3C59BA9F /* DealsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7581B0CF13289C4A25A25F8A /* DealsWidget.swift */; };
-		D652C487BEB546EECF8E2367 /* ListScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE081C1EE741AEAB7005033E /* ListScreens.swift */; };
-		D6B550C825B5B0B16E3F0D2F /* GroceryDealsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33F69FBB282BEB9E303442AD /* GroceryDealsApp.swift */; };
 		D97AA6ED757FDFCF6E8465CA /* ListScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE081C1EE741AEAB7005033E /* ListScreens.swift */; };
 		DB9A28C17F0321A3E1453FAC /* SharedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 939655B568CDDBEC846860FB /* SharedState.swift */; };
-		DCBB34D9E676FA1AD392520D /* DealsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7581B0CF13289C4A25A25F8A /* DealsWidget.swift */; };
-		DDC8A7DDDE04F5318B41A056 /* DealsDevMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300DBA4829773DD2932CF1E8 /* DealsDevMenu.swift */; };
 		DDD206C2E3CFBDC9BC64B26D /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C7685CC51CA8311DC803DA0 /* Models.swift */; };
 		DE229B66319FFAB6BAEA6D0C /* Lines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B40DA8A41D719580DE66FCDC /* Lines.swift */; };
 		DECA4B8829A49FD0A9896B40 /* Skills.skillsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 757EDBCF924E5B8377A28E8D /* Skills.skillsbundle */; };
-		DEFBD42E75BE32AA69224932 /* KitchenUI in Frameworks */ = {isa = PBXBuildFile; productRef = A455F0B359BD653DBD584EFE /* KitchenUI */; };
-		E3C6F89FEDF27D700E26C790 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5CE2E4258193F86182E0754 /* Theme.swift */; };
-		EF2E1181984738BE394C9809 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = FDF8C6B982B4C38973BF653B /* FirebaseRemoteConfig */; };
-		F0453217A113B233D53104A8 /* Flyer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4199622464029D424B8C09 /* Flyer.swift */; };
-		F067DA630027C6864FB09B24 /* GoogleService-Info-Prod.plist in Resources */ = {isa = PBXBuildFile; fileRef = 8E8236BCBF2152E14F6D0D55 /* GoogleService-Info-Prod.plist */; };
 		F2BEA78981A7C51A2BC1FE64 /* Seasons.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD7C5AF83BA056B2D9EF2BE5 /* Seasons.swift */; };
 		F400EF54F8D251845B5B2041 /* ListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352F5BB18C8111F694A1DAFE /* ListStore.swift */; };
 		F853F0D126A08F9987AC0219 /* GroceryDealsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33F69FBB282BEB9E303442AD /* GroceryDealsApp.swift */; };
 		F97602B0684DAA841202FDA2 /* KitchenUI in Frameworks */ = {isa = PBXBuildFile; productRef = 6DEC89675A65A42ECAA2F31F /* KitchenUI */; };
-		FA77A535694DEB485F105473 /* AddToListControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BCBA650EB48900CDCD45E /* AddToListControl.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		4703C537DCB8425333C3CEDE /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5D2A15B5007A01FEA358BCC3 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 10F549E487E1DDCFEAC8B898;
-			remoteInfo = DealsDevWidget;
-		};
 		520495FB85A5E04976FF3BA3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 5D2A15B5007A01FEA358BCC3 /* Project object */;
@@ -116,20 +65,16 @@
 			remoteGlobalIDString = C3338F5F1F4248E6BD36D4C6;
 			remoteInfo = DealsWidget;
 		};
+		893ADF87CC6DD09455E2DBBC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D2A15B5007A01FEA358BCC3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38B76EF8F9D3A8F64C0F819A;
+			remoteInfo = GroceryDeals;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		3E91E2BA7332068BC6045245 /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				51502FA1E74029D0D05B3789 /* DealsDevWidget.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		B1D46FDE9E5C0D42CC8BD851 /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -144,9 +89,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		030270E4AFF9913A0A8A86E3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		069718A8617D2802951445EA /* DealsDev.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DealsDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		124BF5D3278BD190F596B9F1 /* AccessibilityAudit.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AccessibilityAudit.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		158EA5D150749B2D78AAA07F /* GroceryDeals.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GroceryDeals.entitlements; sourceTree = "<group>"; };
 		16919D4F6B29C60454AF3D0D /* Intents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Intents.swift; sourceTree = "<group>"; };
 		1B4A3B8F3ECEA1275AAF3090 /* Aisles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aisles.swift; sourceTree = "<group>"; };
@@ -154,6 +98,7 @@
 		300DBA4829773DD2932CF1E8 /* DealsDevMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealsDevMenu.swift; sourceTree = "<group>"; };
 		33F69FBB282BEB9E303442AD /* GroceryDealsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryDealsApp.swift; sourceTree = "<group>"; };
 		34300759905B9585BA88F72D /* DealViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealViews.swift; sourceTree = "<group>"; };
+		34735269F5815222E4BC1057 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		352F5BB18C8111F694A1DAFE /* ListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListStore.swift; sourceTree = "<group>"; };
 		480088491012D8F80C71FBC2 /* SiriTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriTools.swift; sourceTree = "<group>"; };
 		51539486FC8A1B3336B12EA1 /* Moments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Moments.swift; sourceTree = "<group>"; };
@@ -175,13 +120,14 @@
 		939655B568CDDBEC846860FB /* SharedState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedState.swift; sourceTree = "<group>"; };
 		941BCBA650EB48900CDCD45E /* AddToListControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddToListControl.swift; sourceTree = "<group>"; };
 		A6B30268FA30809DBA50C0E7 /* Analytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Analytics.swift; sourceTree = "<group>"; };
+		B2DC6421D7C7F3BD68F6EEC8 /* Contact.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Contact.swift; sourceTree = "<group>"; };
 		B40DA8A41D719580DE66FCDC /* Lines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lines.swift; sourceTree = "<group>"; };
 		BD7C5AF83BA056B2D9EF2BE5 /* Seasons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Seasons.swift; sourceTree = "<group>"; };
 		C3AE446641359777F4910468 /* ListSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListSync.swift; sourceTree = "<group>"; };
 		C556EEC67D6A3F5385285613 /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		C5D259162E6A3939C3E20F7B /* AccessibilityAudit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityAudit.swift; sourceTree = "<group>"; };
 		CB1B9CD189C14496D79B9A60 /* Welcome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Welcome.swift; sourceTree = "<group>"; };
 		CC8FD9277FD1B4926AFB0E64 /* Messages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Messages.swift; sourceTree = "<group>"; };
-		D1CC4EC141D46A4AC691FE66 /* DealsDevWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DealsDevWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		D7E6CA1167A541A4782007BD /* DealsWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DealsWidget.entitlements; sourceTree = "<group>"; };
 		DE081C1EE741AEAB7005033E /* ListScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListScreens.swift; sourceTree = "<group>"; };
 		E5CE2E4258193F86182E0754 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -209,25 +155,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B834F5EFDA9764F12BF149F9 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				DEFBD42E75BE32AA69224932 /* KitchenUI in Frameworks */,
-				19707FBEC0DD0C101BC86585 /* AmplitudeSwift in Frameworks */,
-				C4B677787D0192C55180692B /* FirebaseMessaging in Frameworks */,
-				EF2E1181984738BE394C9809 /* FirebaseRemoteConfig in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		FC1002AB40E5E251ED27EE29 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4BECCE19728673056D7FA3CD /* KitchenUI in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -238,6 +165,14 @@
 			);
 			name = GroceryDeals;
 			path = .;
+			sourceTree = "<group>";
+		};
+		44DAE8DB14AFB77E20F8B34A /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				C5D259162E6A3939C3E20F7B /* AccessibilityAudit.swift */,
+			);
+			path = UITests;
 			sourceTree = "<group>";
 		};
 		4E61624D376C35F18A2C4CEB /* Widget */ = {
@@ -256,6 +191,7 @@
 				86AA4CAB211032CCCE8B2648 /* AlertsStore.swift */,
 				A6B30268FA30809DBA50C0E7 /* Analytics.swift */,
 				792A9CB42DF8A70568A8FC9A /* CloudSettings.swift */,
+				B2DC6421D7C7F3BD68F6EEC8 /* Contact.swift */,
 				300DBA4829773DD2932CF1E8 /* DealsDevMenu.swift */,
 				34300759905B9585BA88F72D /* DealViews.swift */,
 				8BCBD4AD379ACFB22957A99D /* Entities.swift */,
@@ -300,6 +236,7 @@
 				EDDEB32C30EF772A83CC907E /* Resources */,
 				F277DC93CAC0C4A562BA7EA8 /* Shared */,
 				4F5D7D77730F85828D6884E7 /* Sources */,
+				44DAE8DB14AFB77E20F8B34A /* UITests */,
 				4E61624D376C35F18A2C4CEB /* Widget */,
 				D8857578EBE926F51C17A868 /* Products */,
 			);
@@ -308,8 +245,7 @@
 		D8857578EBE926F51C17A868 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				069718A8617D2802951445EA /* DealsDev.app */,
-				D1CC4EC141D46A4AC691FE66 /* DealsDevWidget.appex */,
+				124BF5D3278BD190F596B9F1 /* AccessibilityAudit.xctest */,
 				FF981C7805200162BB6BACE8 /* DealsWidget.appex */,
 				6CCA90E2F287635AB2BBB3A2 /* GroceryDeals.app */,
 			);
@@ -331,7 +267,7 @@
 			isa = PBXGroup;
 			children = (
 				941BCBA650EB48900CDCD45E /* AddToListControl.swift */,
-				F49E69B6FF09E45EED0F8682 /* PrivacyInfo.xcprivacy */,
+				34735269F5815222E4BC1057 /* PrivacyInfo.xcprivacy */,
 				939655B568CDDBEC846860FB /* SharedState.swift */,
 			);
 			path = Shared;
@@ -340,25 +276,23 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		10F549E487E1DDCFEAC8B898 /* DealsDevWidget */ = {
+		0415B9187366A7ECF95B70C0 /* AccessibilityAudit */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A7691D719CAA953205672D44 /* Build configuration list for PBXNativeTarget "DealsDevWidget" */;
+			buildConfigurationList = 8A95E25D36CF141109B18505 /* Build configuration list for PBXNativeTarget "AccessibilityAudit" */;
 			buildPhases = (
-				1AC6A6A3042080B0F71FE1E0 /* Sources */,
-				D29D3EDACFBA86B506042187 /* Resources */,
-				FC1002AB40E5E251ED27EE29 /* Frameworks */,
+				A7129C5B7FC8DA8A309DA5E2 /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				929D7160F269705DBC07FBBB /* PBXTargetDependency */,
 			);
-			name = DealsDevWidget;
+			name = AccessibilityAudit;
 			packageProductDependencies = (
-				E1F19DC8488DC2DBA2A173E0 /* KitchenUI */,
 			);
-			productName = DealsDevWidget;
-			productReference = D1CC4EC141D46A4AC691FE66 /* DealsDevWidget.appex */;
-			productType = "com.apple.product-type.app-extension";
+			productName = AccessibilityAudit;
+			productReference = 124BF5D3278BD190F596B9F1 /* AccessibilityAudit.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		38B76EF8F9D3A8F64C0F819A /* GroceryDeals */ = {
 			isa = PBXNativeTarget;
@@ -385,37 +319,12 @@
 			productReference = 6CCA90E2F287635AB2BBB3A2 /* GroceryDeals.app */;
 			productType = "com.apple.product-type.application";
 		};
-		7853489B420C6C839A34C49C /* DealsDev */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 3E969B37BC764A44D6843CB1 /* Build configuration list for PBXNativeTarget "DealsDev" */;
-			buildPhases = (
-				71B2308CCF0C9C627B004DE1 /* Sources */,
-				C9FB0C2B13B57EA8DA5107D2 /* Resources */,
-				B834F5EFDA9764F12BF149F9 /* Frameworks */,
-				3E91E2BA7332068BC6045245 /* Embed Foundation Extensions */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				461742E70BDCCF78D9F6D3C9 /* PBXTargetDependency */,
-			);
-			name = DealsDev;
-			packageProductDependencies = (
-				A455F0B359BD653DBD584EFE /* KitchenUI */,
-				A13E1322C7DAAFC4E2B6E7C4 /* AmplitudeSwift */,
-				61344042E5F45C9F4C275ECD /* FirebaseMessaging */,
-				FDF8C6B982B4C38973BF653B /* FirebaseRemoteConfig */,
-			);
-			productName = DealsDev;
-			productReference = 069718A8617D2802951445EA /* DealsDev.app */;
-			productType = "com.apple.product-type.application";
-		};
 		C3338F5F1F4248E6BD36D4C6 /* DealsWidget */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1DEF10DAA339B0349C1E6804 /* Build configuration list for PBXNativeTarget "DealsWidget" */;
 			buildPhases = (
 				349269F6A119B6F0EA70B898 /* Sources */,
-				DB09CCDEF557A852A216E742 /* Resources */,
+				C510F09F810C116145D65C80 /* Resources */,
 				702E5A9970062FEB6503187F /* Frameworks */,
 			);
 			buildRules = (
@@ -437,17 +346,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					10F549E487E1DDCFEAC8B898 = {
+					0415B9187366A7ECF95B70C0 = {
 						DevelopmentTeam = 9BF66MY8TQ;
 						ProvisioningStyle = Automatic;
+						TestTargetID = 38B76EF8F9D3A8F64C0F819A;
 					};
 					38B76EF8F9D3A8F64C0F819A = {
-						DevelopmentTeam = 9BF66MY8TQ;
-						ProvisioningStyle = Automatic;
-					};
-					7853489B420C6C839A34C49C = {
 						DevelopmentTeam = 9BF66MY8TQ;
 						ProvisioningStyle = Automatic;
 					};
@@ -478,8 +384,7 @@
 			targets = (
 				38B76EF8F9D3A8F64C0F819A /* GroceryDeals */,
 				C3338F5F1F4248E6BD36D4C6 /* DealsWidget */,
-				7853489B420C6C839A34C49C /* DealsDev */,
-				10F549E487E1DDCFEAC8B898 /* DealsDevWidget */,
+				0415B9187366A7ECF95B70C0 /* AccessibilityAudit */,
 			);
 		};
 /* End PBXProject section */
@@ -492,56 +397,23 @@
 				5FBC4EBEC7FDF4E4EE6E5913 /* Assets.xcassets in Resources */,
 				7F321984D31A4686A13826EF /* GoogleService-Info-Dev.plist in Resources */,
 				3BF9E54BDAC6BE146ED26410 /* GoogleService-Info-Prod.plist in Resources */,
+				31994F28F4317BAEABC93F9A /* PrivacyInfo.xcprivacy in Resources */,
 				DECA4B8829A49FD0A9896B40 /* Skills.skillsbundle in Resources */,
-				1ECBCFDB6C408FDE80E506E6 /* PrivacyInfo.xcprivacy in Resources */,
 				24B72EE560CFC3050DA2FD19 /* week.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C9FB0C2B13B57EA8DA5107D2 /* Resources */ = {
+		C510F09F810C116145D65C80 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A104DB96F4DD3B14326BEFC6 /* Assets.xcassets in Resources */,
-				0D3D5A174FECE7B465F18D25 /* GoogleService-Info-Dev.plist in Resources */,
-				F067DA630027C6864FB09B24 /* GoogleService-Info-Prod.plist in Resources */,
-				01F91B5D6D581615ACF57E21 /* Skills.skillsbundle in Resources */,
-				08C8ECB23738769A9C352DF1 /* PrivacyInfo.xcprivacy in Resources */,
-				63A8A8EB0F5773C2F0A6B24F /* week.json in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D29D3EDACFBA86B506042187 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				A55F8F55F6D96721996723FA /* PrivacyInfo.xcprivacy in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		DB09CCDEF557A852A216E742 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				21B8F86AD6734F5190E8DABD /* PrivacyInfo.xcprivacy in Resources */,
+				32913004DD28B267B5B8E143 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		1AC6A6A3042080B0F71FE1E0 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				012DD2B6A2B26176077F15CE /* AddToListControl.swift in Sources */,
-				DCBB34D9E676FA1AD392520D /* DealsWidget.swift in Sources */,
-				1B09BDCDACA9B8DFC2C92FF2 /* Models.swift in Sources */,
-				099A21DE4D4947ADEBDECFED /* SharedState.swift in Sources */,
-				83E866BE122D3DE33C0C245B /* Theme.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		229C4B2928CF83F847C4D85F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -551,6 +423,7 @@
 				72F70D482F19FF82F3AB318B /* AlertsStore.swift in Sources */,
 				319CCC3880CC49BC27D872E6 /* Analytics.swift in Sources */,
 				25670551F4B4D6949FA87F65 /* CloudSettings.swift in Sources */,
+				9D039EC6BDAEB81F1E0FEC27 /* Contact.swift in Sources */,
 				1A864B3865C064653B8EEAC1 /* DealViews.swift in Sources */,
 				08DF113380BEFCF2577DA776 /* DealsDevMenu.swift in Sources */,
 				6AD8120EBC698BA715815AD6 /* Entities.swift in Sources */,
@@ -589,82 +462,30 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		71B2308CCF0C9C627B004DE1 /* Sources */ = {
+		A7129C5B7FC8DA8A309DA5E2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FA77A535694DEB485F105473 /* AddToListControl.swift in Sources */,
-				6991D2B2E925DB35CC2C4D1E /* Aisles.swift in Sources */,
-				32288BD8D3C6D92E0C9C6C90 /* AlertsStore.swift in Sources */,
-				C09ACF0AA4B1F03EDA2EF292 /* Analytics.swift in Sources */,
-				A6C8D806DE7C7238654010B3 /* CloudSettings.swift in Sources */,
-				3D8004C2E37B0C76E50CB6AB /* DealViews.swift in Sources */,
-				DDC8A7DDDE04F5318B41A056 /* DealsDevMenu.swift in Sources */,
-				051401D7ADE75C5FE68230FA /* Entities.swift in Sources */,
-				8D189ED3EFBFBF4065583423 /* FeedStore.swift in Sources */,
-				F0453217A113B233D53104A8 /* Flyer.swift in Sources */,
-				D6B550C825B5B0B16E3F0D2F /* GroceryDealsApp.swift in Sources */,
-				4E882DFF45AC68275CF3F35E /* Intents.swift in Sources */,
-				B01F1D8961DF92330D5F33F7 /* Lines.swift in Sources */,
-				D652C487BEB546EECF8E2367 /* ListScreens.swift in Sources */,
-				71006036CBAE1B7E2564D2A3 /* ListStore.swift in Sources */,
-				CFCF32DE2DF0B4FCF15A5AF5 /* ListSync.swift in Sources */,
-				223150913BD81A39D255EDB6 /* Messages.swift in Sources */,
-				00D4BAE77D3BEA7DD7B44A53 /* Models.swift in Sources */,
-				57CA4FA8B6A96CFB42E17BF0 /* Moments.swift in Sources */,
-				AE4BC665855B93EF086D1A4D /* Push.swift in Sources */,
-				069C8D60614CDA6963140D8C /* Screens.swift in Sources */,
-				905068AD083CEBEED612CFBD /* Search.swift in Sources */,
-				68080FA3FFD5D192253FEF58 /* Seasons.swift in Sources */,
-				9CE300640F51CC7DD47EF9F5 /* SharedState.swift in Sources */,
-				0E7459DEBFA11F8EDAFEABEA /* SiriTools.swift in Sources */,
-				E3C6F89FEDF27D700E26C790 /* Theme.swift in Sources */,
-				4223539DD6F5C149441470E6 /* Trip.swift in Sources */,
-				80F7364F614A663112915AC2 /* Welcome.swift in Sources */,
+				318A7DE8231BF625F083A879 /* AccessibilityAudit.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		461742E70BDCCF78D9F6D3C9 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 10F549E487E1DDCFEAC8B898 /* DealsDevWidget */;
-			targetProxy = 4703C537DCB8425333C3CEDE /* PBXContainerItemProxy */;
-		};
 		4FC00FE7D41DE7961791B73E /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = C3338F5F1F4248E6BD36D4C6 /* DealsWidget */;
 			targetProxy = 520495FB85A5E04976FF3BA3 /* PBXContainerItemProxy */;
 		};
+		929D7160F269705DBC07FBBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 38B76EF8F9D3A8F64C0F819A /* GroceryDeals */;
+			targetProxy = 893ADF87CC6DD09455E2DBBC /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		13A06CEC8DA99241945CF1BD /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				APP_DISPLAY_NAME = "Deals Dev";
-				APP_NAME_SUFFIX = " Dev";
-				BUNDLE_ID_SUFFIX = .dev;
-				CODE_SIGN_ENTITLEMENTS = Widget/DealsWidget.entitlements;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DevWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX).widget";
-				PRODUCT_NAME = DealsDevWidget;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
 		190C9117F06C998FCA11F44F /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7E6BD32254EE6B70E32662A0 /* Analytics.xcconfig */;
@@ -896,92 +717,37 @@
 			};
 			name = Debug;
 		};
-		A4E7805FE3E3B26244B7578C /* Debug */ = {
+		ABD0B086E27B2FDC8BCE6DC8 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7E6BD32254EE6B70E32662A0 /* Analytics.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "Deals Dev";
-				APP_ICON_SUFFIX = Dev;
-				APP_NAME_SUFFIX = " Dev";
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon$(APP_ICON_SUFFIX)";
-				BUNDLE_ID_SUFFIX = .dev;
-				CODE_SIGN_ENTITLEMENTS = Sources/GroceryDeals.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1;
+				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Dev/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
-				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Grocery Deals adds items to the Reminders list you pick, with the price and when the sale ends, and shows which items are on sale.";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX)";
-				PRODUCT_NAME = DealsDev;
+				PRODUCT_BUNDLE_IDENTIFIER = deals.seattlegrocery.accessibilityaudit;
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEALS_APP";
 				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GroceryDeals;
 			};
 			name = Debug;
 		};
-		C030CD16549938437A571C50 /* Release */ = {
+		E0F46BF604C5B1136B6B8413 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				APP_DISPLAY_NAME = "Deals Dev";
-				APP_NAME_SUFFIX = " Dev";
-				BUNDLE_ID_SUFFIX = .dev;
-				CODE_SIGN_ENTITLEMENTS = Widget/DealsWidget.entitlements;
-				CURRENT_PROJECT_VERSION = 1;
+				BUNDLE_LOADER = "$(TEST_HOST)";
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DevWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
+					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX).widget";
-				PRODUCT_NAME = DealsDevWidget;
+				PRODUCT_BUNDLE_IDENTIFIER = deals.seattlegrocery.accessibilityaudit;
 				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		EA10CE27CF0ECDFB10DB4A00 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7E6BD32254EE6B70E32662A0 /* Analytics.xcconfig */;
-			buildSettings = {
-				APP_DISPLAY_NAME = "Deals Dev";
-				APP_ICON_SUFFIX = Dev;
-				APP_NAME_SUFFIX = " Dev";
-				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon$(APP_ICON_SUFFIX)";
-				BUNDLE_ID_SUFFIX = .dev;
-				CODE_SIGN_ENTITLEMENTS = Sources/GroceryDeals.entitlements;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Dev/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "$(APP_DISPLAY_NAME)";
-				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Grocery Deals adds items to the Reminders list you pick, with the price and when the sale ends, and shows which items are on sale.";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "deals.seattlegrocery$(BUNDLE_ID_SUFFIX)";
-				PRODUCT_NAME = DealsDev;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEALS_APP";
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GroceryDeals;
 			};
 			name = Release;
 		};
@@ -997,11 +763,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		3E969B37BC764A44D6843CB1 /* Build configuration list for PBXNativeTarget "DealsDev" */ = {
+		8A95E25D36CF141109B18505 /* Build configuration list for PBXNativeTarget "AccessibilityAudit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A4E7805FE3E3B26244B7578C /* Debug */,
-				EA10CE27CF0ECDFB10DB4A00 /* Release */,
+				ABD0B086E27B2FDC8BCE6DC8 /* Debug */,
+				E0F46BF604C5B1136B6B8413 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
@@ -1011,15 +777,6 @@
 			buildConfigurations = (
 				977CB7667F83949494F22440 /* Debug */,
 				190C9117F06C998FCA11F44F /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
-		};
-		A7691D719CAA953205672D44 /* Build configuration list for PBXNativeTarget "DealsDevWidget" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				13A06CEC8DA99241945CF1BD /* Debug */,
-				C030CD16549938437A571C50 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
@@ -1062,11 +819,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		61344042E5F45C9F4C275ECD /* FirebaseMessaging */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 0684A84CE696A0F36932BA7E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseMessaging;
-		};
 		6DEC89675A65A42ECAA2F31F /* KitchenUI */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = KitchenUI;
@@ -1080,30 +832,12 @@
 			package = 91AA2D67D179BDBCF93DB5FB /* XCRemoteSwiftPackageReference "Amplitude-Swift" */;
 			productName = AmplitudeSwift;
 		};
-		A13E1322C7DAAFC4E2B6E7C4 /* AmplitudeSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 91AA2D67D179BDBCF93DB5FB /* XCRemoteSwiftPackageReference "Amplitude-Swift" */;
-			productName = AmplitudeSwift;
-		};
-		A455F0B359BD653DBD584EFE /* KitchenUI */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = KitchenUI;
-		};
 		BE555C74D8DBB3947396CE77 /* FirebaseMessaging */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 0684A84CE696A0F36932BA7E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseMessaging;
 		};
-		E1F19DC8488DC2DBA2A173E0 /* KitchenUI */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = KitchenUI;
-		};
 		E91339D213554CB89C434FE8 /* FirebaseRemoteConfig */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 0684A84CE696A0F36932BA7E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseRemoteConfig;
-		};
-		FDF8C6B982B4C38973BF653B /* FirebaseRemoteConfig */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 0684A84CE696A0F36932BA7E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseRemoteConfig;
