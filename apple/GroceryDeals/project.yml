@@ -47,6 +47,16 @@ schemes:
       config: Debug
     archive:
       config: Release
+  # Xcode's accessibility audit on every main screen (UITests/AccessibilityAudit.swift).
+  # Its own scheme so the app's Xcode Cloud workflows don't change.
+  Accessibility Audit:
+    build:
+      targets:
+        GroceryDeals: all
+        AccessibilityAudit: [test]
+    test:
+      config: Debug
+      targets: [AccessibilityAudit]
 targetTemplates:
   DealsApp:
     type: application
@@ -218,3 +228,15 @@ targets:
         DealsLinkScheme: grocerydealsdev
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  # UI test: Xcode's accessibility audit on every main screen, run from the Accessibility Audit scheme.
+  AccessibilityAudit:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: GroceryDeals
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: GroceryDeals
+        PRODUCT_BUNDLE_IDENTIFIER: deals.seattlegrocery.accessibilityaudit
