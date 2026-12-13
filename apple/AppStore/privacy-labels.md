@@ -11,9 +11,9 @@ Drafted 2026-12-06 for App Store Connect > App Privacy. Must match the privacy m
 | Usage Data > Product Interaction | Amplitude, only after the person says yes | Analytics | No | No |
 | Purchases > Purchase History | Amplitude (Finished Tip), only after yes | Analytics | No | No |
 | Identifiers > Device ID | Amplitude's random ID (after yes); Firebase's push token and installation ID | Analytics, App Functionality | No | No |
-| Contact Info > Email Address | "Get in touch" form, only when the person types one | App Functionality (replying) | Yes | No |
-| User Content > Customer Support | "Get in touch" form: what they write | App Functionality | Yes | No |
-| Diagnostics > Other Diagnostic Data | "Get in touch" form: app version, device model, iOS version | App Functionality | Yes | No |
+| Contact Info > Email Address | "Get in touch" form, only when the person types one | App Functionality (replying) | No | No |
+| User Content > Customer Support | "Get in touch" form: what they write | App Functionality | No | No |
+| Diagnostics > Other Diagnostic Data | "Get in touch" form: app version, device model, iOS version | App Functionality | No | No |
 
 Not collected, and why:
 
@@ -31,4 +31,4 @@ Not collected, and why:
   it's covered by Device ID (App Functionality) above, since the topics hang off the push token and
   aren't tied to a person. If Apple pushes back, add Other Data, App Functionality, not linked.
 
-The three "Get in touch" types are marked linked (entered in App Store Connect 2026-12-13): a message with an email is tied to that person. No data is used for tracking, so the app needs no App Tracking Transparency prompt.
+The three "Get in touch" types are not linked (Kyle, 2026-12-13, matching Recipe Aha): the app has no accounts, so a message is never tied to a user ID or anything else the app knows about the person. It only goes to the help desk to be answered. No data is used for tracking, so the app needs no App Tracking Transparency prompt.
