@@ -460,7 +460,7 @@ struct DealDetail: View {
 }
 
 /// A row of recipe ideas (a `RecipeShelf`): cards to swipe through, each a recipe's photo, name
-/// and site, opening the recipe on its own site in Safari's viewer. Six at a time; "Something
+/// and site, opening the recipe on its own site in Safari. Six at a time; "Something
 /// else" shows the next six, round and round. When the shelf has a link to the rest, the last
 /// card opens the recipe search. At the largest text sizes it's a plain list with no photos,
 /// so names aren't cut short. Used on the deal sheet, the season screen, a store's page and
@@ -473,12 +473,9 @@ struct RecipeIdeas: View {
     var heading = true
     @Environment(\.dynamicTypeSize) private var textSize
     @State private var page = 0
-    @State private var opening: SafariPage?
-
-    private struct SafariPage: Identifiable {
-        let url: URL
-        var id: URL { url }
-    }
+    // Recipes open in Safari itself, not an in-app viewer: a viewer that can browse anywhere is
+    // "unrestricted web access" on Apple's age rating, which would lift the app above 4+.
+    @Environment(\.openURL) private var openURL
 
     static let pageSize = 6
     private static let cardWidth: CGFloat = 168
@@ -520,9 +517,6 @@ struct RecipeIdeas: View {
                 if pages > 1 { somethingElse }
             }
         }
-        .fullScreenCover(item: $opening) { page in
-            SafariView(url: page.url) { opening = nil }.ignoresSafeArea()
-        }
     }
 
     private var somethingElse: some View {
@@ -549,13 +543,13 @@ struct RecipeIdeas: View {
     private func open(_ idea: RecipeFeed.Idea, _ n: Int) {
         guard let url = idea.link else { return }
         track("Opened Recipe", ["site": idea.site, "position": page * Self.pageSize + n + 1, "page": page + 1])
-        opening = SafariPage(url: url)
+        openURL(url)
     }
 
     private func openMore() {
         guard let url = shelf.more else { return }
         track("Opened Recipe Search")
-        opening = SafariPage(url: url)
+        openURL(url)
     }
 
     private func card(_ idea: RecipeFeed.Idea, _ n: Int) -> some View {
