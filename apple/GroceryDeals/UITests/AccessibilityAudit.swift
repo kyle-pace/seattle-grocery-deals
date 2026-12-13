@@ -46,6 +46,7 @@ final class AccessibilityAudit: XCTestCase {
     func testDealHalf() { audit(launch(["-deal", "butter"]), "Deal sheet (half)") }
     func testDealFull() { audit(launch(["-deal", "butter", "-dealDetent", "large"]), "Deal sheet (full)") }
     func testSettings() { audit(launch(["-open", "settings"]), "Settings", wait: "Settings") }
+    func testSettingsYourList() { audit(launch(["-open", "settings", "-scroll", "list"]), "Settings, Your list", wait: "Settings") }
     func testTips() { audit(launch(["-sheet", "tips", "-TipJarDemo"]), "Tip sheet") }
     func testWelcome() {
         let app = XCUIApplication()
