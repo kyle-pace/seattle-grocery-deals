@@ -8,14 +8,7 @@
         "wp-content/uploads/2025/04/929522587_1870599264094161_5933176197617936381_n.jpg"
       ],
       "seen_at": "2026-12-12T09:25:49.136Z",
-      "updated_at": "2026-12-04T19:24:59.998Z",
-      "pending": {
-        "since": "2026-12-12T09:25:49.136Z",
-        "live_before": "2026-12-04|https://www.lamsseafood.com/wp-content/uploads/2019/06/1854862116438941.jpg https://www.lamsseafood.com/wp-content/uploads/2025/04/930213458_1854863019772184_2033458362774958137_n.jpg https://lamsseafood.com/specials",
-        "fires": 1,
-        "fired_at": "2026-12-12T09:25:49.136Z",
-        "session": "https://claude.ai/code/cse_015KDcQDxFjAAzWs5kCNK2Q4"
-      }
+      "updated_at": "2026-12-13T01:30:39.809Z"
     },
     "uwajimaya": {
       "fingerprint": "21213e7da995f9cf",
@@ -49,7 +42,7 @@
       "seen_at": "2026-11-28T16:23:20.832Z",
       "updated_at": "2026-11-28T22:35:20.721Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-12T09:25:49.136Z",
+      "error_at": "2026-12-13T01:30:39.809Z",
       "error_since": "2026-12-08T19:46:04.741Z"
     },
     "met-market": {
@@ -126,8 +119,17 @@
       "title": "Central Co-op: new flyer spotted, update never landed",
       "body": "The routine was started 3 times since 2026-12-10 and the site still has the old flyer. Last run: https://claude.ai/code/cse_015KDcQFJqVoh6tADg7mfp7x",
       "since": "2026-12-12T09:25:49.136Z",
-      "issue": 82,
-      "notified_at": "2026-12-12T09:25:56.186Z"
+      "notified_at": "2026-12-12T09:25:56.186Z",
+      "issue": 82
+    },
+    "overdue:smith-brothers:2026-12-11": {
+      "store": "smith-brothers",
+      "kind": "overdue",
+      "title": "Smith Brothers Farms: sale ended Dec 11, no new flyer read",
+      "body": "The sale on the site ended Dec 11 and no newer flyer has been read in. The watcher can't read the page: the pattern matched nothing (page layout may have changed).",
+      "since": "2026-12-13T01:30:39.809Z",
+      "issue": 83,
+      "notified_at": "2026-12-13T01:30:46.265Z"
     }
   },
   "resolved": []
