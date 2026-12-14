@@ -610,15 +610,10 @@ function homePage() {
     return { i: items[rank], rank, store: p.deal_id.slice(0, p.deal_id.lastIndexOf("-")), people: p.people };
   }).filter((a) => a.i && a.i.store === a.store && !isEnded(a.i)).slice(0, 3);
 
-  // Once the app is on the App Store (APP_LIVE), the header gets a row on screens 48rem wide
-  // and 700px tall or more: the app's icon, its name and "Get the app", all one link to /app/
-  // (as Recipe Aha's home page, 2026-12-13: people on a computer won't tap a store badge).
-  // CSS hides it on phones, where Safari's own App Store banner does the job.
   const body = `<div class="wrap page-h page-h-home">
   <h1>This week</h1>
   <p class="page-intro">Groceries cost more than they used to, and some of the best prices in town are in flyers you'd never see. Here are this week's sales at Seattle's Asian markets, seafood shops and co-ops, the stores the big apps skip, read from each store's own flyer.</p>
-  <p class="page-sub">${vegText(plural(live.length, "deal"), plural(liveVeg.length, "vegetarian deal"))} from ${plural(storeCount(live), "store")}</p>${APP_LIVE ? `
-  <p class="get-app"><a class="get-app-row" href="${url("app/")}" data-app-link="home_row"><img src="${asset("assets/logo-192.png")}" width="56" height="56" alt=""><strong>Seattle Grocery Deals for iPhone and iPad</strong><span class="get-app-go">Get the app</span></a></p>` : ""}
+  <p class="page-sub">${vegText(plural(live.length, "deal"), plural(liveVeg.length, "vegetarian deal"))} from ${plural(storeCount(live), "store")}</p>
 </div>
 ${controls({ stores: storesIn(items), searchLabel: "Search this week's deals and stores" })}
 <div class="wrap" data-filterable>

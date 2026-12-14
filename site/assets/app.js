@@ -117,14 +117,11 @@
   // The header heart (Buy Me a Coffee).
   var heart = document.querySelector("[data-support]");
   if (heart) heart.addEventListener("click", function () { track("Tapped Support", { path: location.pathname }); });
-  // The app (2026-12-14, on the App Store): the row on This week (data-app-link, to /app/)
-  // and Apple's badge on /app/ (data-app-store, to the store). Taps on Safari's own banner
-  // can't be counted.
+  // The app (2026-12-14, on the App Store): Apple's badge on /app/ (data-app-store, to the
+  // store). Taps on Safari's own banner can't be counted.
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest("[data-app-link], [data-app-store]");
-    if (!a) return;
-    if (a.dataset.appLink) track("Opened App Page", { opened_from: a.dataset.appLink });
-    else track("Opened App Store Link", { opened_from: a.dataset.appStore });
+    var a = e.target.closest && e.target.closest("[data-app-store]");
+    if (a) track("Opened App Store Link", { opened_from: a.dataset.appStore });
   });
   function num(li, key) { return +(vegOnly && li.dataset[key + "V"] != null ? li.dataset[key + "V"] : li.dataset[key]) || 0; }
   function quietAt(li) { return vegOnly ? li.hasAttribute("data-quiet-v") : li.hasAttribute("data-quiet"); }
