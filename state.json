@@ -33,14 +33,7 @@
         "Enjoy these discounts 12/14 - 12/24"
       ],
       "seen_at": "2026-12-13T14:58:55.632Z",
-      "updated_at": "2026-11-28T22:35:20.721Z",
-      "pending": {
-        "since": "2026-12-13T14:58:55.632Z",
-        "live_before": "2026-11-28|https://www.smithbrothersfarms.com/on-special|80c3e993d680",
-        "fires": 1,
-        "fired_at": "2026-12-13T14:58:55.632Z",
-        "session": "https://claude.ai/code/cse_015KDcQFEHfCdK38c9bRRs5F"
-      }
+      "updated_at": "2026-12-14T05:35:52.611Z"
     },
     "met-market": {
       "fingerprint": "9c261984673354f9",
