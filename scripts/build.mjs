@@ -610,10 +610,15 @@ function homePage() {
     return { i: items[rank], rank, store: p.deal_id.slice(0, p.deal_id.lastIndexOf("-")), people: p.people };
   }).filter((a) => a.i && a.i.store === a.store && !isEnded(a.i)).slice(0, 3);
 
+  // Once the app is on the App Store (APP_LIVE), the header gets a row on screens 48rem wide
+  // and 700px tall or more: the app's icon, its name and "Get the app", all one link to /app/
+  // (as Recipe Aha's home page, 2026-12-13: people on a computer won't tap a store badge).
+  // CSS hides it on phones, where Safari's own App Store banner does the job.
   const body = `<div class="wrap page-h page-h-home">
   <h1>This week</h1>
   <p class="page-intro">Groceries cost more than they used to, and some of the best prices in town are in flyers you'd never see. Here are this week's sales at Seattle's Asian markets, seafood shops and co-ops, the stores the big apps skip, read from each store's own flyer.</p>
-  <p class="page-sub">${vegText(plural(live.length, "deal"), plural(liveVeg.length, "vegetarian deal"))} from ${plural(storeCount(live), "store")}</p>
+  <p class="page-sub">${vegText(plural(live.length, "deal"), plural(liveVeg.length, "vegetarian deal"))} from ${plural(storeCount(live), "store")}</p>${APP_LIVE ? `
+  <p class="get-app"><a class="get-app-row" href="${url("app/")}" data-app-link="home_row"><img src="${asset("assets/logo-192.png")}" width="56" height="56" alt=""><strong>Seattle Grocery Deals for iPhone and iPad</strong><span class="get-app-go">Get the app</span></a></p>` : ""}
 </div>
 ${controls({ stores: storesIn(items), searchLabel: "Search this week's deals and stores" })}
 <div class="wrap" data-filterable>
@@ -1597,8 +1602,8 @@ function accessibilityPage() {
   write("accessibility/", page({ title: "Accessibility", path: "accessibility/", section: "about/", body, description: "How Seattle Grocery Deals is built to work for everyone, the display settings you can change, and how to report a problem." }));
 }
 
-// The iPhone app at /app/ (it was /apps/, which now redirects). It's in public beta on
-// TestFlight (Apple approved the first external build 2026-11-13); the App Store comes later.
+// The iPhone app at /app/ (it was /apps/, which now redirects). Public beta on TestFlight
+// from 2026-11-13; on the App Store since 2026-12-14 (app_store_id in config/site.json).
 // Laid out like henwood.app: the buddy, the name, one line, the badge, then a few cards.
 // The TestFlight badge is our own (TESTFLIGHT_BADGE, styled in style.css): Apple has no
 // official one, so it's plain text in the site's type with no Apple artwork. When the app is
@@ -1606,7 +1611,7 @@ function accessibilityPage() {
 // Screenshots are off for now; captures stay in site/assets/img/app/ for later.
 const TESTFLIGHT_BADGE = `<a class="tf-badge" href="${TESTFLIGHT_URL}"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M21.5 2.5 2.8 9.9l6.3 2.9m12.4-10.3L9.1 12.8m12.4-10.3-5.9 18.3-3.6-6.1m-2.9-1.9v6l2.9-4.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="tf-small">Free beta for iPhone and iPad</span><span class="tf-big">Get it on TestFlight</span></span></a>`;
 // Apple's badge, unchanged as its guidelines ask; its alt text is the words on it.
-const APP_STORE_BADGE = `<a class="store-badge" href="${APP_STORE_URL}"><img src="${asset("assets/img/app-store-black.svg")}" alt="Download on the App Store" width="180" height="60"></a>`;
+const APP_STORE_BADGE = `<a class="store-badge" href="${APP_STORE_URL}" data-app-store="app_page"><img src="${asset("assets/img/app-store-black.svg")}" alt="Download on the App Store" width="180" height="60"></a>`;
 function appsPage() {
   const features = [
     ["newspaper", "This week, sorted", "The same deals as this site, with the best stores to shop this week first. Browse by aisle, search across stores, or hide meat and seafood with Vegetarian."],
