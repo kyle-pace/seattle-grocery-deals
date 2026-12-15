@@ -260,8 +260,12 @@ html.veg-on [data-meat-only] { display: none; }
 .yours-pick-t { flex: 1; min-width: 0; display: grid; gap: 1px; }
 .yours-pick-h { font-weight: 700; }
 .yours-pick-names { font-size: 0.9375rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.yours-pick[open] > summary .badge { visibility: hidden; }
-.yours-pick .small { margin: 0; padding: 0 var(--s-l) var(--s-l); }
+/* The summary's badge reads Edit when closed and Done when open, and a Done button sits
+   under the list, so there's always a visible way to close it (Kyle, 2026-12-14). */
+.yours-pick .when-open, .yours-pick[open] .when-closed { display: none; }
+.yours-pick[open] .when-open { display: inline; }
+.yours-pick-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-m); padding: 0 var(--s-l) var(--s-l); }
+.yours-pick .small { margin: 0; }
 .pick-grid { border: 0; margin: 0; padding: 0 var(--s-l) var(--s-m); display: grid; gap: 0 var(--s-l); }
 @media (min-width: 40rem) { .pick-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 60rem) { .pick-grid { grid-template-columns: 1fr 1fr 1fr; } }
