@@ -296,133 +296,22 @@
     {
       "store": "pcc",
       "status": "full",
-      "valid_from": "2026-12-02",
-      "valid_through": "2026-12-15",
+      "valid_from": null,
+      "valid_through": null,
       "links": [
         {
           "label": "Weekly flyer",
-          "url": "https://prd-dxpro-us-east-1-s3-public-cdn.mercatus.com/assetsv2/HOME_PCC/Default/2026120110590560_FLYER_122_c4b3d1e2-9d5d-4cb1-810e-4095564048c6.jpg"
+          "url": "https://prd-dxpro-us-east-1-s3-public-cdn.mercatus.com/assetsv2/HOME_PCC/Default/2026120111083405_FLYER_129_fb58c4d3-3e91-4331-a0f4-cce1b38b9544.jpg"
         },
         {
           "label": "Flyer page",
           "url": "https://www.pccmarkets.com/weeklyad/flyerview"
         }
-      ]
+      ],
+      "note": "PCC's page shows no dates for these specials and no member-only offer this time."
     }
   ],
   "items": [
-    {
-      "store": "pcc",
-      "item": "Oregon Country Beef Flat Cut Beef Brisket, non-GMO",
-      "item_key": "beef-brisket",
-      "category": "meat",
-      "price": 13.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 13.99,
-        "per": "lb"
-      },
-      "regular_price": 16.99,
-      "percent_off": 18,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "$3 off per lb"
-    },
-    {
-      "store": "pcc",
-      "item": "Organic Navel Oranges",
-      "item_key": "oranges-navel",
-      "category": "produce",
-      "price": 1.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.49,
-        "per": "lb"
-      },
-      "regular_price": 2.99,
-      "percent_off": 50,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "$1.50 off per lb"
-    },
-    {
-      "store": "pcc",
-      "item": "Eel River Organic Beef Frozen Organic Beef Bone Broth",
-      "item_key": null,
-      "category": "frozen",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 7.99,
-        "per": "each"
-      },
-      "regular_price": 9.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "$2 off"
-    },
-    {
-      "store": "pcc",
-      "item": "Ellenos Greek Yogurt",
-      "item_key": "yogurt",
-      "category": "dairy-eggs",
-      "price": 4,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 5.3,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.04,
-        "per": "lb"
-      },
-      "regular_price": 5.98,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "99¢ off each. NW made"
-    },
-    {
-      "store": "pcc",
-      "item": "PCC Organic Garlic & Herb Crostini",
-      "item_key": null,
-      "category": "bakery",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.99,
-        "per": "each"
-      },
-      "regular_price": 6.99,
-      "percent_off": 29,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "$2 off"
-    },
-    {
-      "store": "pcc",
-      "item": "Brooklyn Cured Sliced Bresaola Salami",
-      "item_key": null,
-      "category": "meat",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 9.99,
-        "per": "each"
-      },
-      "regular_price": 11.99,
-      "percent_off": 17,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "$2 off"
-    },
     {
       "store": "uwajimaya",
       "item": "Uwajimaya's Sukiyaki Beef, family value pack",
@@ -13263,6 +13152,126 @@
       "member_price": false,
       "valid_through": "2026-12-24",
       "notes": "Home delivery add-on"
+    },
+    {
+      "store": "pcc",
+      "item": "Organic Sweet Onions",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.49,
+        "per": "lb"
+      },
+      "regular_price": 1.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": null,
+      "notes": "50¢ off per lb"
+    },
+    {
+      "store": "pcc",
+      "item": "Wild Blue Mexican Peeled Shrimp 26/30",
+      "item_key": null,
+      "category": "seafood",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 14.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": null,
+      "notes": "$5 off per lb. Previously frozen"
+    },
+    {
+      "store": "pcc",
+      "item": "Brami Protein Pasta, Curly Mac / Fusilli",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.67,
+        "per": "lb"
+      },
+      "regular_price": 9.58,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": null,
+      "notes": "$1.29 off each. New to the co-op"
+    },
+    {
+      "store": "pcc",
+      "item": "Vital Farms Organic Pasture-raised Large Grade A Eggs",
+      "item_key": "eggs",
+      "category": "dairy-eggs",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "dozen"
+      },
+      "regular_price": 10.99,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": null,
+      "notes": "$3 off"
+    },
+    {
+      "store": "pcc",
+      "item": "Bulk Organic Korintje Cinnamon",
+      "item_key": null,
+      "category": "pantry",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 11.99,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": null,
+      "notes": "$3 off per lb"
+    },
+    {
+      "store": "pcc",
+      "item": "Ile de France Brie Mini Wheel",
+      "item_key": "cheese-other",
+      "category": "dairy-eggs",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 17.98,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 18,
+      "member_price": false,
+      "valid_through": null,
+      "notes": "$2 off"
     }
   ]
 }
