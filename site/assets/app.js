@@ -197,6 +197,13 @@
         apply();
       });
     });
+    // Done under the store picker closes it and puts focus back on its summary.
+    var pickDone = yours.querySelector("[data-pick-done]");
+    if (pickDone) pickDone.addEventListener("click", function () {
+      var d = pickDone.closest("details");
+      d.open = false;
+      d.querySelector("summary").focus();
+    });
     yours.addEventListener("click", function (e) {
       var a = e.target.closest("[data-open-store]");
       if (!a) return;

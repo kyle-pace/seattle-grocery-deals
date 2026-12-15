@@ -629,11 +629,11 @@ ${seasonStories()}
 <section class="block yours" data-yours aria-labelledby="h-yours">
   <div class="sec-h"><h2 id="h-yours" data-yours-title>Best stores this week</h2><p data-yours-sub>Pick your stores to rank just those</p></div>
   <details class="card yours-pick" data-yours-pick>
-    <summary><span class="yours-pick-t"><span class="yours-pick-h">Your stores</span><span class="yours-pick-names" data-yours-names>None picked yet</span></span><span class="badge tone-accent">Edit</span></summary>
+    <summary><span class="yours-pick-t"><span class="yours-pick-h">Your stores</span><span class="yours-pick-names" data-yours-names>None picked yet</span></span><span class="badge tone-accent"><span class="when-closed">Edit</span><span class="when-open">Done</span></span></summary>
     <fieldset class="pick-grid"><legend class="sr-only">Your stores</legend>
 ${pickable.map((s) => `      <label class="pick"><input type="checkbox" value="${esc(s.id)}" data-pick-store><span><span class="pick-name">${esc(s.name)}</span><span class="pick-where">${esc(s.delivery && !s.locations.length ? "Delivers" : towns(s).slice(0, 3).join(", ") + (towns(s).length > 3 ? " and more" : ""))}</span></span></label>`).join("\n")}
     </fieldset>
-    <p class="small">Saved in this browser only. The iPhone app keeps its own.</p>
+    <div class="yours-pick-foot"><p class="small">Saved in this browser only. The iPhone app keeps its own.</p><button type="button" class="btn btn-primary" data-pick-done>Done</button></div>
   </details>
   <div class="card quiet-note" data-quiet-note hidden></div>
   <ul class="store-cards" data-rank-list>${shops.map((s) => storeCard(s, items, hlAll, hlVeg)).join("\n")}</ul>
