@@ -28,20 +28,24 @@
     {
       "store": "uwajimaya",
       "status": "full",
-      "valid_from": "2026-12-09",
-      "valid_through": "2026-12-15",
+      "valid_from": "2026-12-16",
+      "valid_through": "2026-12-22",
       "links": [
         {
           "label": "Weekly ad (PDF)",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.09.26.pdf"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf"
         },
         {
           "label": "Page 1",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-9.jpg"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-16.jpg"
         },
         {
           "label": "Page 2",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-92.jpg"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-162.jpg"
+        },
+        {
+          "label": "Page 3 Osechi",
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-233.jpg"
         },
         {
           "label": "Flyer page",
@@ -312,413 +316,6 @@
     }
   ],
   "items": [
-    {
-      "store": "uwajimaya",
-      "item": "Uwajimaya's Sukiyaki Beef, family value pack",
-      "item_key": null,
-      "category": "meat",
-      "price": 11.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 11.49,
-        "per": "lb"
-      },
-      "regular_price": 13.49,
-      "percent_off": 15,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Thinly sliced daily in-house. Save $2.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Yamasa Sukiyaki Senka Sauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.29,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 17,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.92,
-        "per": "lb"
-      },
-      "regular_price": 7.99,
-      "percent_off": 21,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save $1.70"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Shirakiku Shimonita Konjac, noodle or cake, 9.17-14.1 oz",
-      "item_key": null,
-      "category": "other",
-      "price": 0.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save up to $1.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "House Foods Organic Tofu, 12-14 oz",
-      "item_key": "tofu",
-      "category": "other",
-      "price": 2.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.49,
-        "per": "each"
-      },
-      "regular_price": 3.19,
-      "percent_off": 22,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Soft, medium firm, firm or extra firm. Save 70¢"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Nappa Cabbage",
-      "item_key": "cabbage-napa",
-      "category": "produce",
-      "price": 0.79,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.79,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save up to 40¢/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Satsuma Stem and Leaf Mandarins",
-      "item_key": "mandarins",
-      "category": "produce",
-      "price": 2.49,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.49,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save up to $1.50/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Satsuma Imo Japanese Sweet Potatoes",
-      "item_key": "sweet-potatoes",
-      "category": "produce",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save up to $1.50/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Heritage Berkshire Arabiki Sausage",
-      "item_key": null,
-      "category": "meat",
-      "price": 9,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 9,
-        "per": "lb"
-      },
-      "regular_price": 9.98,
-      "percent_off": 10,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Hot or mild. Save 98¢ when you buy 2"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Thin Sliced Pork Legs",
-      "item_key": "pork-leg",
-      "category": "meat",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.99,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "For hot pot and shabu-shabu. Save $1.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Kasuzuke Black Cod",
-      "item_key": "sablefish",
-      "category": "seafood",
-      "price": 23.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 23.99,
-        "per": "lb"
-      },
-      "regular_price": 26.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Marinated in sake lees in-house. Longline caught. Save $3.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Live Manila Steamer Clams",
-      "item_key": "clams",
-      "category": "seafood",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 7.99,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Locally grown. Save $1.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Steamed Tako Legs (Octopus)",
-      "item_key": null,
-      "category": "seafood",
-      "price": 28.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 28.99,
-        "per": "lb"
-      },
-      "regular_price": 29.99,
-      "percent_off": 3,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Sashimi quality. Product of Japan. Previously frozen. Save $1.00/lb"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Shirakiku Akita Otome Rice",
-      "item_key": "rice-short-grain",
-      "category": "pantry",
-      "price": 26.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 1.8,
-        "per": "lb"
-      },
-      "regular_price": 33.99,
-      "percent_off": 21,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save $7.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Hikari Instant Miso Soup, 8 pc",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.49,
-        "per": "each"
-      },
-      "regular_price": 4.99,
-      "percent_off": 30,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Assorted. Save $1.50"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Daisho Hot Pot Soup Base, 1.65 lb",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.99,
-        "per": "each"
-      },
-      "regular_price": 4.59,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Assorted. Save $1.60"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Maruchan Yakisoba Noodles, frozen, 3 pc",
-      "item_key": null,
-      "category": "frozen",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.99,
-        "per": "each"
-      },
-      "regular_price": 3.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Shio salt, curry or original. Save $1.00",
-      "vegetarian": false
-    },
-    {
-      "store": "uwajimaya",
-      "item": "O'Tasty BBQ Pork Bun, frozen, 8 pc",
-      "item_key": null,
-      "category": "frozen",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.99,
-        "per": "each"
-      },
-      "regular_price": 7.39,
-      "percent_off": 19,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save $1.40"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Huy Fong Sriracha",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 28,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.28,
-        "per": "lb"
-      },
-      "regular_price": 5.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Save $2.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Huy Fong Chili Sauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.49,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 18,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.1,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Assorted. Save up to $1.00"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Yuzuco Super Juice, yuzu juice blend",
-      "item_key": null,
-      "category": "pantry",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 13,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.06,
-        "per": "lb"
-      },
-      "regular_price": 13.49,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Cold-pressed yuzu blend for dressings, sauces and marinades. Save $4.50"
-    },
-    {
-      "store": "uwajimaya",
-      "item": "Nature's Soy Soymilk",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 0.5,
-        "unit": "gal"
-      },
-      "unit_price": {
-        "value": 2.11,
-        "per": "l"
-      },
-      "regular_price": 5.29,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-15",
-      "notes": "Assorted. Save $1.30"
-    },
     {
       "store": "met-market",
       "item": "Metropolitan Market Boneless Beef Chuck Shoulder Roast",
@@ -13272,6 +12869,672 @@
       "member_price": false,
       "valid_through": null,
       "notes": "$2 off"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Green Onions",
+      "item_key": null,
+      "category": "produce",
+      "price": 1,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save up to 18¢ when you buy 2"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Yamaki Mentsuyu",
+      "item_key": "noodle-soup-base",
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.82,
+        "per": "lb"
+      },
+      "regular_price": 7.49,
+      "percent_off": 47,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Bonito dashi and soy sauce. Save $3.50",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Honda Shoten Okuizumo Soba Noodles",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.79,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 200,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 13.13,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $1.20"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Sato Mochi, kirimochi, marumochi or menkemochi",
+      "item_key": null,
+      "category": "other",
+      "price": 7.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 8.49,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Ajinomoto Hondashi Soup Base",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4.23,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 13.2,
+        "per": "lb"
+      },
+      "regular_price": 5.49,
+      "percent_off": 36,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $2.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Hanakatsuo Bonito Flakes",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.82,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 25.48,
+        "per": "lb"
+      },
+      "regular_price": 8.49,
+      "percent_off": 47,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Hot Deal. Save $4.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Fuyu Persimmons",
+      "item_key": "persimmons",
+      "category": "produce",
+      "price": 1.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.49,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save up to $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Honey Tangerines",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save up to $1.50/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Atlantic Salmon Fillet",
+      "item_key": "salmon-atlantic",
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": 13.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $1.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Takumi Unagi Kabayaki, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 22.38,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 7,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Seasoned broiled eel. Save $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Mary's Free Range Chicken Party Wings",
+      "item_key": "chicken-wings",
+      "category": "meat",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 5.79,
+      "percent_off": 31,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $1.80/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Mishima Reserve American Wagyu Beef Thin Sliced Chuckroll",
+      "item_key": null,
+      "category": "meat",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 14.99,
+        "per": "lb"
+      },
+      "regular_price": 18.99,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $4.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Skin-On Pork Belly, boneless",
+      "item_key": "pork-belly",
+      "category": "meat",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.49,
+        "per": "lb"
+      },
+      "regular_price": 7.49,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $2.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Kisetsu Oden Set Family Size",
+      "item_key": null,
+      "category": "seafood",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 26.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.55,
+        "per": "lb"
+      },
+      "regular_price": 20.99,
+      "percent_off": 24,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Fish cakes with soup base. Previously frozen. Save $5.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Sekka Medium Grain Rice",
+      "item_key": "rice-short-grain",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.93,
+        "per": "lb"
+      },
+      "regular_price": 22.99,
+      "percent_off": 39,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $9.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Sanukiya Udon, frozen, 5 pc",
+      "item_key": "udon",
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": 6.49,
+      "percent_off": 39,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $2.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Mizkan Natto, frozen",
+      "item_key": null,
+      "category": "other",
+      "price": 1.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4.83,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.27,
+        "per": "lb"
+      },
+      "regular_price": 1.99,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Assorted. Save 70¢",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Gyoza, frozen, 28 pc",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.49,
+        "per": "each"
+      },
+      "regular_price": 9.99,
+      "percent_off": 45,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Assorted. Save $4.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Laurel's Dumplings For Hot Pot, frozen, 10-12 pc",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.99,
+        "per": "each"
+      },
+      "regular_price": 4.69,
+      "percent_off": 15,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Assorted. Save 70¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Spirit of Taiwan Stinky Tofu, frozen",
+      "item_key": null,
+      "category": "other",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.2,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 2.64,
+        "per": "lb"
+      },
+      "regular_price": 10.99,
+      "percent_off": 36,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Hot Deal. Save $4.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Surasang Cabbage Kimchi",
+      "item_key": null,
+      "category": "other",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 600,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 4.15,
+        "per": "lb"
+      },
+      "regular_price": 7.49,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $2.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shinshuichi Natural Miso",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.65,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.02,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Assorted, additive-free. Save up to $3.70"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Lee Kum Kee Hot Pot Soup Base",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 7.05,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.94,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Assorted. Save up to $1.78 when you buy 2"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "S&B Golden Curry",
+      "item_key": "curry-roux",
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.18,
+        "per": "lb"
+      },
+      "regular_price": 5.49,
+      "percent_off": 27,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Mild, medium hot, hot or extra hot. Save $1.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Sesame Seeds, 8-9.5 oz",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.99,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Assorted. Save up to $2.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kikkoman Soy Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 33.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.13,
+        "per": "lb"
+      },
+      "regular_price": 5.49,
+      "percent_off": 18,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Morita Cooking Sake or Honjozo Mirin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "l"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "l"
+      },
+      "regular_price": 6.99,
+      "percent_off": 29,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $2.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Sugimoto Ceremonial Matcha Kochi",
+      "item_key": null,
+      "category": "pantry",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.05,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 243.66,
+        "per": "lb"
+      },
+      "regular_price": 22.99,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Save $7.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Oshogatsu Small Set, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 23.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.64,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 32.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Datemaki and 2 kinds of kamaboko fish cake. Osechi page, price valid Dec 16 to 31",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Tsubaki Set, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 28.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.93,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 27.4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Datemaki and 3 kinds of kamaboko fish cake. Osechi page, price valid Dec 16 to 31",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Wagaya no Osechi Set, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 43.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.89,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 39.34,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Datemaki, kamaboko, kuri kinton and kuromame. Osechi page, price valid Dec 16 to 31",
+      "vegetarian": false
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Omotenashi Set, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 49.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 23.63,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 33.85,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-22",
+      "notes": "Datemaki, kamaboko, kuri kinton, konbumaki and kuromame. Osechi page, price valid Dec 16 to 31",
+      "vegetarian": false
     }
   ]
 }
