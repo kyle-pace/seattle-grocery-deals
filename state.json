@@ -11,12 +11,19 @@
       "updated_at": "2026-12-13T01:30:39.809Z"
     },
     "uwajimaya": {
-      "fingerprint": "21213e7da995f9cf",
+      "fingerprint": "cc1e062f770c6e42",
       "matches": [
-        "wp-content/uploads/2026/12/WeeklyAd-12.09.26.pdf"
+        "wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf"
       ],
-      "seen_at": "2026-12-09T18:51:36.919Z",
-      "updated_at": "2026-12-10T08:13:38.536Z"
+      "seen_at": "2026-12-16T07:59:20.469Z",
+      "updated_at": "2026-12-10T08:13:38.536Z",
+      "pending": {
+        "since": "2026-12-16T07:59:20.469Z",
+        "live_before": "2026-12-09|https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.09.26.pdf https://www.uwajimaya.com/wp-content/uploads/2026/12/December-9.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-92.jpg https://www.uwajimaya.com/weekly-specials/|6f121041f650",
+        "fires": 1,
+        "fired_at": "2026-12-16T07:59:20.469Z",
+        "session": "https://claude.ai/code/cse_015KDcQEN3i2EkF8ScKX6UuX"
+      }
     },
     "central-coop": {
       "fingerprint": "aba0c35f21973d7f",
