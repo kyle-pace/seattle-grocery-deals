@@ -16,14 +16,7 @@
         "wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf"
       ],
       "seen_at": "2026-12-16T07:59:20.469Z",
-      "updated_at": "2026-12-10T08:13:38.536Z",
-      "pending": {
-        "since": "2026-12-16T07:59:20.469Z",
-        "live_before": "2026-12-09|https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.09.26.pdf https://www.uwajimaya.com/wp-content/uploads/2026/12/December-9.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-92.jpg https://www.uwajimaya.com/weekly-specials/|6f121041f650",
-        "fires": 1,
-        "fired_at": "2026-12-16T07:59:20.469Z",
-        "session": "https://claude.ai/code/cse_015KDcQEN3i2EkF8ScKX6UuX"
-      }
+      "updated_at": "2026-12-16T18:52:57.931Z"
     },
     "central-coop": {
       "fingerprint": "aba0c35f21973d7f",
@@ -43,17 +36,26 @@
       "updated_at": "2026-12-14T05:35:52.611Z"
     },
     "met-market": {
-      "fingerprint": "9c261984673354f9",
+      "fingerprint": "04e8fd42315ca64b",
       "matches": [
-        "Weekly-Savings-120926-PG-1",
-        "Weekly-Savings-120926-PG-2",
-        "Weekly-Savings-120926-PG-3",
-        "Weekly-Savings-120926-PG-4",
-        "Weekly-Savings-120926-PG-5",
-        "Weekly-Savings-120926-PG-6"
+        "Weekly-Savings-121626-PG-1",
+        "Weekly-Savings-121626-PG-2",
+        "Weekly-Savings-121626-PG-3",
+        "Weekly-Savings-121626-PG-4",
+        "Weekly-Savings-121626-PG-5",
+        "Weekly-Savings-121626-PG-6",
+        "Weekly-Savings-121626-PG-7",
+        "Weekly-Savings-121626-PG-8"
       ],
-      "seen_at": "2026-12-09T18:51:36.919Z",
-      "updated_at": "2026-12-10T08:13:38.536Z"
+      "seen_at": "2026-12-16T18:52:57.931Z",
+      "updated_at": "2026-12-10T08:13:38.536Z",
+      "pending": {
+        "since": "2026-12-16T18:52:57.931Z",
+        "live_before": "2026-12-09|https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-1.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-2.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-3.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-4.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-5.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-6.webp https://save.metropolitan-market.com/weekly-grocery-ads-coupons/|ef2c18bfa3a2",
+        "fires": 1,
+        "fired_at": "2026-12-16T18:52:57.931Z",
+        "session": "https://claude.ai/code/cse_015KDcQG1w2wFaWSH7pDKgRC"
+      }
     },
     "hmart": {
       "fingerprint": "9467bafebb468a6c",
@@ -100,6 +102,16 @@
     }
   },
   "reports": {},
-  "alerts": {},
+  "alerts": {
+    "overdue:central-coop:2026-12-15": {
+      "store": "central-coop",
+      "kind": "overdue",
+      "title": "Central Co-op: sale ended Dec 15, no new flyer read",
+      "body": "The sale on the site ended Dec 15 and no newer flyer has been read in. The page shows: /s/Coop_Deals_2026_Dec_Flyer_West_A.pdf | SALES FOR 12.09.26 - 12.15.26.",
+      "since": "2026-12-16T18:52:57.931Z",
+      "issue": 100,
+      "notified_at": "2026-12-16T18:53:06.604Z"
+    }
+  },
   "resolved": []
 }
