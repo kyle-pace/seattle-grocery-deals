@@ -276,12 +276,12 @@
     {
       "store": "seafood-city",
       "status": "full",
-      "valid_from": "2026-12-10",
-      "valid_through": "2026-12-16",
+      "valid_from": "2026-12-17",
+      "valid_through": "2026-12-23",
       "links": [
         {
           "label": "Seattle weekly ad poster",
-          "url": "https://cdn.localexpress.io/img/JyeicWbpavIiO2Ln1Wl2clRw9lbnLldWYTNUN1J1caBtQFOwavIkM2Zh1WBnauU=0nIn.jpg"
+          "url": "https://cdn.localexpress.io/img/JyeicWbpavIiO2Ln1Wl2clRw9lbnLldWYENOB1dHeG5nBFSDavUmU2Zh1WBnauU=0nIn.jpg"
         },
         {
           "label": "Seattle weekly ad page",
@@ -4010,347 +4010,6 @@
       "member_price": false,
       "valid_through": "2026-12-17",
       "notes": "255 g and 360 g"
-    },
-    {
-      "store": "seafood-city",
-      "item": "King Crab Clusters",
-      "item_key": null,
-      "category": "seafood",
-      "price": 29.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 29.99,
-        "per": "lb"
-      },
-      "regular_price": 39.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Magnolia Evaporated Milk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.99,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Preserved Value 4 Pack",
-      "item_key": null,
-      "category": "pantry",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.99,
-        "per": "lb"
-      },
-      "regular_price": 10.99,
-      "percent_off": 18,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop. Per 4 pack"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Magnolia Sweetened Condensed Milk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 14,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.56,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Eggroll Bite Size, assorted",
-      "item_key": null,
-      "category": "frozen",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.5,
-        "per": "lb"
-      },
-      "regular_price": 16.99,
-      "percent_off": 24,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop. Lumpia Shanghai"
-    },
-    {
-      "store": "seafood-city",
-      "item": "MP Hotdogs Chicken & Pork, assorted",
-      "item_key": null,
-      "category": "meat",
-      "price": 8,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4,
-        "per": "lb"
-      },
-      "regular_price": 11.98,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Was $5.99 each; must buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Magnolia Siopao Asado, chicken or pork",
-      "item_key": null,
-      "category": "frozen",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 20,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.39,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pork Hock",
-      "item_key": "pork-hock",
-      "category": "meat",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": 2.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Baby Spinach",
-      "item_key": null,
-      "category": "produce",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.78,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Upo",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.99,
-        "per": "lb"
-      },
-      "regular_price": 1.99,
-      "percent_off": 50,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Tropical Fruit Cocktail",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 30,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.59,
-        "per": "lb"
-      },
-      "regular_price": 4.59,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Preserved Coco Gel, assorted",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 13.23,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.02,
-        "per": "lb"
-      },
-      "regular_price": 5.98,
-      "percent_off": 16,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Was $2.99 each; must buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Coconut Cream",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 3.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 13.67,
-        "per": "lb"
-      },
-      "regular_price": 3.29,
-      "percent_off": 9,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Hotdog, cheese or regular",
-      "item_key": null,
-      "category": "meat",
-      "price": 8,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.33,
-        "per": "lb"
-      },
-      "regular_price": 11.98,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Was $5.99 each; must buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Mama Sita's Mix, assorted",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.69,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 13.52,
-        "per": "lb"
-      },
-      "regular_price": 1.99,
-      "percent_off": 15,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop",
-      "vegetarian": false
-    },
-    {
-      "store": "seafood-city",
-      "item": "Whole Cooked Green Mussel",
-      "item_key": null,
-      "category": "seafood",
-      "price": 8.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 4.5,
-        "per": "lb"
-      },
-      "regular_price": 10.99,
-      "percent_off": 18,
-      "member_price": false,
-      "valid_through": "2026-12-16",
-      "notes": "Seattle store. Price drop. Per pack"
     },
     {
       "store": "99-ranch",
@@ -14370,6 +14029,609 @@
       "member_price": false,
       "valid_through": "2026-12-22",
       "notes": ""
+    },
+    {
+      "store": "seafood-city",
+      "item": "Goldilocks Cake Slice, assorted",
+      "item_key": null,
+      "category": "bakery",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 90,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 65.47,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop. Per pack"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Tocino, chicken or pork",
+      "item_key": null,
+      "category": "meat",
+      "price": 12,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8,
+        "per": "lb"
+      },
+      "regular_price": 25.98,
+      "percent_off": 54,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $12.99 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Hotdog, cheese or regular",
+      "item_key": null,
+      "category": "meat",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.33,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $5.99 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Fisher Farm Rellenong Bangus",
+      "item_key": null,
+      "category": "frozen",
+      "price": 19.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 28.22,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 11.33,
+        "per": "lb"
+      },
+      "regular_price": 29.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop. Stuffed milkfish"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Spaghetti Sauce, Filipino style or cheesy queso",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 2.04,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $5.99 each; when you buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Japanese King Crab Clusters",
+      "item_key": null,
+      "category": "seafood",
+      "price": 29.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 29.99,
+        "per": "lb"
+      },
+      "regular_price": 39.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Eggroll Bite Size, assorted",
+      "item_key": null,
+      "category": "frozen",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.5,
+        "per": "lb"
+      },
+      "regular_price": 16.99,
+      "percent_off": 24,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop. Lumpia Shanghai"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pork Belly with Rib",
+      "item_key": "pork-belly",
+      "category": "meat",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Beef Chuck Short Rib Cubed",
+      "item_key": "beef-short-ribs",
+      "category": "meat",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Whole Cooked Dungeness Crab",
+      "item_key": "crab",
+      "category": "seafood",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 14.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Whole Cooked Lobster",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.99,
+        "per": "lb"
+      },
+      "regular_price": 19.99,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Fresh Oyster",
+      "item_key": "oysters",
+      "category": "seafood",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 14.99,
+        "per": "dozen"
+      },
+      "regular_price": 16.99,
+      "percent_off": 12,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Goldilocks Cake Slice, assorted, single",
+      "item_key": null,
+      "category": "bakery",
+      "price": 9,
+      "quantity": 4,
+      "unit": "pack",
+      "pack": {
+        "size": 90,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 11.34,
+        "per": "lb"
+      },
+      "regular_price": 10.36,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $2.59 each; must buy 4, mix and match"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Tocino VP, chicken or pork",
+      "item_key": null,
+      "category": "meat",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 24.99,
+      "percent_off": 52,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Smoked Baby Bangus",
+      "item_key": null,
+      "category": "seafood",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 11,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Gold Medal Cochinillo",
+      "item_key": null,
+      "category": "meat",
+      "price": 299.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 30,
+        "per": "lb"
+      },
+      "regular_price": 349.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop. Whole roasting pig, per each"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Goldilocks Fluffy Mamon / Ensaymada, assorted",
+      "item_key": null,
+      "category": "bakery",
+      "price": 9,
+      "quantity": 4,
+      "unit": "pack",
+      "pack": {
+        "size": 98,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.41,
+        "per": "lb"
+      },
+      "regular_price": 10.36,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $2.59 each; must buy 4, mix and match"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Goldilocks Fluffy Mamon / Ensaymada, assorted, 5 pack",
+      "item_key": null,
+      "category": "bakery",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 75,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 66.47,
+        "per": "lb"
+      },
+      "regular_price": 12.59,
+      "percent_off": 13,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop. Per pack"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Broccoli",
+      "item_key": "broccoli",
+      "category": "produce",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 75,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Long Bean (Sitaw)",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 43,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Upo",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.99,
+        "per": "lb"
+      },
+      "regular_price": 1.99,
+      "percent_off": 50,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Royal Premium Pasta, macaroni elbow or spaghetti",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 3.39,
+        "per": "lb"
+      },
+      "regular_price": 3.29,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Royal Premium Spaghetti",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 900,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 3.02,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Tropical Fruit Cocktail",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 106,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.51,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Tropical Fruit Cocktail",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 30,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.59,
+        "per": "lb"
+      },
+      "regular_price": 4.59,
+      "percent_off": 35,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Magnolia Evaporated Milk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Magnolia Sweetened Condensed Milk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.56,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Mix, assorted",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5,
+      "quantity": 4,
+      "unit": "pack",
+      "pack": {
+        "size": 30,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 18.9,
+        "per": "lb"
+      },
+      "regular_price": 6.76,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $1.69 each; must buy 4, mix and match. Calamansi, miso soup base, kamias and more",
+      "vegetarian": false
+    },
+    {
+      "store": "seafood-city",
+      "item": "MP Hotdogs Chicken & Pork, assorted",
+      "item_key": null,
+      "category": "meat",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2026-12-23",
+      "notes": "Seattle store. Was $5.99 each; must buy 2"
     }
   ]
 }
