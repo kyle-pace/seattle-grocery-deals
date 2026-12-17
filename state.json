@@ -48,14 +48,7 @@
         "Weekly-Savings-121626-PG-8"
       ],
       "seen_at": "2026-12-16T18:52:57.931Z",
-      "updated_at": "2026-12-10T08:13:38.536Z",
-      "pending": {
-        "since": "2026-12-16T18:52:57.931Z",
-        "live_before": "2026-12-09|https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-1.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-2.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-3.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-4.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-5.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-120926-PG-6.webp https://save.metropolitan-market.com/weekly-grocery-ads-coupons/|ef2c18bfa3a2",
-        "fires": 1,
-        "fired_at": "2026-12-16T18:52:57.931Z",
-        "session": "https://claude.ai/code/cse_015KDcQG1w2wFaWSH7pDKgRC"
-      }
+      "updated_at": "2026-12-17T00:53:14.921Z"
     },
     "hmart": {
       "fingerprint": "9467bafebb468a6c",
@@ -109,8 +102,8 @@
       "title": "Central Co-op: sale ended Dec 15, no new flyer read",
       "body": "The sale on the site ended Dec 15 and no newer flyer has been read in. The page shows: /s/Coop_Deals_2026_Dec_Flyer_West_A.pdf | SALES FOR 12.09.26 - 12.15.26.",
       "since": "2026-12-16T18:52:57.931Z",
-      "issue": 100,
-      "notified_at": "2026-12-16T18:53:06.604Z"
+      "notified_at": "2026-12-16T18:53:06.604Z",
+      "issue": 100
     }
   },
   "resolved": []
