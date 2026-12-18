@@ -25,14 +25,7 @@
         "SALES FOR 12.16.26 - 12.22.26"
       ],
       "seen_at": "2026-12-17T23:01:25.592Z",
-      "updated_at": "2026-12-13T14:58:55.632Z",
-      "pending": {
-        "since": "2026-12-17T23:01:25.592Z",
-        "live_before": "2026-12-02|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_A.pdf https://www.centralcoop.coop/freshdeals|da2d47ff7656",
-        "fires": 1,
-        "fired_at": "2026-12-17T23:01:25.592Z",
-        "session": "https://claude.ai/code/cse_015KDcQBp8WmuAecscmMKUQN"
-      }
+      "updated_at": "2026-12-18T02:07:26.661Z"
     },
     "smith-brothers": {
       "fingerprint": "c880fa458bfd99c9",
@@ -64,14 +57,7 @@
         "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544160290-K2X42JLRTPMW6I0YPP0O/121826+WA+HMart+Weekly_eng.jpg"
       ],
       "seen_at": "2026-12-17T23:01:25.592Z",
-      "updated_at": "2026-12-11T17:59:41.933Z",
-      "pending": {
-        "since": "2026-12-17T23:01:25.592Z",
-        "live_before": "2026-12-11|https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796941768158-A79MC9B1RRF0R0HSX01M/121126+WA+HMart+Weekly_eng.jpg https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1796941765520-0K6XIS4NDZ8I40X94MC3/121126+WA+HMart+Weekly.jpg https://www.hmartus.com/weekly-sale-wa|331b98d6c447",
-        "fires": 1,
-        "fired_at": "2026-12-17T23:01:25.592Z",
-        "session": "https://claude.ai/code/cse_015KDcQBp8WmuAecscmMKUQN"
-      }
+      "updated_at": "2026-12-18T02:07:26.661Z"
     },
     "99-ranch": {
       "fingerprint": "3216fdfd9d6f469a",
@@ -91,21 +77,35 @@
       "updated_at": "2026-12-12T09:25:49.136Z"
     },
     "viet-wah": {
-      "fingerprint": "160ff12189e5c0ce",
+      "fingerprint": "7979d02a061431d9",
       "matches": [
         "single-post/weekly-ad-dec-11-17-2026",
-        "single-post/weekly-ad-dec-4-10-2026"
+        "single-post/weekly-ad-dec-18-24-2026"
       ],
-      "seen_at": "2026-12-11T17:59:41.933Z",
-      "updated_at": "2026-12-12T09:25:49.136Z"
+      "seen_at": "2026-12-18T02:07:26.661Z",
+      "updated_at": "2026-12-12T09:25:49.136Z",
+      "pending": {
+        "since": "2026-12-18T02:07:26.661Z",
+        "live_before": "2026-12-11|https://static.wixstatic.com/media/d268df_e9550772cf5c43e2bd7b160aabc378a0~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-11-17-2026|1fdb5e4c7d58",
+        "fires": 1,
+        "fired_at": "2026-12-18T02:07:26.661Z",
+        "session": "https://claude.ai/code/cse_015KDcQDi6BAnKyhmEAjWAY5"
+      }
     },
     "asian-family-market": {
-      "fingerprint": "729b18169bb5e0b3",
+      "fingerprint": "0055f1f907b3879c",
       "matches": [
-        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-24\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/ed236420d6b043acae64d9884a083691_pms.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/5e2f0878f9fc76a312013ad252ebd979_sea_geo_.png\",\"display_order\":1}]"
+        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-30\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/aa45e053b4d0fb1859ca255b02fbd990_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/9d0b039a820be6bc7b1bd10d1fe98b35_pms_.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/f82e313782aa900fc751b034c3f338f7_sea_geo_2.png\",\"display_order\":2}]"
       ],
-      "seen_at": "2026-12-11T17:59:41.933Z",
-      "updated_at": "2026-12-12T09:25:49.136Z"
+      "seen_at": "2026-12-18T02:07:26.661Z",
+      "updated_at": "2026-12-12T09:25:49.136Z",
+      "pending": {
+        "since": "2026-12-18T02:07:26.661Z",
+        "live_before": "2026-12-11|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/ed236420d6b043acae64d9884a083691_pms.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/5e2f0878f9fc76a312013ad252ebd979_sea_geo_.png|6ec0fd78ab68",
+        "fires": 1,
+        "fired_at": "2026-12-18T02:07:26.661Z",
+        "session": "https://claude.ai/code/cse_015KDcQDi6BAnKyhmEAjWAY5"
+      }
     }
   },
   "reports": {},
