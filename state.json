@@ -74,14 +74,7 @@
         "img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg"
       ],
       "seen_at": "2026-12-18T08:07:52.218Z",
-      "updated_at": "2026-12-12T09:25:49.136Z",
-      "pending": {
-        "since": "2026-12-18T08:07:52.218Z",
-        "live_before": "2026-12-11|https://img.awsprod.99ranch.com/e88978d6e2014656976b217354f7d174.jpeg https://img.awsprod.99ranch.com/1252be0375814dbf9ec2a1785074f72a.jpeg https://img.awsprod.99ranch.com/a9878bbaa1fe46b8afbd7c910fbc2708.jpeg https://img.awsprod.99ranch.com/0eb19839d4e74665abbdfa330331c2d3.jpeg https://img.awsprod.99ranch.com/59d5fbf5bbf847aea6735f0cf74cbc3b.jpeg https://img.awsprod.99ranch.com/c123d5dd04004ce8a884606dd9259c01.jpeg https://img.awsprod.99ranch.com/7a18dfb14479447e9b46c317a720064d.jpeg https://img.awsprod.99ranch.com/afb7d8e991e74dc8a5367008db10f5ec.jpeg https://img.awsprod.99ranch.com/153519247e324c299962788fc795e753.jpeg https://img.awsprod.99ranch.com/3a36f34f77114f3cbea465ed8d7220bc.jpeg https://www.99ranch.com/stores/promotions/1791|28d79ca92ea8",
-        "fires": 1,
-        "fired_at": "2026-12-18T08:07:52.218Z",
-        "session": "https://claude.ai/code/cse_015KDcQDY7eyUnqQdwWEScLg"
-      }
+      "updated_at": "2026-12-18T15:16:45.490Z"
     },
     "viet-wah": {
       "fingerprint": "7979d02a061431d9",
