@@ -140,7 +140,7 @@ The settings are in `config/criteria.json`. Every item gets a tier:
 
 ## 8. Store notes
 
-- **Lam's:** two images. One covers the Seattle store only; the other covers both Seattle and Tukwila. For items only on the combined image, add this note: "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila." If the images still show last week's dates, the flyer is `stale`.
+- **Lam's:** three images. One covers the Seattle store only, the Weekly Sale covers both Seattle and Tukwila, and the Filipino Sale is the Tukwila store only (note those items "Tukwila store only"). For items only on the combined image, add this note: "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila." If the images still show last week's dates, the flyer is `stale`.
 - **H Mart:** meat and produce prices often end Monday. Set those items' `valid_through` and say so in the flyer note.
 - **Smith Brothers:** a two-week delivery cycle, so its items can appear in two weeks.
 - **Central Co-op:** often keeps old dates for weeks. Mark it `stale` when the dates are wrong.

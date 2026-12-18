@@ -3,28 +3,27 @@
   "flyers": [
     {
       "store": "lams",
-      "status": "stale",
-      "valid_from": "2026-12-11",
-      "valid_through": "2026-12-17",
+      "status": "full",
+      "valid_from": "2026-12-18",
+      "valid_through": "2026-12-24",
       "links": [
         {
           "label": "Seattle Store Sale",
-          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/934775842_1628675208550701_8664607710295337189_n.jpg"
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/972154594_4436448699941781_2588084703603095494_n.jpg"
         },
         {
           "label": "Weekly Sale both stores",
-          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/929522391_1204559571998362_6141913309753476104_n.jpg"
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/795c8488-f4d2-4a85-892f-a44aa8470e98-scaled.jpg"
         },
         {
           "label": "Tukwila Filipino Sale",
-          "url": "https://www.lamsseafood.com/wp-content/uploads/2025/04/929522587_1870599264094161_5933176197617936381_n.jpg"
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2025/04/937817534_2459640924773903_1113161305844076049_n.jpg"
         },
         {
           "label": "Flyer page",
           "url": "https://lamsseafood.com/specials"
         }
-      ],
-      "note": "The flyer that ended 2026-12-17 is the latest one read; waiting for the next one."
+      ]
     },
     {
       "store": "uwajimaya",
@@ -12344,6 +12343,792 @@
       "member_price": false,
       "valid_through": "2026-12-24",
       "notes": "Holiday gift page, Dec 11 to 24. 10 x 3.52 oz"
+    },
+    {
+      "store": "lams",
+      "item": "Ajinomoto MSG (M) Bag",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LKK Premium Soy Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.11,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "AD UHT Coconut Milk, large",
+      "item_key": "coconut-milk",
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "l"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "WC Egg Roll Shell, 25 pcs",
+      "item_key": null,
+      "category": "frozen",
+      "price": 1.89,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.75,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Onion, Green",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.69,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.69,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Yam, Sticky Purple",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Orange, Song Hy/Blue Jay",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.19,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.19,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Whole Durian, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Beef Back Rib",
+      "item_key": "beef-ribs",
+      "category": "meat",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Catfish Fresh",
+      "item_key": "catfish",
+      "category": "seafood",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Golden Pompano, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 5.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Frozen. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Golden Pompano, fresh",
+      "item_key": null,
+      "category": "seafood",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Oysters Jar Fresh",
+      "item_key": "oysters",
+      "category": "seafood",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Stewing Chicken",
+      "item_key": "chicken-stewing",
+      "category": "meat",
+      "price": 2.09,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.09,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chin Su Fish Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 500,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 6.58,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "TAS Young Coconut Strip",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.63,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Vina Condensed Cream",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13.4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.02,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Maggi Soy Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 700,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 4.7,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "MF Beef Tendon Ball",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.44,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Vegan Flat Dumpling",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18.52,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.17,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Vegan Dumpling (Banh Bot Loc)",
+      "item_key": null,
+      "category": "frozen",
+      "price": 7.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15.87,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.55,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Sticky Rice Corn",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10.58,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LAL Fz Chinese Donut",
+      "item_key": null,
+      "category": "frozen",
+      "price": 3.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.16,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "SOF Fresh Noodle (Banh Pho Tuoi)",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Basil, Fresh Thai",
+      "item_key": null,
+      "category": "produce",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Onion, Yellow",
+      "item_key": "onions-yellow",
+      "category": "produce",
+      "price": 0.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Lime",
+      "item_key": "limes",
+      "category": "produce",
+      "price": 0.59,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.59,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pear, Singo 3 ct pack",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 2,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "30-40 HO White Shrimp, fresh",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Head on. On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "30-40 HO White Shrimp, 4 lb box, frozen",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 15.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Head on. Frozen. On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "26-30 White Shrimp Fz BR, 1.5 lb bag",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 5.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Headless, shell on. Frozen. On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Oyster Live, large/small, 2 dozen bag",
+      "item_key": "oysters",
+      "category": "seafood",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 9.49,
+        "per": "dozen"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Beef Flank Meat",
+      "item_key": null,
+      "category": "meat",
+      "price": 8.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Beef Tendon",
+      "item_key": null,
+      "category": "meat",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pork Feet",
+      "item_key": "pork-feet",
+      "category": "meat",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pork Leg Ham Boneless",
+      "item_key": "pork-leg",
+      "category": "meat",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chicken Jumbo Wing",
+      "item_key": "chicken-wings",
+      "category": "meat",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "QH Pork Sausage (Nem Nuong)",
+      "item_key": null,
+      "category": "frozen",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "On the flyer covering both the Seattle and Tukwila stores, so it may only be at Tukwila. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "LC Sandwich Spread, large",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 470,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 9.55,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Tukwila store only. While supplies last"
     }
   ]
 }

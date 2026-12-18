@@ -20,9 +20,9 @@
       "flyer_format": "images",
       "representative_location": "Seattle (International District) store",
       "how_to_read": [
-        "Two flyer images on the specials page. Read both in full.",
+        "Three flyer images on the specials page (Seattle's Weekly Special, Weekly Sale, Filipino Sale). Read all three in full.",
         "Check the printed date on each image. On Friday morning the page sometimes still shows last week's flyer; if so, mark the flyer stale.",
-        "One image is the Seattle store only; the other covers both the Seattle and Tukwila stores. Items only on the combined image get a note saying they may only be at Tukwila.",
+        "One image is the Seattle store only; the Weekly Sale covers both the Seattle and Tukwila stores; the Filipino Sale is the Tukwila store only. Items only on the combined image get a note saying they may only be at Tukwila; items only on the Filipino Sale get \"Tukwila store only\".",
         "Every item is while supplies last."
       ],
       "watch": {
