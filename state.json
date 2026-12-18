@@ -1,14 +1,20 @@
 {
   "stores": {
     "lams": {
-      "fingerprint": "111c3fa9df38445c",
+      "fingerprint": "61e6e5fc2a275d56",
       "matches": [
-        "wp-content/uploads/2019/06/929522391_1204559571998362_6141913309753476104_n.jpg",
-        "wp-content/uploads/2019/06/934775842_1628675208550701_8664607710295337189_n.jpg",
-        "wp-content/uploads/2025/04/929522587_1870599264094161_5933176197617936381_n.jpg"
+        "wp-content/uploads/2019/06/972154594_4436448699941781_2588084703603095494_n.jpg",
+        "wp-content/uploads/2025/04/937817534_2459640924773903_1113161305844076049_n.jpg"
       ],
-      "seen_at": "2026-12-12T09:25:49.136Z",
-      "updated_at": "2026-12-13T01:30:39.809Z"
+      "seen_at": "2026-12-18T20:00:18.425Z",
+      "updated_at": "2026-12-13T01:30:39.809Z",
+      "pending": {
+        "since": "2026-12-18T20:00:18.425Z",
+        "live_before": "2026-12-11|https://www.lamsseafood.com/wp-content/uploads/2019/06/934775842_1628675208550701_8664607710295337189_n.jpg https://www.lamsseafood.com/wp-content/uploads/2019/06/929522391_1204559571998362_6141913309753476104_n.jpg https://www.lamsseafood.com/wp-content/uploads/2025/04/929522587_1870599264094161_5933176197617936381_n.jpg https://lamsseafood.com/specials|4f53cda18c2b",
+        "fires": 1,
+        "fired_at": "2026-12-18T20:00:18.425Z",
+        "session": "https://claude.ai/code/cse_015KDcQBjkqppN1zb3b7Py6c"
+      }
     },
     "uwajimaya": {
       "fingerprint": "cc1e062f770c6e42",
@@ -95,6 +101,16 @@
     }
   },
   "reports": {},
-  "alerts": {},
+  "alerts": {
+    "overdue:tnt:2026-12-17": {
+      "store": "tnt",
+      "kind": "overdue",
+      "title": "T&T Supermarket: sale ended Dec 17, no new flyer read",
+      "body": "The sale on the site ended Dec 17 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
+      "since": "2026-12-18T20:00:18.425Z",
+      "issue": 101,
+      "notified_at": "2026-12-18T20:00:29.346Z"
+    }
+  },
   "resolved": []
 }
