@@ -60,21 +60,28 @@
       "updated_at": "2026-12-18T02:07:26.661Z"
     },
     "99-ranch": {
-      "fingerprint": "3216fdfd9d6f469a",
+      "fingerprint": "f9b3f7b64a9fab3b",
       "matches": [
-        "img.awsprod.99ranch.com/0eb19839d4e74665abbdfa330331c2d3.jpeg",
-        "img.awsprod.99ranch.com/1252be0375814dbf9ec2a1785074f72a.jpeg",
-        "img.awsprod.99ranch.com/153519247e324c299962788fc795e753.jpeg",
-        "img.awsprod.99ranch.com/3a36f34f77114f3cbea465ed8d7220bc.jpeg",
-        "img.awsprod.99ranch.com/59d5fbf5bbf847aea6735f0cf74cbc3b.jpeg",
-        "img.awsprod.99ranch.com/7a18dfb14479447e9b46c317a720064d.jpeg",
-        "img.awsprod.99ranch.com/a9878bbaa1fe46b8afbd7c910fbc2708.jpeg",
-        "img.awsprod.99ranch.com/afb7d8e991e74dc8a5367008db10f5ec.jpeg",
-        "img.awsprod.99ranch.com/c123d5dd04004ce8a884606dd9259c01.jpeg",
-        "img.awsprod.99ranch.com/e88978d6e2014656976b217354f7d174.jpeg"
+        "img.awsprod.99ranch.com/04c776d4fc91427daa3b09dd4da4df4d.jpeg",
+        "img.awsprod.99ranch.com/1bab2162cfd543db91bea7fe7de51ad0.jpeg",
+        "img.awsprod.99ranch.com/320f00bb6a9c4c57a12894b0173b3083.jpeg",
+        "img.awsprod.99ranch.com/4e77cd54cdff47bb88ffa3abf635ac48.jpeg",
+        "img.awsprod.99ranch.com/5dd15008539a4edf97be320dec3149f1.jpeg",
+        "img.awsprod.99ranch.com/6fe0a88a7082416e83c757306545b942.jpeg",
+        "img.awsprod.99ranch.com/8102c5e82c1047ae93150b408d5e5146.jpeg",
+        "img.awsprod.99ranch.com/a1f70b3e9cbc4597bfc0cc334c018d28.jpeg",
+        "img.awsprod.99ranch.com/b6870863db4f4b55813746ea75715531.jpeg",
+        "img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg"
       ],
-      "seen_at": "2026-12-11T17:59:41.933Z",
-      "updated_at": "2026-12-12T09:25:49.136Z"
+      "seen_at": "2026-12-18T08:07:52.218Z",
+      "updated_at": "2026-12-12T09:25:49.136Z",
+      "pending": {
+        "since": "2026-12-18T08:07:52.218Z",
+        "live_before": "2026-12-11|https://img.awsprod.99ranch.com/e88978d6e2014656976b217354f7d174.jpeg https://img.awsprod.99ranch.com/1252be0375814dbf9ec2a1785074f72a.jpeg https://img.awsprod.99ranch.com/a9878bbaa1fe46b8afbd7c910fbc2708.jpeg https://img.awsprod.99ranch.com/0eb19839d4e74665abbdfa330331c2d3.jpeg https://img.awsprod.99ranch.com/59d5fbf5bbf847aea6735f0cf74cbc3b.jpeg https://img.awsprod.99ranch.com/c123d5dd04004ce8a884606dd9259c01.jpeg https://img.awsprod.99ranch.com/7a18dfb14479447e9b46c317a720064d.jpeg https://img.awsprod.99ranch.com/afb7d8e991e74dc8a5367008db10f5ec.jpeg https://img.awsprod.99ranch.com/153519247e324c299962788fc795e753.jpeg https://img.awsprod.99ranch.com/3a36f34f77114f3cbea465ed8d7220bc.jpeg https://www.99ranch.com/stores/promotions/1791|28d79ca92ea8",
+        "fires": 1,
+        "fired_at": "2026-12-18T08:07:52.218Z",
+        "session": "https://claude.ai/code/cse_015KDcQDY7eyUnqQdwWEScLg"
+      }
     },
     "viet-wah": {
       "fingerprint": "7979d02a061431d9",
@@ -83,14 +90,7 @@
         "single-post/weekly-ad-dec-18-24-2026"
       ],
       "seen_at": "2026-12-18T02:07:26.661Z",
-      "updated_at": "2026-12-12T09:25:49.136Z",
-      "pending": {
-        "since": "2026-12-18T02:07:26.661Z",
-        "live_before": "2026-12-11|https://static.wixstatic.com/media/d268df_e9550772cf5c43e2bd7b160aabc378a0~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-11-17-2026|1fdb5e4c7d58",
-        "fires": 1,
-        "fired_at": "2026-12-18T02:07:26.661Z",
-        "session": "https://claude.ai/code/cse_015KDcQDi6BAnKyhmEAjWAY5"
-      }
+      "updated_at": "2026-12-18T08:07:52.218Z"
     },
     "asian-family-market": {
       "fingerprint": "0055f1f907b3879c",
@@ -98,14 +98,7 @@
         "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-30\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/aa45e053b4d0fb1859ca255b02fbd990_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/9d0b039a820be6bc7b1bd10d1fe98b35_pms_.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/f82e313782aa900fc751b034c3f338f7_sea_geo_2.png\",\"display_order\":2}]"
       ],
       "seen_at": "2026-12-18T02:07:26.661Z",
-      "updated_at": "2026-12-12T09:25:49.136Z",
-      "pending": {
-        "since": "2026-12-18T02:07:26.661Z",
-        "live_before": "2026-12-11|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/ed236420d6b043acae64d9884a083691_pms.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/5e2f0878f9fc76a312013ad252ebd979_sea_geo_.png|6ec0fd78ab68",
-        "fires": 1,
-        "fired_at": "2026-12-18T02:07:26.661Z",
-        "session": "https://claude.ai/code/cse_015KDcQDi6BAnKyhmEAjWAY5"
-      }
+      "updated_at": "2026-12-18T08:07:52.218Z"
     }
   },
   "reports": {},
