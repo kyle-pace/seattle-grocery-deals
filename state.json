@@ -27,12 +27,19 @@
       "updated_at": "2026-12-18T02:07:26.661Z"
     },
     "smith-brothers": {
-      "fingerprint": "c880fa458bfd99c9",
+      "fingerprint": "111cdd9e3be2fee7",
       "matches": [
-        "Enjoy these discounts 12/14 - 12/24"
+        "Enjoy these discounts 12/21 - 12/24"
       ],
-      "seen_at": "2026-12-13T14:58:55.632Z",
-      "updated_at": "2026-12-14T05:35:52.611Z"
+      "seen_at": "2026-12-19T08:33:34.335Z",
+      "updated_at": "2026-12-14T05:35:52.611Z",
+      "pending": {
+        "since": "2026-12-19T08:33:34.335Z",
+        "live_before": "2026-12-14|https://www.smithbrothersfarms.com/on-special|3319f636489f",
+        "fires": 1,
+        "fired_at": "2026-12-19T08:33:34.335Z",
+        "session": "https://claude.ai/code/cse_015KDcQDrA7VEfEpZEC1QXnn"
+      }
     },
     "met-market": {
       "fingerprint": "04e8fd42315ca64b",
