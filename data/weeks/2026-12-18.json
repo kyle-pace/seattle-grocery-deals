@@ -175,36 +175,31 @@
     },
     {
       "store": "tnt",
-      "status": "stale",
-      "valid_from": "2026-12-11",
-      "valid_through": "2026-12-17",
+      "status": "full",
+      "valid_from": "2026-12-18",
+      "valid_through": "2026-12-24",
       "links": [
         {
           "label": "Page 1",
-          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p1_121126_2.jpg"
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p1_121826.jpg"
         },
         {
           "label": "Page 2",
-          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p2_121126_2.jpg"
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p2_121826_2.jpg"
         },
         {
           "label": "Page 3",
-          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p3_121126_2.jpg"
-        },
-        {
-          "label": "Rewards member page",
-          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/r/e/reward-washington-_member_poster_121126_2.jpg"
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-wsp_p3_121826_2.jpg"
         },
         {
           "label": "Filipino and Vietnamese page",
-          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-fnv-weekly-flyer_121126_2.jpg"
+          "url": "https://www.tntsupermarket.us/media/rewards_store_flyer/images/u/s/us-washington-fnv-weekly-flyer_121826_2.jpg"
         },
         {
           "label": "Flyer page",
           "url": "https://www.tntsupermarket.us/eng/store-flyer"
         }
-      ],
-      "note": "The flyer that ended 2026-12-17 is the latest one read; waiting for the next one."
+      ]
     },
     {
       "store": "99-ranch",
@@ -13129,6 +13124,1449 @@
       "member_price": false,
       "valid_through": "2026-12-24",
       "notes": "Home delivery add-on"
+    },
+    {
+      "store": "tnt",
+      "item": "Vanilla Kaki Persimmon (California)",
+      "item_key": "persimmons",
+      "category": "produce",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.24,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop. New crop"
+    },
+    {
+      "store": "tnt",
+      "item": "Winter Melon",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.78,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.78,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop"
+    },
+    {
+      "store": "tnt",
+      "item": "Black Tiger Prawns (Previously Frozen, Headless, 13/15)",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 13.96,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 13.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop"
+    },
+    {
+      "store": "tnt",
+      "item": "Greenland Turbot Steak (Frozen)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 11.96,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 11.96,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop"
+    },
+    {
+      "store": "tnt",
+      "item": "Beef Shank (Fresh, Boneless)",
+      "item_key": "beef-shank",
+      "category": "meat",
+      "price": 6.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop. No extra service"
+    },
+    {
+      "store": "tnt",
+      "item": "Tru Gourmet Beijing Style Marinated Duck (Frozen)",
+      "item_key": null,
+      "category": "meat",
+      "price": 20.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 6.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop. T&T exclusive"
+    },
+    {
+      "store": "tnt",
+      "item": "T&T Calrose Rice",
+      "item_key": "rice-medium-grain",
+      "category": "pantry",
+      "price": 10.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop"
+    },
+    {
+      "store": "tnt",
+      "item": "T&T Frozen Udon",
+      "item_key": "udon",
+      "category": "frozen",
+      "price": 7.49,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 1.25,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 1.36,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop. Or $3.99 each"
+    },
+    {
+      "store": "tnt",
+      "item": "TC Foods Stuffed Pie, selected",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, price drop",
+      "vegetarian": false
+    },
+    {
+      "store": "tnt",
+      "item": "T&T Wild Sea Cucumber, split or whole",
+      "item_key": null,
+      "category": "seafood",
+      "price": 52.97,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 454,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 52.92,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, Winter Joy. Split $52.97, whole $64.97"
+    },
+    {
+      "store": "tnt",
+      "item": "Prince of Peace American Ginseng, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 28.87,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 153.97,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, Winter Joy. $28.87 for 3 oz to $35.87 for 8 oz"
+    },
+    {
+      "store": "tnt",
+      "item": "Honma Tsukisamu Anpan",
+      "item_key": null,
+      "category": "bakery",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.46,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.14,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, Winter Joy"
+    },
+    {
+      "store": "tnt",
+      "item": "Mipopo Fermented Glutinous Rice",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 900,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.01,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 1, Winter Solstice"
+    },
+    {
+      "store": "tnt",
+      "item": "Navel Orange (California)",
+      "item_key": "oranges-navel",
+      "category": "produce",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Green Grape (Seedless)",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Kirin Fruit",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Yulu Hon Pear",
+      "item_key": "pears",
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Siam Red Ruby Pomelo",
+      "item_key": "pomelo",
+      "category": "produce",
+      "price": 6.28,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.28,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Hunnyz Apple",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 1.68,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Shanghai Bok Choy Sprout",
+      "item_key": "bok-choy",
+      "category": "produce",
+      "price": 1.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Gai Lan Junior",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Er Choy",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.68,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Long Hot Pepper",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Fresh Cauliflower",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.68,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Chinese Yam",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Mahogany Clam, live",
+      "item_key": "clams",
+      "category": "seafood",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-21",
+      "notes": "Page 2. 4 days only, Dec 18 to 21. No extra service"
+    },
+    {
+      "store": "tnt",
+      "item": "Lobster, live, A grade (1.5 to 2 lb each)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-21",
+      "notes": "Page 2. 4 days only, Dec 18 to 21. No extra service"
+    },
+    {
+      "store": "tnt",
+      "item": "Goby Fish, live",
+      "item_key": null,
+      "category": "seafood",
+      "price": 28.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 28.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-21",
+      "notes": "Page 2. 4 days only, Dec 18 to 21. By air"
+    },
+    {
+      "store": "tnt",
+      "item": "Mud Crab, live",
+      "item_key": "crab",
+      "category": "seafood",
+      "price": 29.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 29.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-21",
+      "notes": "Page 2. 4 days only, Dec 18 to 21. No extra service. By air"
+    },
+    {
+      "store": "tnt",
+      "item": "Atlantic Salmon Steak (Fresh)",
+      "item_key": "salmon-atlantic",
+      "category": "seafood",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 9.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Striped Bass (Fresh)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-21",
+      "notes": "Page 2. 4 days only, Dec 18 to 21"
+    },
+    {
+      "store": "tnt",
+      "item": "Chicken Wing Value Pack (Fresh)",
+      "item_key": "chicken-wings",
+      "category": "meat",
+      "price": 1.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-21",
+      "notes": "Page 2. 4 days only, Dec 18 to 21"
+    },
+    {
+      "store": "tnt",
+      "item": "Cherry Blossom Pork Side Rib (Fresh)",
+      "item_key": null,
+      "category": "meat",
+      "price": 5.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2. T&T exclusive"
+    },
+    {
+      "store": "tnt",
+      "item": "RWA Pork Belly (Fresh)",
+      "item_key": "pork-belly",
+      "category": "meat",
+      "price": 6.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2. T&T exclusive"
+    },
+    {
+      "store": "tnt",
+      "item": "Tru Gourmet Seasoned Ground Pork With Preserved Vegetables (Frozen)",
+      "item_key": null,
+      "category": "meat",
+      "price": 8.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 454,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 8.87,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2. T&T exclusive"
+    },
+    {
+      "store": "tnt",
+      "item": "T&T Lamb Sliced Rolls (Frozen)",
+      "item_key": null,
+      "category": "meat",
+      "price": 11.88,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 11.88,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Angus Beef Rib Eye Steak (Fresh)",
+      "item_key": "beef-steak",
+      "category": "meat",
+      "price": 22.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 22.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "Okamoto Weipa Ramen",
+      "item_key": null,
+      "category": "pantry",
+      "price": 12.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 546,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.7,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 2"
+    },
+    {
+      "store": "tnt",
+      "item": "T&T 3 Minute Noodles, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3, bonus offer. Buy 1, add $1 to get a T&T Sweet Soybean Sauce (14.1 oz)"
+    },
+    {
+      "store": "tnt",
+      "item": "Surasang Sliced Rice Cake",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.43,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.13,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3, bonus offer. Buy 1, get a Surasang Rice Cake Stick (1.43 lb) free"
+    },
+    {
+      "store": "tnt",
+      "item": "T&T Spicy Soybean Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.97,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14.1,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.37,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "T&T Organic Konjac Yam Noodles, thick or regular",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.49,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 9.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.78,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $1.99 each"
+    },
+    {
+      "store": "tnt",
+      "item": "Shuanghui Fish Sausage",
+      "item_key": null,
+      "category": "seafood",
+      "price": 6.99,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 3.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $4.99 each"
+    },
+    {
+      "store": "tnt",
+      "item": "Lee Kum Kee Supreme 1st Draw Soy Sauce, original or less sodium",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.87,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.61,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "Haidilao Hotpot Base, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.47,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 110,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 13.34,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $3.97 each"
+    },
+    {
+      "store": "tnt",
+      "item": "Kagetsu Arashi Rich Tonkotsu Soy Ramen (4 servings)",
+      "item_key": null,
+      "category": "pantry",
+      "price": 15.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 524,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 13.75,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "Baker Lee Egg Crust Toast, selected",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.99,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 300,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 4.53,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $3.49 each"
+    },
+    {
+      "store": "tnt",
+      "item": "Goosun Original Preserved or Salted Duck Egg",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 375,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 3.62,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "Beijing Yogurt Multipack, original or caramel",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 14.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 46.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.12,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "Sunrise Soy Milk Sweetened",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 8.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3.95,
+        "unit": "l"
+      },
+      "unit_price": {
+        "value": 2.15,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Printed as Sunrise Soy Drink Sweetened"
+    },
+    {
+      "store": "tnt",
+      "item": "Nature's Soy Fried Bean Curd Roll",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 19.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "Jongga Korean Kimchi",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1200,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.64,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "San Sui Pork and Shrimp Mini Dumplings with Mushrooms",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3"
+    },
+    {
+      "store": "tnt",
+      "item": "Chef Shuo Braised Delicacies, selected",
+      "item_key": null,
+      "category": "meat",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14.01,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.11,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. $7.98 to $16.99 by size, 14.01 oz to 32 oz"
+    },
+    {
+      "store": "tnt",
+      "item": "Red Bean Coconut Bread",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Per pack"
+    },
+    {
+      "store": "tnt",
+      "item": "Ube Multigrain Cream Cheese Bread",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 11.99,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.34,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Per box"
+    },
+    {
+      "store": "tnt",
+      "item": "Ube Basque Cheesecake (8 in)",
+      "item_key": null,
+      "category": "bakery",
+      "price": 49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 42.3,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.53,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Per box"
+    },
+    {
+      "store": "tnt",
+      "item": "Ube Basque Cheesecake Slice",
+      "item_key": null,
+      "category": "bakery",
+      "price": 19,
+      "quantity": 4,
+      "unit": "pack",
+      "pack": {
+        "size": 4.2,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 18.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $5.50 per box"
+    },
+    {
+      "store": "tnt",
+      "item": "Fresh Strawberry Banana Crepe Cake",
+      "item_key": null,
+      "category": "bakery",
+      "price": 11,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 6.7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 13.13,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $6 per box"
+    },
+    {
+      "store": "tnt",
+      "item": "Holiday Amla Pouch Cake",
+      "item_key": null,
+      "category": "bakery",
+      "price": 8.5,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 4.23,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 16.08,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $4.50 per box"
+    },
+    {
+      "store": "tnt",
+      "item": "One-Bite Pastry (Pineapple)",
+      "item_key": null,
+      "category": "bakery",
+      "price": 10,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 10,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3. Or $5.50 per box"
+    },
+    {
+      "store": "tnt",
+      "item": "Crispy Sesame Ball (Red Bean)",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 1.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Page 3, kitchen. Per box"
+    },
+    {
+      "store": "tnt",
+      "item": "Small Taro",
+      "item_key": "taro",
+      "category": "produce",
+      "price": 1.68,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "tnt",
+      "item": "Longan",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "tnt",
+      "item": "Sarangani Bay Milkfish Belly Marinated (Frozen)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 11.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 13.59,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "tnt",
+      "item": "Yellow Stripe Scad, Salay Salay (Frozen)",
+      "item_key": null,
+      "category": "seafood",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.9,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "tnt",
+      "item": "Cherry Blossom Pork Butt (Fresh, Boneless)",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 4.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page. T&T exclusive"
+    },
+    {
+      "store": "tnt",
+      "item": "Cherry Blossom Pork Front Foot Cut (Frozen)",
+      "item_key": null,
+      "category": "meat",
+      "price": 8.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.44,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page. T&T exclusive"
+    },
+    {
+      "store": "tnt",
+      "item": "Ligo Luncheon Meat",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.67,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.56,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "tnt",
+      "item": "Red Boat Fish Sauce 40°N",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8.27,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.78,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page"
+    },
+    {
+      "store": "tnt",
+      "item": "Ligo Sardines in Tomato Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.27,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 155,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 3.32,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-24",
+      "notes": "Filipino and Vietnamese page. Or $1.49 each"
     }
   ]
 }
