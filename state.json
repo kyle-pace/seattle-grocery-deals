@@ -94,16 +94,6 @@
     }
   },
   "reports": {},
-  "alerts": {
-    "overdue:tnt:2026-12-17": {
-      "store": "tnt",
-      "kind": "overdue",
-      "title": "T&T Supermarket: sale ended Dec 17, no new flyer read",
-      "body": "The sale on the site ended Dec 17 and no newer flyer has been read in. This store is read from a desktop browser, so its new flyer may be up and waiting.",
-      "since": "2026-12-18T20:00:18.425Z",
-      "notified_at": "2026-12-18T20:00:29.346Z",
-      "issue": 101
-    }
-  },
+  "alerts": {},
   "resolved": []
 }
