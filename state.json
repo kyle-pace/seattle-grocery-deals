@@ -34,7 +34,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-22T14:33:44.189Z",
+      "error_at": "2026-12-22T20:31:08.866Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -97,6 +97,16 @@
     }
   },
   "reports": {},
-  "alerts": {},
+  "alerts": {
+    "watch:smith-brothers": {
+      "store": "smith-brothers",
+      "kind": "watch",
+      "title": "Smith Brothers Farms: the flyer watcher can't read its page",
+      "body": "Since 2026-12-22 14:33 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
+      "since": "2026-12-22T20:31:08.866Z",
+      "issue": 103,
+      "notified_at": "2026-12-22T20:31:15.608Z"
+    }
+  },
   "resolved": []
 }
