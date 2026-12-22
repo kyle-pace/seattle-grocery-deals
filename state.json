@@ -32,7 +32,10 @@
         "Enjoy these discounts 12/21 - 12/24"
       ],
       "seen_at": "2026-12-19T08:33:34.335Z",
-      "updated_at": "2026-12-19T14:36:03.767Z"
+      "updated_at": "2026-12-19T14:36:03.767Z",
+      "error": "the pattern matched nothing (page layout may have changed)",
+      "error_at": "2026-12-22T14:33:44.189Z",
+      "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
       "fingerprint": "04e8fd42315ca64b",
