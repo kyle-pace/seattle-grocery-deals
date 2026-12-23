@@ -17,7 +17,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-23T14:50:38.605Z",
+      "error_at": "2026-12-23T20:35:32.473Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -37,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-23T14:50:38.605Z",
+      "error_at": "2026-12-23T20:35:32.473Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -53,14 +53,7 @@
         "Weekly-Savings-122326-PG-8"
       ],
       "seen_at": "2026-12-23T14:50:38.605Z",
-      "updated_at": "2026-12-17T00:53:14.921Z",
-      "pending": {
-        "since": "2026-12-23T14:50:38.605Z",
-        "live_before": "2026-12-16|https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-1.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-2.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-3.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-4.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-5.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-6.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-7.webp https://res.cloudinary.com/gfh-prd/image/upload/v10008/Metropolitan-Market-Weekly-Savings-121626-PG-8.webp https://save.metropolitan-market.com/weekly-grocery-ads-coupons/|322532812b9a",
-        "fires": 1,
-        "fired_at": "2026-12-23T14:50:38.605Z",
-        "session": "https://claude.ai/code/cse_015KDcQCGn9NmmZwFXEnw1T2"
-      }
+      "updated_at": "2026-12-23T20:35:32.473Z"
     },
     "hmart": {
       "fingerprint": "189c09defcffb561",
@@ -86,7 +79,10 @@
         "img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg"
       ],
       "seen_at": "2026-12-18T08:07:52.218Z",
-      "updated_at": "2026-12-18T15:16:45.490Z"
+      "updated_at": "2026-12-18T15:16:45.490Z",
+      "error": "HTTP 404",
+      "error_at": "2026-12-23T20:35:32.473Z",
+      "error_since": "2026-12-23T20:35:32.473Z"
     },
     "viet-wah": {
       "fingerprint": "7979d02a061431d9",
@@ -123,8 +119,17 @@
       "title": "Uwajimaya: the flyer watcher can't read its page",
       "body": "Since 2026-12-23 07:06 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
       "since": "2026-12-23T14:50:38.605Z",
-      "issue": 104,
-      "notified_at": "2026-12-23T14:50:46.825Z"
+      "notified_at": "2026-12-23T14:50:46.825Z",
+      "issue": 104
+    },
+    "overdue:uwajimaya:2026-12-22": {
+      "store": "uwajimaya",
+      "kind": "overdue",
+      "title": "Uwajimaya: sale ended Dec 22, no new flyer read",
+      "body": "The sale on the site ended Dec 22 and no newer flyer has been read in. The watcher can't read the page: the pattern matched nothing (page layout may have changed).",
+      "since": "2026-12-23T20:35:32.473Z",
+      "issue": 105,
+      "notified_at": "2026-12-23T20:35:41.276Z"
     }
   },
   "resolved": []
