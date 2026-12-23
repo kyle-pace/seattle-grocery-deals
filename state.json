@@ -15,7 +15,10 @@
         "wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf"
       ],
       "seen_at": "2026-12-16T07:59:20.469Z",
-      "updated_at": "2026-12-16T18:52:57.931Z"
+      "updated_at": "2026-12-16T18:52:57.931Z",
+      "error": "the pattern matched nothing (page layout may have changed)",
+      "error_at": "2026-12-23T07:06:40.674Z",
+      "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
       "fingerprint": "453329341d884b84",
@@ -34,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-23T00:42:19.320Z",
+      "error_at": "2026-12-23T07:06:40.674Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
