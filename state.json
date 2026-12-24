@@ -17,17 +17,24 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-24T15:04:36.437Z",
+      "error_at": "2026-12-24T20:35:46.141Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
-      "fingerprint": "453329341d884b84",
+      "fingerprint": "6ae911632b6f2eb7",
       "matches": [
         "/s/Coop_Deals_2026_Dec_Flyer_West_B.pdf",
-        "SALES FOR 12.16.26 - 12.22.26"
+        "SALES FOR 12.23.26 - 12.29.26"
       ],
-      "seen_at": "2026-12-17T23:01:25.592Z",
-      "updated_at": "2026-12-18T02:07:26.661Z"
+      "seen_at": "2026-12-24T20:35:46.141Z",
+      "updated_at": "2026-12-18T02:07:26.661Z",
+      "pending": {
+        "since": "2026-12-24T20:35:46.141Z",
+        "live_before": "2026-12-16|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_B.pdf https://www.centralcoop.coop/freshdeals|3572caf46d01",
+        "fires": 1,
+        "fired_at": "2026-12-24T20:35:46.141Z",
+        "session": "https://claude.ai/code/cse_015KDcQBx8ycjgFAnH4jBxrA"
+      }
     },
     "smith-brothers": {
       "fingerprint": "111cdd9e3be2fee7",
@@ -37,7 +44,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-24T15:04:36.437Z",
+      "error_at": "2026-12-24T20:35:46.141Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -79,7 +86,10 @@
         "img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg"
       ],
       "seen_at": "2026-12-18T08:07:52.218Z",
-      "updated_at": "2026-12-18T15:16:45.490Z"
+      "updated_at": "2026-12-18T15:16:45.490Z",
+      "error": "HTTP 404",
+      "error_at": "2026-12-24T20:35:46.141Z",
+      "error_since": "2026-12-24T20:35:46.141Z"
     },
     "viet-wah": {
       "fingerprint": "7979d02a061431d9",
