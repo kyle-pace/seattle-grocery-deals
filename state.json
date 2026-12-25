@@ -17,7 +17,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-25T07:36:06.667Z",
+      "error_at": "2026-12-25T15:10:22.531Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -37,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-25T07:36:06.667Z",
+      "error_at": "2026-12-25T15:10:22.531Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -65,30 +65,44 @@
       "updated_at": "2026-12-25T07:36:06.667Z"
     },
     "99-ranch": {
-      "fingerprint": "f9b3f7b64a9fab3b",
+      "fingerprint": "441eb5a382d3d504",
       "matches": [
-        "img.awsprod.99ranch.com/04c776d4fc91427daa3b09dd4da4df4d.jpeg",
-        "img.awsprod.99ranch.com/1bab2162cfd543db91bea7fe7de51ad0.jpeg",
-        "img.awsprod.99ranch.com/320f00bb6a9c4c57a12894b0173b3083.jpeg",
-        "img.awsprod.99ranch.com/4e77cd54cdff47bb88ffa3abf635ac48.jpeg",
-        "img.awsprod.99ranch.com/5dd15008539a4edf97be320dec3149f1.jpeg",
-        "img.awsprod.99ranch.com/6fe0a88a7082416e83c757306545b942.jpeg",
-        "img.awsprod.99ranch.com/8102c5e82c1047ae93150b408d5e5146.jpeg",
-        "img.awsprod.99ranch.com/a1f70b3e9cbc4597bfc0cc334c018d28.jpeg",
-        "img.awsprod.99ranch.com/b6870863db4f4b55813746ea75715531.jpeg",
-        "img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg"
+        "img.awsprod.99ranch.com/27c3f17284874ee9a450276e07fcc433.jpeg",
+        "img.awsprod.99ranch.com/314f58a4ca514acc861c69b8dab9386e.jpeg",
+        "img.awsprod.99ranch.com/3f206fb0707746209fbb81c91d8ad14d.jpeg",
+        "img.awsprod.99ranch.com/50ee066237c14da3918afaf7226f1451.jpeg",
+        "img.awsprod.99ranch.com/7f0190f2fa0c47948cd55515a58366b5.jpeg",
+        "img.awsprod.99ranch.com/b1c685a739eb4ee79838fe37ad4397e6.jpeg",
+        "img.awsprod.99ranch.com/b1f57df3185e4a6db027abf1f3d7de25.jpeg",
+        "img.awsprod.99ranch.com/b31bfe1d75fb46fd9b8a8de525394051.jpeg",
+        "img.awsprod.99ranch.com/c5601de28f344602afac2ac533e5e1f8.jpeg",
+        "img.awsprod.99ranch.com/ffb5023b9e4643a0938857fe33bd29d3.jpeg"
       ],
-      "seen_at": "2026-12-18T08:07:52.218Z",
-      "updated_at": "2026-12-18T15:16:45.490Z"
+      "seen_at": "2026-12-25T15:10:22.531Z",
+      "updated_at": "2026-12-18T15:16:45.490Z",
+      "pending": {
+        "since": "2026-12-25T15:10:22.531Z",
+        "live_before": "2026-12-18|https://img.awsprod.99ranch.com/b6870863db4f4b55813746ea75715531.jpeg https://img.awsprod.99ranch.com/5dd15008539a4edf97be320dec3149f1.jpeg https://img.awsprod.99ranch.com/320f00bb6a9c4c57a12894b0173b3083.jpeg https://img.awsprod.99ranch.com/04c776d4fc91427daa3b09dd4da4df4d.jpeg https://img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg https://img.awsprod.99ranch.com/6fe0a88a7082416e83c757306545b942.jpeg https://img.awsprod.99ranch.com/a1f70b3e9cbc4597bfc0cc334c018d28.jpeg https://img.awsprod.99ranch.com/4e77cd54cdff47bb88ffa3abf635ac48.jpeg https://img.awsprod.99ranch.com/8102c5e82c1047ae93150b408d5e5146.jpeg https://img.awsprod.99ranch.com/1bab2162cfd543db91bea7fe7de51ad0.jpeg https://www.99ranch.com/stores/promotions/1791|8f93f1ea69c3",
+        "fires": 1,
+        "fired_at": "2026-12-25T15:10:22.531Z",
+        "session": "https://claude.ai/code/cse_015KDcQDCm4rEoriEsGs47s7"
+      }
     },
     "viet-wah": {
-      "fingerprint": "7979d02a061431d9",
+      "fingerprint": "31b9ca1e30a6d73b",
       "matches": [
-        "single-post/weekly-ad-dec-11-17-2026",
-        "single-post/weekly-ad-dec-18-24-2026"
+        "single-post/weekly-ad-dec-18-24-2026",
+        "single-post/weekly-ad-dec-25-31-2026"
       ],
-      "seen_at": "2026-12-18T02:07:26.661Z",
-      "updated_at": "2026-12-18T08:07:52.218Z"
+      "seen_at": "2026-12-25T15:10:22.531Z",
+      "updated_at": "2026-12-18T08:07:52.218Z",
+      "pending": {
+        "since": "2026-12-25T15:10:22.531Z",
+        "live_before": "2026-12-18|https://static.wixstatic.com/media/d268df_f2eea29c23804df88ca1097c9dc5e126~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-18-24-2026|5e0b1936c150",
+        "fires": 1,
+        "fired_at": "2026-12-25T15:10:22.531Z",
+        "session": "https://claude.ai/code/cse_015KDcQDCm4rEoriEsGs47s7"
+      }
     },
     "asian-family-market": {
       "fingerprint": "e297d2bd97a3930c",
@@ -96,14 +110,7 @@
         "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2027-01-08\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png\",\"display_order\":2}]"
       ],
       "seen_at": "2026-12-25T07:36:06.667Z",
-      "updated_at": "2026-12-18T08:07:52.218Z",
-      "pending": {
-        "since": "2026-12-25T07:36:06.667Z",
-        "live_before": "2026-12-18|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/aa45e053b4d0fb1859ca255b02fbd990_AFM-Ungrouped.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/9d0b039a820be6bc7b1bd10d1fe98b35_pms_.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/f82e313782aa900fc751b034c3f338f7_sea_geo_2.png|e8fd9e79a452",
-        "fires": 1,
-        "fired_at": "2026-12-25T07:36:06.667Z",
-        "session": "https://claude.ai/code/cse_015KDcQEh4h8tKoxRuNgCj6B"
-      }
+      "updated_at": "2026-12-25T15:10:22.531Z"
     }
   },
   "reports": {},
