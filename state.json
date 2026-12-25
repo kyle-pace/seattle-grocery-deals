@@ -17,7 +17,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-24T20:35:46.141Z",
+      "error_at": "2026-12-25T00:42:04.708Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -27,14 +27,7 @@
         "SALES FOR 12.23.26 - 12.29.26"
       ],
       "seen_at": "2026-12-24T20:35:46.141Z",
-      "updated_at": "2026-12-18T02:07:26.661Z",
-      "pending": {
-        "since": "2026-12-24T20:35:46.141Z",
-        "live_before": "2026-12-16|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_B.pdf https://www.centralcoop.coop/freshdeals|3572caf46d01",
-        "fires": 1,
-        "fired_at": "2026-12-24T20:35:46.141Z",
-        "session": "https://claude.ai/code/cse_015KDcQBx8ycjgFAnH4jBxrA"
-      }
+      "updated_at": "2026-12-25T00:42:04.708Z"
     },
     "smith-brothers": {
       "fingerprint": "111cdd9e3be2fee7",
@@ -44,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-24T20:35:46.141Z",
+      "error_at": "2026-12-25T00:42:04.708Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -63,13 +56,20 @@
       "updated_at": "2026-12-23T20:35:32.473Z"
     },
     "hmart": {
-      "fingerprint": "189c09defcffb561",
+      "fingerprint": "6f9c4d6e98333180",
       "matches": [
-        "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544156068-N4W5PO3V6SMP60O28U0S/121826+WA+HMart+Weekly.jpg",
-        "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544160290-K2X42JLRTPMW6I0YPP0O/121826+WA+HMart+Weekly_eng.jpg"
+        "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149610317-R1226MU2A6MJMYYPMCHC/122526+WA+HMart+Weekly.jpg",
+        "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149613254-BUASOL8L3ZYJVB47TFWG/122526+WA+HMart+Weekly_eng.jpg"
       ],
-      "seen_at": "2026-12-17T23:01:25.592Z",
-      "updated_at": "2026-12-18T02:07:26.661Z"
+      "seen_at": "2026-12-25T00:42:04.708Z",
+      "updated_at": "2026-12-18T02:07:26.661Z",
+      "pending": {
+        "since": "2026-12-25T00:42:04.708Z",
+        "live_before": "2026-12-18|https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544160290-K2X42JLRTPMW6I0YPP0O/121826+WA+HMart+Weekly_eng.jpg https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544156068-N4W5PO3V6SMP60O28U0S/121826+WA+HMart+Weekly.jpg https://www.hmartus.com/weekly-sale-wa|dd668889e57e",
+        "fires": 1,
+        "fired_at": "2026-12-25T00:42:04.708Z",
+        "session": "https://claude.ai/code/cse_015KDcQEvT73kARAhE8uuESr"
+      }
     },
     "99-ranch": {
       "fingerprint": "f9b3f7b64a9fab3b",
@@ -88,7 +88,7 @@
       "seen_at": "2026-12-18T08:07:52.218Z",
       "updated_at": "2026-12-18T15:16:45.490Z",
       "error": "HTTP 404",
-      "error_at": "2026-12-24T20:35:46.141Z",
+      "error_at": "2026-12-25T00:42:04.708Z",
       "error_since": "2026-12-24T20:35:46.141Z"
     },
     "viet-wah": {
@@ -137,6 +137,15 @@
       "since": "2026-12-23T20:35:32.473Z",
       "notified_at": "2026-12-23T20:35:41.276Z",
       "issue": 105
+    },
+    "watch:99-ranch": {
+      "store": "99-ranch",
+      "kind": "watch",
+      "title": "99 Ranch Market: the flyer watcher can't read its page",
+      "body": "Since 2026-12-24 20:35 UTC: HTTP 404. Fix its \"watch\" entry in config/stores.json.",
+      "since": "2026-12-25T00:42:04.708Z",
+      "issue": 106,
+      "notified_at": "2026-12-25T00:42:14.000Z"
     }
   },
   "resolved": []
