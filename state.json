@@ -17,7 +17,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-25T15:10:22.531Z",
+      "error_at": "2026-12-25T20:50:15.159Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -37,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-25T15:10:22.531Z",
+      "error_at": "2026-12-25T20:50:15.159Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -79,29 +79,22 @@
         "img.awsprod.99ranch.com/ffb5023b9e4643a0938857fe33bd29d3.jpeg"
       ],
       "seen_at": "2026-12-25T15:10:22.531Z",
-      "updated_at": "2026-12-18T15:16:45.490Z",
-      "pending": {
-        "since": "2026-12-25T15:10:22.531Z",
-        "live_before": "2026-12-18|https://img.awsprod.99ranch.com/b6870863db4f4b55813746ea75715531.jpeg https://img.awsprod.99ranch.com/5dd15008539a4edf97be320dec3149f1.jpeg https://img.awsprod.99ranch.com/320f00bb6a9c4c57a12894b0173b3083.jpeg https://img.awsprod.99ranch.com/04c776d4fc91427daa3b09dd4da4df4d.jpeg https://img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg https://img.awsprod.99ranch.com/6fe0a88a7082416e83c757306545b942.jpeg https://img.awsprod.99ranch.com/a1f70b3e9cbc4597bfc0cc334c018d28.jpeg https://img.awsprod.99ranch.com/4e77cd54cdff47bb88ffa3abf635ac48.jpeg https://img.awsprod.99ranch.com/8102c5e82c1047ae93150b408d5e5146.jpeg https://img.awsprod.99ranch.com/1bab2162cfd543db91bea7fe7de51ad0.jpeg https://www.99ranch.com/stores/promotions/1791|8f93f1ea69c3",
-        "fires": 1,
-        "fired_at": "2026-12-25T15:10:22.531Z",
-        "session": "https://claude.ai/code/cse_015KDcQDCm4rEoriEsGs47s7"
-      }
+      "updated_at": "2026-12-25T20:50:15.159Z"
     },
     "viet-wah": {
-      "fingerprint": "31b9ca1e30a6d73b",
+      "fingerprint": "7979d02a061431d9",
       "matches": [
-        "single-post/weekly-ad-dec-18-24-2026",
-        "single-post/weekly-ad-dec-25-31-2026"
+        "single-post/weekly-ad-dec-11-17-2026",
+        "single-post/weekly-ad-dec-18-24-2026"
       ],
-      "seen_at": "2026-12-25T15:10:22.531Z",
+      "seen_at": "2026-12-25T20:50:15.159Z",
       "updated_at": "2026-12-18T08:07:52.218Z",
       "pending": {
-        "since": "2026-12-25T15:10:22.531Z",
-        "live_before": "2026-12-18|https://static.wixstatic.com/media/d268df_f2eea29c23804df88ca1097c9dc5e126~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-18-24-2026|5e0b1936c150",
+        "since": "2026-12-25T20:50:15.159Z",
+        "live_before": "2026-12-25|https://static.wixstatic.com/media/d268df_6cb77c35731a40c5a1b9567ab8967623~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-25-31-2026|4021ee5efd9e",
         "fires": 1,
-        "fired_at": "2026-12-25T15:10:22.531Z",
-        "session": "https://claude.ai/code/cse_015KDcQDCm4rEoriEsGs47s7"
+        "fired_at": "2026-12-25T20:50:15.159Z",
+        "session": "https://claude.ai/code/cse_015KDcQGBAvERY8Mkfowd7Dn"
       }
     },
     "asian-family-market": {
@@ -141,6 +134,24 @@
       "since": "2026-12-23T20:35:32.473Z",
       "notified_at": "2026-12-23T20:35:41.276Z",
       "issue": 105
+    },
+    "overdue:lams:2026-12-24": {
+      "store": "lams",
+      "kind": "overdue",
+      "title": "Lam's Seafood: sale ended Dec 24, no new flyer read",
+      "body": "The sale on the site ended Dec 24 and no newer flyer has been read in. The page shows: wp-content/uploads/2019/06/972154594_4436448699941781_2588084703603095494_n.jpg | wp-content/uploads/2025/04/937817534_2459640924773903_1113161305844076049_n.jpg.",
+      "since": "2026-12-25T20:50:15.159Z",
+      "issue": 107,
+      "notified_at": "2026-12-25T20:50:22.616Z"
+    },
+    "overdue:smith-brothers:2026-12-24": {
+      "store": "smith-brothers",
+      "kind": "overdue",
+      "title": "Smith Brothers Farms: sale ended Dec 24, no new flyer read",
+      "body": "The sale on the site ended Dec 24 and no newer flyer has been read in. The watcher can't read the page: the pattern matched nothing (page layout may have changed).",
+      "since": "2026-12-25T20:50:15.159Z",
+      "issue": 108,
+      "notified_at": "2026-12-25T20:50:23.428Z"
     }
   },
   "resolved": []
