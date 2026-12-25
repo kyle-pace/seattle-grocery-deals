@@ -288,20 +288,20 @@
     {
       "store": "asian-family-market",
       "status": "full",
-      "valid_from": "2026-12-18",
-      "valid_through": "2026-12-24",
+      "valid_from": "2026-12-25",
+      "valid_through": "2026-12-31",
       "links": [
         {
           "label": "Page 1",
-          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/aa45e053b4d0fb1859ca255b02fbd990_AFM-Ungrouped.png"
+          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png"
         },
         {
           "label": "Page 2",
-          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/9d0b039a820be6bc7b1bd10d1fe98b35_pms_.png"
+          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png"
         },
         {
           "label": "Page 3",
-          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/f82e313782aa900fc751b034c3f338f7_sea_geo_2.png"
+          "url": "https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png"
         }
       ]
     },
@@ -3638,746 +3638,6 @@
       "member_price": false,
       "valid_through": "2026-12-24",
       "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Pomelo, red (Sweet Girl)",
-      "item_key": "pomelo",
-      "category": "produce",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Mega Sale. The poster's English label says Vanilla Persimmon 2 lb by mistake; the Chinese name and photo are red pomelo"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Fragrant Pear, 4 ct",
-      "item_key": null,
-      "category": "produce",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.75,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Per pack"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Young Coconut",
-      "item_key": "coconut",
-      "category": "produce",
-      "price": 3,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 1.5,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Tilapia, Taiwan",
-      "item_key": "tilapia",
-      "category": "seafood",
-      "price": 1.88,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.88,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Bok Choy, short",
-      "item_key": "bok-choy",
-      "category": "produce",
-      "price": 1.28,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.28,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Bok Choy Short Mui",
-      "item_key": "bok-choy",
-      "category": "produce",
-      "price": 1.68,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.68,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Shiitake Mushroom, China",
-      "item_key": "mushrooms",
-      "category": "produce",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Bok Choy, sweet",
-      "item_key": "bok-choy",
-      "category": "produce",
-      "price": 1.68,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.68,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Baby Mustard Green",
-      "item_key": null,
-      "category": "produce",
-      "price": 4.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 4.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Pear Qiu Yue",
-      "item_key": "pears",
-      "category": "produce",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Kabocha Squash",
-      "item_key": "squash-winter",
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Fuji Apple, China \"Lucky\"",
-      "item_key": null,
-      "category": "produce",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Golden Pear, China, 3 ct",
-      "item_key": null,
-      "category": "produce",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 3,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 1.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Per pack"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Cornish Game Hen",
-      "item_key": null,
-      "category": "meat",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Chicken Breast, sliced for hot pot",
-      "item_key": null,
-      "category": "meat",
-      "price": 5.88,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.88,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Mega Sale"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Pork Loin, boneless",
-      "item_key": "pork-loin",
-      "category": "meat",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Pork Heart",
-      "item_key": null,
-      "category": "meat",
-      "price": 4.88,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 4.88,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "A5 Miyazaki Wagyu Brisket, sliced",
-      "item_key": null,
-      "category": "meat",
-      "price": 26.88,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 26.88,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Wagyu Short Rib, bone in",
-      "item_key": null,
-      "category": "meat",
-      "price": 19.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 19.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Frog Legs, 2/4",
-      "item_key": null,
-      "category": "seafood",
-      "price": 8.88,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 8.88,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Per pack"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Frozen Crisp Grass Carp Slices",
-      "item_key": null,
-      "category": "seafood",
-      "price": 17.99,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 8.99,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Price is for 2 packs"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Golden Pompano",
-      "item_key": null,
-      "category": "seafood",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Jumbo Squid",
-      "item_key": "squid",
-      "category": "seafood",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": ""
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Frozen Garlic Razor Clam with Vermicelli",
-      "item_key": null,
-      "category": "seafood",
-      "price": 8.88,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 8.88,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Per pack"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Frozen Seabass, butterfly",
-      "item_key": null,
-      "category": "seafood",
-      "price": 10.88,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 10.88,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Per pack"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "QSF Longkou Vermicelli",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 320,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 2.1,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only. Mega Sale"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "WJX Hot Pot Base, assorted flavors",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.58,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 5.58,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only. 180 g to 200 g"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Twin Fish Dried Bean Curd Stick",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 6,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.28,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Wang Sweet Potato Noodle (Dangmyun)",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.49,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "LKK Seasoned Soy Sauce, 2 bottles of 16.9 oz",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 33.8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.41,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only. Price is for the 2 pack."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Botan Calrose Rice, 15 lb",
-      "item_key": "rice-medium-grain",
-      "category": "pantry",
-      "price": 12.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 0.87,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Yakult, 5 pack",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 5,
-        "unit": "ct"
-      },
-      "unit_price": {
-        "value": 0.6,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only. 13.5 fl oz total"
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Aroy-D Coconut Milk",
-      "item_key": "coconut-milk",
-      "category": "pantry",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 13.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.35,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Fresh Way Pre-Fried Soya Ring Roll",
-      "item_key": null,
-      "category": "other",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 5.93,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.74,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Shirakiku Pickled Radish",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.2,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2.95,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Little Farmer Organic Wuchang Rice, 5 kg",
-      "item_key": null,
-      "category": "pantry",
-      "price": 22.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 5,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 2.08,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "Ajinomoto Gyoza Dumplings, assorted",
-      "item_key": null,
-      "category": "frozen",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 19,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.88,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only."
-    },
-    {
-      "store": "asian-family-market",
-      "item": "HH Braised Abalone, three-can gift set",
-      "item_key": null,
-      "category": "pantry",
-      "price": 11.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 600,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 9.06,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-24",
-      "notes": "Seattle store only. 3 cans of 200 g"
     },
     {
       "store": "99-ranch",
@@ -14758,6 +14018,791 @@
       "member_price": false,
       "valid_through": "2026-12-31",
       "notes": "Filipino and Vietnamese page. Or $4.89 each"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Kabocha Squash",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 0.78,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.78,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Mega Sale"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "SeaRay Wild Mackerel, frozen",
+      "item_key": "mackerel",
+      "category": "seafood",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 7.26,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Young Coconut",
+      "item_key": "coconut",
+      "category": "produce",
+      "price": 3,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Tilapia, Taiwan",
+      "item_key": "tilapia",
+      "category": "seafood",
+      "price": 1.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Bok Choy, Shanghai",
+      "item_key": "bok-choy",
+      "category": "produce",
+      "price": 1.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Sher Li Hon (snow cabbage)",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Green Onion, Korean, big",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Per bunch"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Tiger Skin Pepper",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.68,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.68,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "King Oyster Mushroom",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Opo Squash",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Navel Orange",
+      "item_key": "oranges-navel",
+      "category": "produce",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "21st Century Pear, 4 ct",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.97,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Per pack"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Honey Tangerine",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 2.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Beef Feet",
+      "item_key": "beef-feet",
+      "category": "meat",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Duck, head and feet on",
+      "item_key": null,
+      "category": "meat",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pork Jowl Meat",
+      "item_key": null,
+      "category": "meat",
+      "price": 8.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pork Loin, sliced for hot pot",
+      "item_key": "pork-loin-sliced",
+      "category": "meat",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Pork Tenderloin",
+      "item_key": null,
+      "category": "meat",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Wagyu Finger Meat",
+      "item_key": null,
+      "category": "meat",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Ocean Star Sand Goby, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Jack's Captain BBQ Squid Tentacle Skewers, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 11.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 17.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.89,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Jack's Captain Squid Skewers, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Sunrise Gray Anchovy, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.55,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Sunrise White Anchovy, headless and gutted, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.55,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": ""
+    },
+    {
+      "store": "asian-family-market",
+      "item": "BFL Buffalo Milk or Yogurt Drink, assorted flavors",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only. Per pack. The flyer lists 10 cartons of 200 ml, but one variety is pictured as a 6 pack"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Liji Dried Bamboo Noodles",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 45.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Little Farmer Organic Wuchang Rice, 5 kg",
+      "item_key": null,
+      "category": "pantry",
+      "price": 22.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 2.08,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Goc Vang Vietnam Gao Rice ST25, 25 lb",
+      "item_key": null,
+      "category": "pantry",
+      "price": 22.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.92,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Daehan Wheat Flour",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.09,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Mao Shan Wang Durian Cake",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 10.6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.25,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Gold Plum Chinkiang Vinegar",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.54,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Yakult, 5 pack",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.6,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only. 13.5 fl oz total"
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Aroy-D Coconut Milk",
+      "item_key": "coconut-milk",
+      "category": "pantry",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 13.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.35,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "JHX Glutinous Rice Flour",
+      "item_key": null,
+      "category": "pantry",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Haday Chicken Flavor Mixed Seasoning",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.88,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2.2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only. Size is from the can; the flyer text says 1.75 L",
+      "vegetarian": false
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Golden Mountain Seasoning Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 20,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Fortune Red Label Taiwan Rice Cooking Wine",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 750,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 6.64,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only."
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Little Sheep Hot Pot Soup Base, assorted flavors",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only. 130 g to 240 g",
+      "vegetarian": false
+    },
+    {
+      "store": "asian-family-market",
+      "item": "Wei-Chuan Dumplings, assorted flavors",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 21,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.32,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2026-12-31",
+      "notes": "Seattle store only.",
+      "vegetarian": false
     }
   ]
 }
