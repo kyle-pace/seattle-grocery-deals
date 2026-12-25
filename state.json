@@ -17,7 +17,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-25T00:42:04.708Z",
+      "error_at": "2026-12-25T07:36:06.667Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -37,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-25T00:42:04.708Z",
+      "error_at": "2026-12-25T07:36:06.667Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -62,14 +62,7 @@
         "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149613254-BUASOL8L3ZYJVB47TFWG/122526+WA+HMart+Weekly_eng.jpg"
       ],
       "seen_at": "2026-12-25T00:42:04.708Z",
-      "updated_at": "2026-12-18T02:07:26.661Z",
-      "pending": {
-        "since": "2026-12-25T00:42:04.708Z",
-        "live_before": "2026-12-18|https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544160290-K2X42JLRTPMW6I0YPP0O/121826+WA+HMart+Weekly_eng.jpg https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1797544156068-N4W5PO3V6SMP60O28U0S/121826+WA+HMart+Weekly.jpg https://www.hmartus.com/weekly-sale-wa|dd668889e57e",
-        "fires": 1,
-        "fired_at": "2026-12-25T00:42:04.708Z",
-        "session": "https://claude.ai/code/cse_015KDcQEvT73kARAhE8uuESr"
-      }
+      "updated_at": "2026-12-25T07:36:06.667Z"
     },
     "99-ranch": {
       "fingerprint": "f9b3f7b64a9fab3b",
@@ -86,10 +79,7 @@
         "img.awsprod.99ranch.com/e8be3655f8a24aa89e6169d167571d64.jpeg"
       ],
       "seen_at": "2026-12-18T08:07:52.218Z",
-      "updated_at": "2026-12-18T15:16:45.490Z",
-      "error": "HTTP 404",
-      "error_at": "2026-12-25T00:42:04.708Z",
-      "error_since": "2026-12-24T20:35:46.141Z"
+      "updated_at": "2026-12-18T15:16:45.490Z"
     },
     "viet-wah": {
       "fingerprint": "7979d02a061431d9",
@@ -101,12 +91,19 @@
       "updated_at": "2026-12-18T08:07:52.218Z"
     },
     "asian-family-market": {
-      "fingerprint": "0055f1f907b3879c",
+      "fingerprint": "e297d2bd97a3930c",
       "matches": [
-        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2026-12-30\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/aa45e053b4d0fb1859ca255b02fbd990_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/9d0b039a820be6bc7b1bd10d1fe98b35_pms_.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/f82e313782aa900fc751b034c3f338f7_sea_geo_2.png\",\"display_order\":2}]"
+        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2027-01-08\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png\",\"display_order\":2}]"
       ],
-      "seen_at": "2026-12-18T02:07:26.661Z",
-      "updated_at": "2026-12-18T08:07:52.218Z"
+      "seen_at": "2026-12-25T07:36:06.667Z",
+      "updated_at": "2026-12-18T08:07:52.218Z",
+      "pending": {
+        "since": "2026-12-25T07:36:06.667Z",
+        "live_before": "2026-12-18|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/aa45e053b4d0fb1859ca255b02fbd990_AFM-Ungrouped.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/9d0b039a820be6bc7b1bd10d1fe98b35_pms_.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/f82e313782aa900fc751b034c3f338f7_sea_geo_2.png|e8fd9e79a452",
+        "fires": 1,
+        "fired_at": "2026-12-25T07:36:06.667Z",
+        "session": "https://claude.ai/code/cse_015KDcQEh4h8tKoxRuNgCj6B"
+      }
     }
   },
   "reports": {},
@@ -137,15 +134,6 @@
       "since": "2026-12-23T20:35:32.473Z",
       "notified_at": "2026-12-23T20:35:41.276Z",
       "issue": 105
-    },
-    "watch:99-ranch": {
-      "store": "99-ranch",
-      "kind": "watch",
-      "title": "99 Ranch Market: the flyer watcher can't read its page",
-      "body": "Since 2026-12-24 20:35 UTC: HTTP 404. Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-25T00:42:04.708Z",
-      "issue": 106,
-      "notified_at": "2026-12-25T00:42:14.000Z"
     }
   },
   "resolved": []
