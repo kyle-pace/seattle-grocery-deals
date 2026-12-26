@@ -8,14 +8,7 @@
         "wp-content/uploads/2025/04/980893442_1881013130490506_91751280907523011_n.jpg"
       ],
       "seen_at": "2026-12-26T01:04:01.581Z",
-      "updated_at": "2026-12-18T23:35:23.998Z",
-      "pending": {
-        "since": "2026-12-26T01:04:01.581Z",
-        "live_before": "2026-12-18|https://www.lamsseafood.com/wp-content/uploads/2019/06/972154594_4436448699941781_2588084703603095494_n.jpg https://www.lamsseafood.com/wp-content/uploads/2019/06/795c8488-f4d2-4a85-892f-a44aa8470e98-scaled.jpg https://www.lamsseafood.com/wp-content/uploads/2025/04/937817534_2459640924773903_1113161305844076049_n.jpg https://lamsseafood.com/specials|4f53cda18c2b",
-        "fires": 1,
-        "fired_at": "2026-12-26T01:04:01.581Z",
-        "session": "https://claude.ai/code/cse_015KDcQD63Fv4TAdBAYjKnSg"
-      }
+      "updated_at": "2026-12-26T07:11:51.698Z"
     },
     "uwajimaya": {
       "fingerprint": "cc1e062f770c6e42",
@@ -25,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-26T01:04:01.581Z",
+      "error_at": "2026-12-26T07:11:51.698Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -45,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-26T01:04:01.581Z",
+      "error_at": "2026-12-26T07:11:51.698Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -90,19 +83,19 @@
       "updated_at": "2026-12-25T20:50:15.159Z"
     },
     "viet-wah": {
-      "fingerprint": "31b9ca1e30a6d73b",
+      "fingerprint": "7979d02a061431d9",
       "matches": [
-        "single-post/weekly-ad-dec-18-24-2026",
-        "single-post/weekly-ad-dec-25-31-2026"
+        "single-post/weekly-ad-dec-11-17-2026",
+        "single-post/weekly-ad-dec-18-24-2026"
       ],
-      "seen_at": "2026-12-26T01:04:01.581Z",
+      "seen_at": "2026-12-26T07:11:51.698Z",
       "updated_at": "2026-12-18T08:07:52.218Z",
       "pending": {
-        "since": "2026-12-26T01:04:01.581Z",
+        "since": "2026-12-26T07:11:51.698Z",
         "live_before": "2026-12-25|https://static.wixstatic.com/media/d268df_6cb77c35731a40c5a1b9567ab8967623~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-25-31-2026|4021ee5efd9e",
         "fires": 1,
-        "fired_at": "2026-12-26T01:04:01.581Z",
-        "session": "https://claude.ai/code/cse_015KDcQD63Fv4TAdBAYjKnSg"
+        "fired_at": "2026-12-26T07:11:51.698Z",
+        "session": "https://claude.ai/code/cse_015KDcQBmNKPF18zY9hSrdJC"
       }
     },
     "asian-family-market": {
