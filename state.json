@@ -18,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-26T14:25:41.728Z",
+      "error_at": "2026-12-26T19:04:54.626Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -38,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-26T14:25:41.728Z",
+      "error_at": "2026-12-26T19:04:54.626Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -93,9 +93,9 @@
       "pending": {
         "since": "2026-12-26T14:25:41.728Z",
         "live_before": "2026-12-25|https://static.wixstatic.com/media/d268df_6cb77c35731a40c5a1b9567ab8967623~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-25-31-2026|4021ee5efd9e",
-        "fires": 1,
-        "fired_at": "2026-12-26T14:25:41.728Z",
-        "session": "https://claude.ai/code/cse_015KDcQFxioQBbR9mMq9DrDg"
+        "fires": 2,
+        "fired_at": "2026-12-26T19:04:54.626Z",
+        "session": "https://claude.ai/code/cse_015KDcQFegbgoGRhuXpiPFq1"
       }
     },
     "asian-family-market": {
