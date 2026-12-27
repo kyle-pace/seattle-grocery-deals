@@ -18,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-26T22:44:41.331Z",
+      "error_at": "2026-12-27T02:28:17.278Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -38,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-26T22:44:41.331Z",
+      "error_at": "2026-12-27T02:28:17.278Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -144,6 +144,15 @@
       "since": "2026-12-25T20:50:15.159Z",
       "notified_at": "2026-12-25T20:50:23.428Z",
       "issue": 108
+    },
+    "stuck:viet-wah:31b9ca1e30a6d73b": {
+      "store": "viet-wah",
+      "kind": "stuck",
+      "title": "Viet-Wah: new flyer spotted, update never landed",
+      "body": "The routine was started 3 times since 2026-12-26 and the site still has the old flyer. Last run: https://claude.ai/code/cse_015KDcQFcpzAXZ1RXd66L69C",
+      "since": "2026-12-27T02:28:17.278Z",
+      "issue": 109,
+      "notified_at": "2026-12-27T02:28:26.458Z"
     }
   },
   "resolved": []
