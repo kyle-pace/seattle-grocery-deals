@@ -318,12 +318,12 @@
     {
       "store": "pcc",
       "status": "full",
-      "valid_from": "2026-12-16",
+      "valid_from": "2026-12-23",
       "valid_through": "2026-12-29",
       "links": [
         {
           "label": "Weekly flyer",
-          "url": "https://prd-dxpro-us-east-1-s3-public-cdn.mercatus.com/assetsv2/HOME_PCC/Weekly%20Ads/2026%20Q4/2026120312440456_FLYER_121626v4_a7268788-0091-4b74-bcec-b54dc54ee6e3.jpg"
+          "url": "https://prd-dxpro-us-east-1-s3-public-cdn.mercatus.com/assetsv2/HOME_PCC/Default/2026121712022085_FLYER_122326_v5_f4075c24-775f-424e-bd14-144c207ffc6c.png"
         },
         {
           "label": "Flyer page",
@@ -333,104 +333,6 @@
     }
   ],
   "items": [
-    {
-      "store": "pcc",
-      "item": "Organic Russet Potatoes",
-      "item_key": "potatoes-russet",
-      "category": "produce",
-      "price": 0.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.99,
-        "per": "lb"
-      },
-      "regular_price": 1.99,
-      "percent_off": 50,
-      "member_price": false,
-      "valid_through": "2026-12-29",
-      "notes": "$1 off per lb"
-    },
-    {
-      "store": "pcc",
-      "item": "Bob's Red Mill Organic Flour, unbleached white all-purpose, 5 lb",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 5,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 1.2,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-29",
-      "notes": "$3 off"
-    },
-    {
-      "store": "pcc",
-      "item": "Tony's Coffee Organic Coffee",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 17.32,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-29",
-      "notes": "Up to $5.50 off"
-    },
-    {
-      "store": "pcc",
-      "item": "Camano Crunch Co. Granola, select products",
-      "item_key": null,
-      "category": "pantry",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 12.99,
-        "per": "each"
-      },
-      "regular_price": 14.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-29",
-      "notes": "$2 off. NW made"
-    },
-    {
-      "store": "pcc",
-      "item": "Force of Nature Frozen Teriyaki-style Chicken Meatballs",
-      "item_key": null,
-      "category": "frozen",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 9.99,
-        "per": "each"
-      },
-      "regular_price": 13.99,
-      "percent_off": 29,
-      "member_price": false,
-      "valid_through": "2026-12-29",
-      "notes": "$4 off. Heritage slow-growth chicken"
-    },
     {
       "store": "met-market",
       "item": "Metropolitan Market North Atlantic Lobster Tails, 5-6 oz",
@@ -12895,6 +12797,144 @@
       "member_price": false,
       "valid_through": "2026-12-31",
       "notes": "Page 6"
+    },
+    {
+      "store": "pcc",
+      "item": "Oregon Country Beef Beef Short Ribs",
+      "item_key": "beef-short-ribs",
+      "category": "meat",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 11.99,
+        "per": "lb"
+      },
+      "regular_price": 14.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$3 off per lb. Non-GMO"
+    },
+    {
+      "store": "pcc",
+      "item": "Organic Satsumas",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$1 off per lb"
+    },
+    {
+      "store": "pcc",
+      "item": "PCC Market Kitchen Pecan Pie, 9 inch",
+      "item_key": null,
+      "category": "bakery",
+      "price": 16.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 16.99,
+        "per": "each"
+      },
+      "regular_price": 19.99,
+      "percent_off": 15,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$3 off"
+    },
+    {
+      "store": "pcc",
+      "item": "Beeler's Applewood Uncured Bacon",
+      "item_key": "bacon",
+      "category": "meat",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.65,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$2 off. Non-GMO"
+    },
+    {
+      "store": "pcc",
+      "item": "Marin French Triple Crème Brie",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 23.98,
+        "per": "lb"
+      },
+      "regular_price": 16.99,
+      "percent_off": 29,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$5 off"
+    },
+    {
+      "store": "pcc",
+      "item": "Bionaturae Organic Pasta",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3,
+        "per": "lb"
+      },
+      "regular_price": 8.58,
+      "percent_off": 30,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$1.29 off each"
+    },
+    {
+      "store": "pcc",
+      "item": "Rao's Pasta Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.49,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 7.49,
+        "per": "each"
+      },
+      "regular_price": 10.99,
+      "percent_off": 32,
+      "member_price": false,
+      "valid_through": "2026-12-29",
+      "notes": "$3.50 off"
     }
   ]
 }
