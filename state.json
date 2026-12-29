@@ -18,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-29T17:53:49.500Z",
+      "error_at": "2026-12-29T23:26:54.764Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -38,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-29T17:53:49.500Z",
+      "error_at": "2026-12-29T23:26:54.764Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -82,7 +82,7 @@
       "seen_at": "2026-12-25T15:10:22.531Z",
       "updated_at": "2026-12-25T20:50:15.159Z",
       "error": "HTTP 403",
-      "error_at": "2026-12-29T17:53:49.500Z",
+      "error_at": "2026-12-29T23:26:54.764Z",
       "error_since": "2026-12-29T17:53:49.500Z"
     },
     "viet-wah": {
@@ -156,6 +156,15 @@
       "since": "2026-12-27T02:28:17.278Z",
       "notified_at": "2026-12-27T02:28:26.458Z",
       "issue": 109
+    },
+    "watch:99-ranch": {
+      "store": "99-ranch",
+      "kind": "watch",
+      "title": "99 Ranch Market: the flyer watcher can't read its page",
+      "body": "Since 2026-12-29 17:53 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
+      "since": "2026-12-29T23:26:54.764Z",
+      "issue": 110,
+      "notified_at": "2026-12-29T23:27:01.686Z"
     }
   },
   "resolved": []
