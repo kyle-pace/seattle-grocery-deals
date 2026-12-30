@@ -18,17 +18,24 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-30T11:45:46.845Z",
+      "error_at": "2026-12-30T19:25:24.962Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
-      "fingerprint": "6ae911632b6f2eb7",
+      "fingerprint": "a1f9348bd0f10794",
       "matches": [
-        "/s/Coop_Deals_2026_Dec_Flyer_West_B.pdf",
-        "SALES FOR 12.23.26 - 12.29.26"
+        "/s/Coop_Deals_2027_Jan_Flyer_West_A.pdf",
+        "SALES FOR 12.30.26 - 1.05.26"
       ],
-      "seen_at": "2026-12-24T20:35:46.141Z",
-      "updated_at": "2026-12-25T00:42:04.708Z"
+      "seen_at": "2026-12-30T19:25:24.962Z",
+      "updated_at": "2026-12-25T00:42:04.708Z",
+      "pending": {
+        "since": "2026-12-30T19:25:24.962Z",
+        "live_before": "2026-12-16|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_B.pdf https://www.centralcoop.coop/freshdeals|4b4fbbd13658",
+        "fires": 1,
+        "fired_at": "2026-12-30T19:25:24.962Z",
+        "session": "https://claude.ai/code/cse_015KDcQCPzy9GNfV4ot4CwPU"
+      }
     },
     "smith-brothers": {
       "fingerprint": "111cdd9e3be2fee7",
@@ -38,7 +45,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-30T11:45:46.845Z",
+      "error_at": "2026-12-30T19:25:24.962Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -53,14 +60,7 @@
         "Weekly-Savings-123026-PG-7"
       ],
       "seen_at": "2026-12-30T11:45:46.845Z",
-      "updated_at": "2026-12-23T20:35:32.473Z",
-      "pending": {
-        "since": "2026-12-30T11:45:46.845Z",
-        "live_before": "2026-12-23|https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-1.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-2.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-3.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-4.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-5.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-6.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-7.webp https://res.cloudinary.com/gfh-prd/image/upload/v10009/Metropolitan-Market-Weekly-Savings-122326-PG-8.webp https://save.metropolitan-market.com/weekly-grocery-ads-coupons/|cfc38b816553",
-        "fires": 1,
-        "fired_at": "2026-12-30T11:45:46.845Z",
-        "session": "https://claude.ai/code/cse_015KDcQF7Pfn73JjXi5dEt45"
-      }
+      "updated_at": "2026-12-30T19:25:24.962Z"
     },
     "hmart": {
       "fingerprint": "6f9c4d6e98333180",
@@ -88,7 +88,7 @@
       "seen_at": "2026-12-25T15:10:22.531Z",
       "updated_at": "2026-12-25T20:50:15.159Z",
       "error": "HTTP 403",
-      "error_at": "2026-12-30T11:45:46.845Z",
+      "error_at": "2026-12-30T19:25:24.962Z",
       "error_since": "2026-12-30T11:45:46.845Z"
     },
     "viet-wah": {
@@ -162,6 +162,15 @@
       "since": "2026-12-27T02:28:17.278Z",
       "notified_at": "2026-12-27T02:28:26.458Z",
       "issue": 109
+    },
+    "watch:99-ranch": {
+      "store": "99-ranch",
+      "kind": "watch",
+      "title": "99 Ranch Market: the flyer watcher can't read its page",
+      "body": "Since 2026-12-30 11:45 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
+      "since": "2026-12-30T19:25:24.962Z",
+      "issue": 111,
+      "notified_at": "2026-12-30T19:25:32.652Z"
     }
   },
   "resolved": []
