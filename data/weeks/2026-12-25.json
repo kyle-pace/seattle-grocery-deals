@@ -163,16 +163,16 @@
     {
       "store": "hmart",
       "status": "full",
-      "valid_from": "2026-12-25",
-      "valid_through": "2026-12-31",
+      "valid_from": "2027-01-01",
+      "valid_through": "2027-01-07",
       "links": [
         {
           "label": "WA weekly flyer, English",
-          "url": "https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149613254-BUASOL8L3ZYJVB47TFWG/122526+WA+HMart+Weekly_eng.jpg"
+          "url": "https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798754461400-3DKQLM6PLPPL6IYIEP36/010127+WA+HMart+Weekly_eng.jpg"
         },
         {
           "label": "WA weekly flyer, Korean",
-          "url": "https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149610317-R1226MU2A6MJMYYPMCHC/122526+WA+HMart+Weekly.jpg"
+          "url": "https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798754275492-CCNV55S8ENPZ5XIY8IBC/010127+WA+HMart+Weekly.jpg"
         },
         {
           "label": "Flyer page",
@@ -330,1173 +330,6 @@
     }
   ],
   "items": [
-    {
-      "store": "hmart",
-      "item": "Dr. Chung's Food Vegemil Black Bean Soymilk, 2 types, 24 packs of 190 ml",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 12.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4560,
-        "unit": "ml"
-      },
-      "unit_price": {
-        "value": 2.85,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Sold by the box, plain or sweet"
-    },
-    {
-      "store": "hmart",
-      "item": "Bonjuk Rice Porridge, 8 types",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 500,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 3.61,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Some types contain seafood",
-      "vegetarian": false
-    },
-    {
-      "store": "hmart",
-      "item": "Korean Shingo Pear, 5 or 6 ct box",
-      "item_key": null,
-      "category": "produce",
-      "price": 22.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 22.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only, sold by the box"
-    },
-    {
-      "store": "hmart",
-      "item": "Sumo Mandarin, 3 lb box",
-      "item_key": null,
-      "category": "produce",
-      "price": 12.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 3,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 4.33,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only, sold by the box"
-    },
-    {
-      "store": "hmart",
-      "item": "Bluejay Satsuma Mandarin, 12 lb box",
-      "item_key": "mandarins",
-      "category": "produce",
-      "price": 29.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2.5,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only, sold by the box"
-    },
-    {
-      "store": "hmart",
-      "item": "Avocado",
-      "item_key": "avocados",
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "White / Yellow Nectarine",
-      "item_key": null,
-      "category": "produce",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Shine Muscat Grape, 750 g",
-      "item_key": null,
-      "category": "produce",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 750,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 6.04,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Shine Muscat Grape, 1.5 kg",
-      "item_key": null,
-      "category": "produce",
-      "price": 19.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1.5,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 6.04,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Sweet Potato",
-      "item_key": "sweet-potatoes",
-      "category": "produce",
-      "price": 1.78,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.78,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Kabocha",
-      "item_key": "squash-winter",
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Ginger",
-      "item_key": null,
-      "category": "produce",
-      "price": 1.28,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.28,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Shanghai Bok Choy",
-      "item_key": "bok-choy",
-      "category": "produce",
-      "price": 1.28,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.28,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Seafood Mushroom",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 150,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 2.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Cilantro",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.88,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.44,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only, per bunch"
-    },
-    {
-      "store": "hmart",
-      "item": "USDA Choice Beef Short Rib Chuck",
-      "item_key": "beef-short-ribs",
-      "category": "meat",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Hot deal, Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "USDA Choice Beef Short Rib, LA",
-      "item_key": "beef-short-ribs",
-      "category": "meat",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Hot deal, Fri to Mon only, regular or family pack"
-    },
-    {
-      "store": "hmart",
-      "item": "USDA Prime Beef Thin Sliced Brisket",
-      "item_key": null,
-      "category": "meat",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Hot deal, Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Angus Choice Short Plate Shabu",
-      "item_key": null,
-      "category": "meat",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 7.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Natural Pork Butt Sliced",
-      "item_key": null,
-      "category": "meat",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Pork Belly, BBQ / Half Cut / Sliced",
-      "item_key": "pork-belly-sliced",
-      "category": "meat",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 4.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Hot deal, Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Natural Pork Spare Rib Roll",
-      "item_key": "pork-spareribs",
-      "category": "meat",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-28",
-      "notes": "Fri to Mon only"
-    },
-    {
-      "store": "hmart",
-      "item": "Red King Crab Boiled Section",
-      "item_key": null,
-      "category": "seafood",
-      "price": 29.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 29.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Headless Shrimp 21/25",
-      "item_key": "shrimp",
-      "category": "seafood",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Fisherman's Select Salted Croaker, 7 pcs",
-      "item_key": null,
-      "category": "seafood",
-      "price": 14.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.42,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 6.19,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Pacific Cod",
-      "item_key": null,
-      "category": "seafood",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Whole fish"
-    },
-    {
-      "store": "hmart",
-      "item": "Lemonland Soy Sauce Braised Egg",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.78,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 290,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 7.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Deli"
-    },
-    {
-      "store": "hmart",
-      "item": "Lemonland Sliced Cabbage Kimchi",
-      "item_key": null,
-      "category": "other",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1.81,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 2.5,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Deli, hot deal"
-    },
-    {
-      "store": "hmart",
-      "item": "Lemonland Seasoned Dried Radish",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.78,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 150,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 8.41,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Deli",
-      "vegetarian": false
-    },
-    {
-      "store": "hmart",
-      "item": "Lemonland Seasoned Seaweed",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 150,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 7.5,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Deli"
-    },
-    {
-      "store": "hmart",
-      "item": "Lemonland Soybean Injeolmi Rice Cake",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 220,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 8.21,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Deli"
-    },
-    {
-      "store": "hmart",
-      "item": "Choripdong Medium Grain Rice",
-      "item_key": "rice-medium-grain",
-      "category": "pantry",
-      "price": 10.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 0.73,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Choripdong Medium Grain Sweet Rice",
-      "item_key": null,
-      "category": "pantry",
-      "price": 12.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 0.87,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Jongga Mat Kimchi",
-      "item_key": null,
-      "category": "other",
-      "price": 16.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.5,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 3.08,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Jongga Poggi Kimchi",
-      "item_key": null,
-      "category": "other",
-      "price": 19.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.5,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 3.63,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Bibigo Beef Bone Flavored Soup, 6 packs of 500 g",
-      "item_key": null,
-      "category": "pantry",
-      "price": 10.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 3000,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 1.66,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Super saving, sold by the box"
-    },
-    {
-      "store": "hmart",
-      "item": "Hansang Rice Cake, 2 types",
-      "item_key": null,
-      "category": "other",
-      "price": 2.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 1.12,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Super saving, includes sliced"
-    },
-    {
-      "store": "hmart",
-      "item": "Hansang Korean Pancake, 3 types",
-      "item_key": null,
-      "category": "frozen",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "360 g or 450 g depending on type",
-      "vegetarian": false
-    },
-    {
-      "store": "hmart",
-      "item": "Chungjungone Pork Cutlet / Galbi Patty, 2 types",
-      "item_key": null,
-      "category": "frozen",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 7.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "12 oz to 14 oz depending on type"
-    },
-    {
-      "store": "hmart",
-      "item": "Bibigo Dumplings, 4 types",
-      "item_key": null,
-      "category": "frozen",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 7.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "680 g to 907 g depending on type"
-    },
-    {
-      "store": "hmart",
-      "item": "Choripdong Dumplings, 3 types",
-      "item_key": null,
-      "category": "frozen",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.87,
-        "unit": "lb"
-      },
-      "unit_price": {
-        "value": 2.43,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Super saving: kimchi, leek and vegetable"
-    },
-    {
-      "store": "hmart",
-      "item": "Suhyup Frozen Pollock Fillet",
-      "item_key": null,
-      "category": "seafood",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 400,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 9.05,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Choripdong Salted Mackerel",
-      "item_key": "mackerel",
-      "category": "seafood",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12.34,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.35,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Frozen"
-    },
-    {
-      "store": "hmart",
-      "item": "Choripdong Fish Cake",
-      "item_key": null,
-      "category": "seafood",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 900,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 2.51,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Super saving"
-    },
-    {
-      "store": "hmart",
-      "item": "Dongwon Canned Light Tuna, 3 cans of 250 g",
-      "item_key": null,
-      "category": "pantry",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 750,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 5.43,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Kwangcheon Roasted Seaweed, 16 packs of 5 g",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 80,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 39.58,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Beksul BBQ Marinade Sauce, 4 types",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 840,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 2.42,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Haechandle Soybean Paste",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 2.3,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 1.38,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Super saving"
-    },
-    {
-      "store": "hmart",
-      "item": "Daifuku Toasted Sesame Oil",
-      "item_key": null,
-      "category": "pantry",
-      "price": 16.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 56,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 10.25,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "3 Crabs Fish Sauce",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "fl-oz"
-      },
-      "unit_price": {
-        "value": 11.24,
-        "per": "l"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Lee Kum Kee Oyster Sauce",
-      "item_key": "oyster-sauce",
-      "category": "pantry",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.49,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Haidilao Hot Pot / Stir Fry Sauce, 3 types",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "110 g to 220 g depending on type",
-      "vegetarian": false
-    },
-    {
-      "store": "hmart",
-      "item": "Beksul Korean Pancake / Frying Flour Mix, 2 types",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 1.12,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Super saving"
-    },
-    {
-      "store": "hmart",
-      "item": "Ohyang Glutinous Corn",
-      "item_key": null,
-      "category": "produce",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 454,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 3.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": ""
-    },
-    {
-      "store": "hmart",
-      "item": "Dypro Multi Colored Songpyeon",
-      "item_key": null,
-      "category": "bakery",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 4.07,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Filled rice cakes"
-    },
-    {
-      "store": "hmart",
-      "item": "Lotte Kirin Steamed Bun, 3 types",
-      "item_key": null,
-      "category": "frozen",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 4.48,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "540 g or 558 g depending on type",
-      "vegetarian": false
-    },
-    {
-      "store": "hmart",
-      "item": "SF Soft Flour Cake, 3 types",
-      "item_key": null,
-      "category": "bakery",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 226,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 3.97,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Sachima"
-    },
     {
       "store": "tnt",
       "item": "Ecuador White Shrimp (Previously Frozen, Head-On, 20/30)",
@@ -11273,6 +10106,1135 @@
       "member_price": false,
       "valid_through": "2027-01-05",
       "notes": "Page 6"
+    },
+    {
+      "store": "hmart",
+      "item": "Otoki Instant Cooked White Rice, 12 packs of 210 g",
+      "item_key": null,
+      "category": "pantry",
+      "price": 13.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2520,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.52,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Goraesa Skewered Fishcake",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 840,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 7.01,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Korean Shingo Pear, 6 ct box",
+      "item_key": null,
+      "category": "produce",
+      "price": 22.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 22.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only, sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Sumo Mandarin, 3 lb box",
+      "item_key": null,
+      "category": "produce",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 3,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only, sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Bluejay Satsuma Mandarin, 12 lb box",
+      "item_key": "mandarins",
+      "category": "produce",
+      "price": 29.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only, sold by the box"
+    },
+    {
+      "store": "hmart",
+      "item": "Lil' Cados Avocado Bag",
+      "item_key": null,
+      "category": "produce",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only, per bag"
+    },
+    {
+      "store": "hmart",
+      "item": "White / Yellow Nectarine",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Zespri Gold Kiwi, 2 lb pack",
+      "item_key": null,
+      "category": "produce",
+      "price": 10.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 5.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Persian Cucumber",
+      "item_key": "cucumbers",
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Kabocha",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 0.88,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.88,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Ginger",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Korean Pepper",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "King Oyster Mushroom",
+      "item_key": "mushrooms",
+      "category": "produce",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Red / Green Leaf Lettuce",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Beef Banana Shank",
+      "item_key": "beef-shank",
+      "category": "meat",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Hot deal, Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Snake River Farms Wagyu Boneless Short Rib Sliced",
+      "item_key": null,
+      "category": "meat",
+      "price": 39.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 39.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork for Stew",
+      "item_key": "pork-stew",
+      "category": "meat",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Back Rib",
+      "item_key": "pork-baby-back-ribs",
+      "category": "meat",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Hot deal, Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Belly Shabu",
+      "item_key": "pork-belly-sliced",
+      "category": "meat",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Hot deal, Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Jowl Meat",
+      "item_key": null,
+      "category": "meat",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Hot deal, Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Natural Pork Butt Sliced",
+      "item_key": null,
+      "category": "meat",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-04",
+      "notes": "Fri to Mon only"
+    },
+    {
+      "store": "hmart",
+      "item": "Best Seafood Swimming Half Cut Crab",
+      "item_key": "crab",
+      "category": "seafood",
+      "price": 7.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Frozen"
+    },
+    {
+      "store": "hmart",
+      "item": "Chunghae Geosang Frozen Abalone, 3 pcs",
+      "item_key": "abalone",
+      "category": "seafood",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 26.61,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Head On Shrimp 30/40",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Cheong Gyeonghae Anago Fillet",
+      "item_key": null,
+      "category": "seafood",
+      "price": 8.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 340,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 11.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Korean Style Sausage, 2 pcs",
+      "item_key": null,
+      "category": "meat",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 330,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.97,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Deli, hot deal"
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Soy Sauced Fish Strips",
+      "item_key": null,
+      "category": "seafood",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 125,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.81,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Deli",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Seasoned Lotus Root and Nut",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 150,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 12.04,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Deli"
+    },
+    {
+      "store": "hmart",
+      "item": "Lemonland Black Sesame Rice Cake",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 220,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 8.21,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Deli"
+    },
+    {
+      "store": "hmart",
+      "item": "Golden Farmland Calrose Rice",
+      "item_key": "rice-medium-grain",
+      "category": "pantry",
+      "price": 10.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.73,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong Brown Rice",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.67,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "3 Ladies Jasmine Rice",
+      "item_key": "rice-jasmine",
+      "category": "pantry",
+      "price": 29.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 25,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.2,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Emart PK Galbi Tang / Gamja Tang, 3 types",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 8.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Meat soups, 550 g or 1.3 lb depending on type",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Greenhat Dried Greens / Stems, 3 types",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 80,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 22.57,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "CJ Udon, 2 types",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "466 g or 490 g depending on type",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Beksul Duru Duru Dumplings",
+      "item_key": null,
+      "category": "frozen",
+      "price": 14.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 4,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.75,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving, vegetable and pork",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Hansang Veggie Dumplings",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 700,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.9,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Hansang Dumplings, 2 types",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving, shrimp or kimchi, 560 g or 700 g depending on type",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Geummiok Rice Tteokbokki",
+      "item_key": null,
+      "category": "other",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 410,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 4.4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Geummiok Spicy Sauced Dumplings",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 320,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 8.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Choripdong Small Octopus, 20 pcs",
+      "item_key": null,
+      "category": "seafood",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 908,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 6.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Frozen"
+    },
+    {
+      "store": "hmart",
+      "item": "Fisherman's Select Dried Anchovy, 3 types",
+      "item_key": null,
+      "category": "seafood",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "141 g to 227 g depending on type"
+    },
+    {
+      "store": "hmart",
+      "item": "Cheongbogo Roasted Seaweed, 12 packs of 4 g",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 48,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 37.61,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Kamyenjan Chinese Style Sausage, 2 types",
+      "item_key": null,
+      "category": "meat",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.83,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Chungjungone Luncheon Meat",
+      "item_key": null,
+      "category": "meat",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 340,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 4.64,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving, canned"
+    },
+    {
+      "store": "hmart",
+      "item": "Dongwon Inari Sushi Kit",
+      "item_key": null,
+      "category": "other",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 340,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 5.31,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Super saving"
+    },
+    {
+      "store": "hmart",
+      "item": "Sinmi Natto, 2 types",
+      "item_key": null,
+      "category": "other",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 7.92,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "",
+      "vegetarian": false
+    },
+    {
+      "store": "hmart",
+      "item": "Dongwon Fresh Noodles, 2 types",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 1.81,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "S&B Golden Curry, 4 types",
+      "item_key": "curry-roux",
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.16,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Lotte Mirin",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 900,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 4.42,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "No Brand Citron Tea",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "kg"
+      },
+      "unit_price": {
+        "value": 1.81,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Daerimsun Fish Shaped Bun, 3 types",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "350 g to 400 g depending on type, filled pastry with no fish"
+    },
+    {
+      "store": "hmart",
+      "item": "O!Dessert Cream Bread, 3 flavors",
+      "item_key": null,
+      "category": "bakery",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 130,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 10.4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Hello Kitty Roasted Seaweed, 3 packs of 5 g",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 59.87,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
+    },
+    {
+      "store": "hmart",
+      "item": "Maeil Biofeel Yogurt Drink, 3 flavors, 25 packs of 63 ml",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1575,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 2.53,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": ""
     }
   ]
 }
