@@ -127,32 +127,32 @@
     {
       "store": "red-apple",
       "status": "full",
-      "valid_from": "2026-12-26",
-      "valid_through": "2026-12-31",
+      "valid_from": "2026-12-30",
+      "valid_through": "2027-01-05",
       "links": [
         {
           "label": "Page 1",
-          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069313/HilltopRedAppLE_FINAL1797502870466_001.jpeg"
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069555/Final1798144414062_001.jpeg"
         },
         {
           "label": "Page 2",
-          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069313/HilltopRedAppLE_FINAL1797502870466_002.jpeg"
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069555/Final1798144414062_002.jpeg"
         },
         {
           "label": "Page 3",
-          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069313/HilltopRedAppLE_FINAL1797502870466_003.jpeg"
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069555/Final1798144414062_003.jpeg"
         },
         {
           "label": "Page 4",
-          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069313/HilltopRedAppLE_FINAL1797502870466_004.jpeg"
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069555/Final1798144414062_004.jpeg"
         },
         {
           "label": "Page 5",
-          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069313/HilltopRedAppLE_FINAL1797502870466_005.jpeg"
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069555/Final1798144414062_005.jpeg"
         },
         {
           "label": "Page 6",
-          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069313/HilltopRedAppLE_FINAL1797502870466_006.jpeg"
+          "url": "https://d16fzx5hhs0dp6.cloudfront.net/prod/2026-12/client-4821/catalogue-16069555/Final1798144414062_006.jpeg"
         },
         {
           "label": "Catalogue home",
@@ -279,12 +279,12 @@
     {
       "store": "seafood-city",
       "status": "full",
-      "valid_from": "2026-12-24",
-      "valid_through": "2026-12-30",
+      "valid_from": "2026-12-31",
+      "valid_through": "2027-01-06",
       "links": [
         {
           "label": "Seattle weekly ad poster",
-          "url": "https://cdn.localexpress.io/img/JyeicWbpavIiO2Ln1Wl2clRw9lbnLldWYGMuV0lVbZNL90Nlavw2Z2Zh1WBnauU=0nIn.jpg"
+          "url": "https://cdn.localexpress.io/img/JyeicWbpavIiO2Ln1Wl2clRw9lbnLldWYURyE0dndPFXNDOYav8EW2Zh1WBnauU=0nIn.jpg"
         },
         {
           "label": "Seattle weekly ad page",
@@ -330,612 +330,6 @@
     }
   ],
   "items": [
-    {
-      "store": "seafood-city",
-      "item": "Pamana Tocino, chicken or pork",
-      "item_key": null,
-      "category": "meat",
-      "price": 12,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8,
-        "per": "lb"
-      },
-      "regular_price": 25.98,
-      "percent_off": 54,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $12.99 each; must buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Hotdog, cheese or regular",
-      "item_key": null,
-      "category": "meat",
-      "price": 8,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.33,
-        "per": "lb"
-      },
-      "regular_price": 11.98,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $5.99 each; must buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Smoked Baby Bangus",
-      "item_key": null,
-      "category": "seafood",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 7.99,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop. Deboned smoked baby milkfish"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Whole Cooked Lobster",
-      "item_key": null,
-      "category": "seafood",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 12.99,
-        "per": "lb"
-      },
-      "regular_price": 19.99,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Eggroll Bite Size, assorted",
-      "item_key": null,
-      "category": "frozen",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.5,
-        "per": "lb"
-      },
-      "regular_price": 16.99,
-      "percent_off": 24,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop. Lumpia Shanghai",
-      "vegetarian": false
-    },
-    {
-      "store": "seafood-city",
-      "item": "Magnolia Siopao Asado, chicken or pork",
-      "item_key": null,
-      "category": "frozen",
-      "price": 7.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 20,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.39,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 11,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop",
-      "vegetarian": false
-    },
-    {
-      "store": "seafood-city",
-      "item": "Beef Top Round",
-      "item_key": "beef-round",
-      "category": "meat",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.99,
-        "per": "lb"
-      },
-      "regular_price": 8.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pork Cushion",
-      "item_key": null,
-      "category": "meat",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 60,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Whole Cooked Dungeness Crab",
-      "item_key": "crab",
-      "category": "seafood",
-      "price": 14.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 14.99,
-        "per": "lb"
-      },
-      "regular_price": 19.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Coconut Young",
-      "item_key": "coconut",
-      "category": "produce",
-      "price": 1.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 1.99,
-        "per": "each"
-      },
-      "regular_price": 3.99,
-      "percent_off": 50,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop. Best aromatic young coconut"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Fresh Oyster",
-      "item_key": "oysters",
-      "category": "seafood",
-      "price": 14.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "dozen"
-      },
-      "unit_price": {
-        "value": 14.99,
-        "per": "dozen"
-      },
-      "regular_price": 16.99,
-      "percent_off": 12,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Japanese King Crab Cluster",
-      "item_key": null,
-      "category": "seafood",
-      "price": 29.99,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 29.99,
-        "per": "lb"
-      },
-      "regular_price": 39.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Tocino VP, chicken or pork",
-      "item_key": null,
-      "category": "meat",
-      "price": 11.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.99,
-        "per": "lb"
-      },
-      "regular_price": 24.99,
-      "percent_off": 52,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Goldilocks Cake Slice, assorted",
-      "item_key": null,
-      "category": "bakery",
-      "price": 12.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 90,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 65.47,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop. Per pack"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Goldilocks Cake Slice, assorted, single",
-      "item_key": null,
-      "category": "bakery",
-      "price": 9,
-      "quantity": 4,
-      "unit": "pack",
-      "pack": {
-        "size": 90,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 11.34,
-        "per": "lb"
-      },
-      "regular_price": 10.36,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $2.59 each; must buy 4, mix and match"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Goldilocks Fluffy Mamon / Ensaymada, assorted",
-      "item_key": null,
-      "category": "bakery",
-      "price": 9,
-      "quantity": 4,
-      "unit": "pack",
-      "pack": {
-        "size": 98,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 10.41,
-        "per": "lb"
-      },
-      "regular_price": 10.36,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $2.59 each; must buy 4, mix and match"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Goldilocks Fluffy Mamon / Ensaymada, assorted, 5 pack",
-      "item_key": null,
-      "category": "bakery",
-      "price": 10.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 75,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 66.47,
-        "per": "lb"
-      },
-      "regular_price": 12.59,
-      "percent_off": 13,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop. Per pack"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Fisher Farm Rellenong Bangus",
-      "item_key": null,
-      "category": "frozen",
-      "price": 19.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 28.22,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.33,
-        "per": "lb"
-      },
-      "regular_price": 29.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop. Stuffed milkfish",
-      "vegetarian": false
-    },
-    {
-      "store": "seafood-city",
-      "item": "Celery",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.99,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.99,
-        "per": "each"
-      },
-      "regular_price": 1.99,
-      "percent_off": 50,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Per bunch. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Spaghetti Sauce, Filipino style or cheesy queso",
-      "item_key": null,
-      "category": "pantry",
-      "price": 9,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "kg"
-      },
-      "unit_price": {
-        "value": 2.04,
-        "per": "lb"
-      },
-      "regular_price": 11.98,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $5.99 each; when you buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Honey Dew",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.79,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.79,
-        "per": "lb"
-      },
-      "regular_price": 1.29,
-      "percent_off": 39,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Tropical Fruit Cocktail",
-      "item_key": null,
-      "category": "pantry",
-      "price": 9.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 106,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.51,
-        "per": "lb"
-      },
-      "regular_price": 14.99,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Tropical Fruit Cocktail",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 30,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.59,
-        "per": "lb"
-      },
-      "regular_price": 4.59,
-      "percent_off": 35,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Magnolia Evaporated Milk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.99,
-        "per": "lb"
-      },
-      "regular_price": 3.99,
-      "percent_off": 25,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Magnolia Sweetened Condensed Milk",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 14,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.56,
-        "per": "lb"
-      },
-      "regular_price": 4.99,
-      "percent_off": 20,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Pamana Mix, assorted",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5,
-      "quantity": 4,
-      "unit": "pack",
-      "pack": {
-        "size": 30,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 18.9,
-        "per": "lb"
-      },
-      "regular_price": 6.76,
-      "percent_off": 26,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $1.69 each; must buy 4, mix and match. Calamansi, miso soup base and more",
-      "vegetarian": false
-    },
-    {
-      "store": "seafood-city",
-      "item": "Royal Premium Spaghetti",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 900,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 3.02,
-        "per": "lb"
-      },
-      "regular_price": 6.99,
-      "percent_off": 14,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
-    {
-      "store": "seafood-city",
-      "item": "MP Hotdogs Chicken & Pork, assorted",
-      "item_key": null,
-      "category": "meat",
-      "price": 8,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4,
-        "per": "lb"
-      },
-      "regular_price": 11.98,
-      "percent_off": 33,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Was $5.99 each; must buy 2"
-    },
-    {
-      "store": "seafood-city",
-      "item": "Royal Premium Pasta, macaroni elbow or spaghetti",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.99,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 400,
-        "unit": "g"
-      },
-      "unit_price": {
-        "value": 3.39,
-        "per": "lb"
-      },
-      "regular_price": 3.29,
-      "percent_off": 9,
-      "member_price": false,
-      "valid_through": "2026-12-30",
-      "notes": "Seattle store. Price drop"
-    },
     {
       "store": "hmart",
       "item": "Dr. Chung's Food Vegemil Black Bean Soymilk, 2 types, 24 packs of 190 ml",
@@ -8159,2029 +7553,6 @@
       "notes": "Seattle store only. While supplies last"
     },
     {
-      "store": "red-apple",
-      "item": "Premium Beef Boneless Beef New York Steak, value pack",
-      "item_key": "beef-steak",
-      "category": "meat",
-      "price": 18.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 18.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1. USDA Choice, St. Helens Beef"
-    },
-    {
-      "store": "red-apple",
-      "item": "Cold Water Lobster Tail, 4 to 5 oz",
-      "item_key": null,
-      "category": "seafood",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 9.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1"
-    },
-    {
-      "store": "red-apple",
-      "item": "All Natural Bone-In Pork Shoulder Roast",
-      "item_key": "pork-shoulder",
-      "category": "meat",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1. Prairie Fresh Natural"
-    },
-    {
-      "store": "red-apple",
-      "item": "All Natural Baby Back Pork Ribs, single pack",
-      "item_key": "pork-baby-back-ribs",
-      "category": "meat",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 5.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1. Prairie Fresh Natural"
-    },
-    {
-      "store": "red-apple",
-      "item": "Fuji Apples, local",
-      "item_key": "apples",
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 0.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1"
-    },
-    {
-      "store": "red-apple",
-      "item": "Stem & Leaf Mandarins",
-      "item_key": "mandarins",
-      "category": "produce",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1"
-    },
-    {
-      "store": "red-apple",
-      "item": "Jumbo Red or Green Seedless Grapes",
-      "item_key": null,
-      "category": "produce",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1"
-    },
-    {
-      "store": "red-apple",
-      "item": "Darigold Sour Cream, selected",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1"
-    },
-    {
-      "store": "red-apple",
-      "item": "Ore-Ida Potatoes, selected",
-      "item_key": null,
-      "category": "frozen",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.49,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 1"
-    },
-    {
-      "store": "red-apple",
-      "item": "Progresso Soup, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 19,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.35,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Kinder's Seasoning Mix, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 1.1,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 21.82,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Kinder's Gravy Mix, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 1.25,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 19.2,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Campbell's Chunky Soup, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 19,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.51,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Kinder's Seasoning, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 6.4,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.2,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Coppini Extra Virgin Olive Oil",
-      "item_key": null,
-      "category": "pantry",
-      "price": 14.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 33.8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.09,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Cream of Wheat Instant Hot Cereal, original",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.64,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "General Mills Cereal, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 11.7,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.79,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Yuban or Maxwell House Ground Coffee, selected",
-      "item_key": "coffee",
-      "category": "pantry",
-      "price": 14.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 27.9,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.59,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Yami Yogurt, selected",
-      "item_key": "yogurt",
-      "category": "dairy-eggs",
-      "price": 3,
-      "quantity": 5,
-      "unit": "pack",
-      "pack": {
-        "size": 6,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.6,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Chobani Flip Greek Yogurt, selected",
-      "item_key": "yogurt",
-      "category": "dairy-eggs",
-      "price": 3,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 4.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.33,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Country Classic Creamery Butter, salted or unsalted, quarters",
-      "item_key": "butter",
-      "category": "dairy-eggs",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Blue Bonnet Vegetable Spread, quarters",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 2.18,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.18,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Frigo CheeseHeads Original String Cheese, 24 count",
-      "item_key": null,
-      "category": "dairy-eggs",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 8.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Tillamook Cream Cheese or Spread, selected",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 2"
-    },
-    {
-      "store": "red-apple",
-      "item": "Broccoli Crowns",
-      "item_key": "broccoli",
-      "category": "produce",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 1.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Organic Navel Oranges",
-      "item_key": "oranges-navel",
-      "category": "produce",
-      "price": 2.48,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Organic Avocados",
-      "item_key": "avocados",
-      "category": "produce",
-      "price": 5,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 2.5,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "English Cucumbers",
-      "item_key": "cucumbers",
-      "category": "produce",
-      "price": 4,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 2,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Red Radishes, bunch",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "NatureSweet Tomatoes, Cherubs, Glorys or Constellation",
-      "item_key": "tomatoes",
-      "category": "produce",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 9,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.08,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Green Onions, bunch",
-      "item_key": null,
-      "category": "produce",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 0.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Organic Baby Peeled Rainbow Carrots",
-      "item_key": "carrots",
-      "category": "produce",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.97,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Taylor Farms Vegetable Tray with Ranch Dip",
-      "item_key": null,
-      "category": "produce",
-      "price": 11.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 40,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.79,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Litehouse Dip & Spread, selected",
-      "item_key": null,
-      "category": "other",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.31,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Litehouse Family Size Dressing, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 20,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.58,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Franz Specialty Bread or Waffles, selected",
-      "item_key": null,
-      "category": "bakery",
-      "price": 4.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 20,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Seattle Sourdough Sliced Bread, selected",
-      "item_key": null,
-      "category": "bakery",
-      "price": 5.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 32,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.74,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Franz Dinner Rolls, selected, 12 count",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Franz Bagels, selected, 6 count",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.78,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.78,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Near East Couscous or Rice Mix, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Field Roast Sausage or Frankfurters, selected",
-      "item_key": null,
-      "category": "other",
-      "price": 5.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12.95,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.77,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3. Plant-based"
-    },
-    {
-      "store": "red-apple",
-      "item": "Feel Good Foods Potstickers or Egg Rolls, selected",
-      "item_key": null,
-      "category": "frozen",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.17,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3. Chicken"
-    },
-    {
-      "store": "red-apple",
-      "item": "Johnny's French Dip Au Jus",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3",
-      "vegetarian": false
-    },
-    {
-      "store": "red-apple",
-      "item": "Beaver Brand Horseradish, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.92,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Celestial Seasonings Herbal Tea, selected, 20 count",
-      "item_key": null,
-      "category": "pantry",
-      "price": 7,
-      "quantity": 2,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.5,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Six Gun Chili Mixin's, original",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 4,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 17.92,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Maya Kaimal Indian Simmer Sauces, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.73,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Sacla Italia Pasta Sauce, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 3"
-    },
-    {
-      "store": "red-apple",
-      "item": "Premium Beef Boneless Beef Top Sirloin Steaks, value pack",
-      "item_key": "beef-sirloin",
-      "category": "meat",
-      "price": 16.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 16.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4. USDA Choice, St. Helens Beef"
-    },
-    {
-      "store": "red-apple",
-      "item": "Premium Beef Boneless Beef Bottom Round Steaks, value pack",
-      "item_key": "beef-round",
-      "category": "meat",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 8.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Premium Beef Boneless Beef Bottom Round Roast",
-      "item_key": "beef-round",
-      "category": "meat",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 8.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "All Natural Pork Blade Steak, value pack",
-      "item_key": "pork-shoulder",
-      "category": "meat",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4. Prairie Fresh Natural"
-    },
-    {
-      "store": "red-apple",
-      "item": "Foster Farms Chicken Drumsticks, no antibiotics ever, value pack",
-      "item_key": "chicken-drumsticks",
-      "category": "meat",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 2.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Premium Beef Boneless Beef Stew Meat",
-      "item_key": "beef-stew",
-      "category": "meat",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Premium Beef Extra Lean Ground Beef, 85% lean, value pack",
-      "item_key": "beef-ground",
-      "category": "meat",
-      "price": 7.58,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 7.58,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4 and page 6. Ground in store"
-    },
-    {
-      "store": "red-apple",
-      "item": "Fresh Steelhead Fillet",
-      "item_key": null,
-      "category": "seafood",
-      "price": 15.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 15.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Dungeness Crab Sections, frozen",
-      "item_key": "crab",
-      "category": "seafood",
-      "price": 19.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 19.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Colossal EZ Peel Raw White Shrimp, 8 to 12 count",
-      "item_key": "shrimp",
-      "category": "seafood",
-      "price": 14.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 14.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Jumbo Cooked & Peeled White Shrimp, 16 to 20 count",
-      "item_key": "shrimp",
-      "category": "seafood",
-      "price": 14.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 14.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Live Medium Oysters in the Shell",
-      "item_key": "oysters",
-      "category": "seafood",
-      "price": 14.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "dozen"
-      },
-      "unit_price": {
-        "value": 14.98,
-        "per": "dozen"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4. Subject to availability and weather"
-    },
-    {
-      "store": "red-apple",
-      "item": "John Morrell Sliced Bacon, hardwood or applewood",
-      "item_key": "bacon",
-      "category": "meat",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.97,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4 and page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "John Morrell Meat Franks, original or bun length",
-      "item_key": null,
-      "category": "meat",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.97,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Nathan's Famous Beef Franks, selected",
-      "item_key": null,
-      "category": "meat",
-      "price": 6.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.64,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Double R Ranch Hardwood Smoked Beef Franks",
-      "item_key": null,
-      "category": "meat",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 12.8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Buddig Premium Deli Lunch Meat, selected",
-      "item_key": null,
-      "category": "meat",
-      "price": 5.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.48,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4"
-    },
-    {
-      "store": "red-apple",
-      "item": "Johnsonville Meatballs, homestyle or Italian",
-      "item_key": null,
-      "category": "frozen",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 4.65,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 4 and page 6",
-      "vegetarian": false
-    },
-    {
-      "store": "red-apple",
-      "item": "LaBrea French Baguette Bread",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.3,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "9 Inch Cream Pies, selected",
-      "item_key": null,
-      "category": "bakery",
-      "price": 13.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 42,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.33,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5, service bakery"
-    },
-    {
-      "store": "red-apple",
-      "item": "King's Hawaiian Pretzel Slider Buns",
-      "item_key": null,
-      "category": "bakery",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 11,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.7,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "King's Hawaiian Pretzel Bites",
-      "item_key": null,
-      "category": "bakery",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10.2,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 14.09,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "Jon Donaire Family Sized Cheesecakes, selected",
-      "item_key": null,
-      "category": "bakery",
-      "price": 17.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 40,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 7.19,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "King's Pastry Bar Cakes, selected",
-      "item_key": null,
-      "category": "bakery",
-      "price": 16.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 17.7,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 15.35,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "Dietz & Watson Off the Bone Ham",
-      "item_key": "ham",
-      "category": "meat",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 6.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5, service deli"
-    },
-    {
-      "store": "red-apple",
-      "item": "Dietz & Watson Swiss Cheese",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 7.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 7.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5, service deli"
-    },
-    {
-      "store": "red-apple",
-      "item": "Dreamland Cranberry Jalapeno Dip",
-      "item_key": null,
-      "category": "other",
-      "price": 6.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 13.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5, service deli"
-    },
-    {
-      "store": "red-apple",
-      "item": "Michou Gorgonzola or Mexican Street Corn Dip",
-      "item_key": null,
-      "category": "other",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 19.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5, service deli"
-    },
-    {
-      "store": "red-apple",
-      "item": "Michou Moroccan Yam Salad",
-      "item_key": null,
-      "category": "other",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "lb",
-      "unit_price": {
-        "value": 9.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5, service deli"
-    },
-    {
-      "store": "red-apple",
-      "item": "Cabot Cheddar Cheese Bars, selected",
-      "item_key": "cheese-cheddar",
-      "category": "dairy-eggs",
-      "price": 4.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 8.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "Castello Havarti Cheese, selected",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 5.48,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 10.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "Red Apple Cheese, selected",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 5.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 11.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 5"
-    },
-    {
-      "store": "red-apple",
-      "item": "Tillamook Sliced Cheese, selected",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Nalley Chili with Beans, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 6,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 14,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.43,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6",
-      "vegetarian": false
-    },
-    {
-      "store": "red-apple",
-      "item": "Ragu Pasta Sauce, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Ling Ling Potstickers, chicken or pork",
-      "item_key": null,
-      "category": "frozen",
-      "price": 8.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 24,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.99,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Van Camp's Beanee Weenee or Pork and Beans",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 15,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.6,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Manwich Sloppy Joe Sauce, original or thick and chunky",
-      "item_key": null,
-      "category": "pantry",
-      "price": 4,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 15.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 2.06,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Saucy Spoon Baked Beans, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 28,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.43,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Keurig, McCafe or Green Mountain K-Cup Coffee, selected, 10 count",
-      "item_key": null,
-      "category": "pantry",
-      "price": 9.98,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 9.98,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Betty Crocker Brownie Mix, milk chocolate or fudge",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16.3,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.94,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Tillamook Shredded Cheese, selected",
-      "item_key": "cheese-other",
-      "category": "dairy-eggs",
-      "price": 2.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 8,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 5.96,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Old El Paso Taco Shells, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 5,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 6.6,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 6.06,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Guerrero Riquisimas Flour Tortillas, 24 count",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.48,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Ro-Tel Diced Tomatoes, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 10,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.17,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Mission Chunky Salsa, medium or mild",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 3.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "McCormick Taco Seasoning Mix, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 0.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 1,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 15.68,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "S&W Beans, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 3,
-      "quantity": 2,
-      "unit": "pack",
-      "pack": {
-        "size": 15.5,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.55,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Rosarita Refried Beans, selected",
-      "item_key": null,
-      "category": "pantry",
-      "price": 1.98,
-      "quantity": 1,
-      "unit": "pack",
-      "pack": {
-        "size": 16,
-        "unit": "oz"
-      },
-      "unit_price": {
-        "value": 1.98,
-        "per": "lb"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
-      "store": "red-apple",
-      "item": "Guerrero White Corn Tortillas, 80 count",
-      "item_key": null,
-      "category": "bakery",
-      "price": 3.48,
-      "quantity": 1,
-      "unit": "each",
-      "unit_price": {
-        "value": 3.48,
-        "per": "each"
-      },
-      "regular_price": null,
-      "percent_off": null,
-      "member_price": false,
-      "valid_through": "2026-12-31",
-      "notes": "Page 6"
-    },
-    {
       "store": "met-market",
       "item": "Metropolitan Market Leanest Ground Beef",
       "item_key": "beef-ground",
@@ -11918,6 +9289,1990 @@
       "member_price": false,
       "valid_through": null,
       "notes": "NCG Co+op Deals flyer page 15; not all items carried by Central Co-op"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pork Loin Chop Skin-On",
+      "item_key": "pork-chops",
+      "category": "meat",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Layang Scad",
+      "item_key": null,
+      "category": "seafood",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Corned Beef Chunky",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.33,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $5.99 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Tomi Sardines Tomato Sauce, regular or chili",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5,
+      "quantity": 5,
+      "unit": "pack",
+      "pack": {
+        "size": 155,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.93,
+        "per": "lb"
+      },
+      "regular_price": 6.45,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $1.29 each; must buy 5"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Tiparos Fish Sauce Round",
+      "item_key": null,
+      "category": "pantry",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 23,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.78,
+        "per": "lb"
+      },
+      "regular_price": 9.98,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $4.99 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pork Cushion",
+      "item_key": null,
+      "category": "meat",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 60,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "SFC Cigar Minnow",
+      "item_key": null,
+      "category": "seafood",
+      "price": 5.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.5,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": 6.99,
+      "percent_off": 14,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop. Per bag"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Coconut Young",
+      "item_key": "coconut",
+      "category": "produce",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.99,
+        "per": "each"
+      },
+      "regular_price": 3.99,
+      "percent_off": 50,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop. Best aromatic young coconut"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Bok Choy Baby (Shang Hai)",
+      "item_key": "bok-choy",
+      "category": "produce",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.99,
+        "per": "lb"
+      },
+      "regular_price": 2.99,
+      "percent_off": 67,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Kabocha",
+      "item_key": "squash-winter",
+      "category": "produce",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.99,
+        "per": "lb"
+      },
+      "regular_price": 1.59,
+      "percent_off": 38,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Mang Tomas Sauce Lechon",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 19.4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.29,
+        "per": "lb"
+      },
+      "regular_price": 4.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop. All purpose sauce",
+      "vegetarian": false
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Corned Beef Trapezoid, regular or less sodium",
+      "item_key": null,
+      "category": "pantry",
+      "price": 11,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.33,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 8,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $5.99 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Jufran Banana Sauce Regular",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 19,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.53,
+        "per": "lb"
+      },
+      "regular_price": 6.58,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $3.29 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "UFC Banana Sauce Regular",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 19.4,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.47,
+        "per": "lb"
+      },
+      "regular_price": 6.58,
+      "percent_off": 9,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $3.29 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Tocino, chicken or pork",
+      "item_key": null,
+      "category": "meat",
+      "price": 12,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8,
+        "per": "lb"
+      },
+      "regular_price": 25.98,
+      "percent_off": 54,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $12.99 each; must buy 2",
+      "vegetarian": false
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Tocino VP, chicken or pork",
+      "item_key": null,
+      "category": "meat",
+      "price": 11.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 24.99,
+      "percent_off": 52,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Price drop",
+      "vegetarian": false
+    },
+    {
+      "store": "seafood-city",
+      "item": "MP Hotdogs Chicken & Pork, assorted",
+      "item_key": null,
+      "category": "meat",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $5.99 each; must buy 2"
+    },
+    {
+      "store": "seafood-city",
+      "item": "Pamana Hotdog, regular or cheese",
+      "item_key": null,
+      "category": "meat",
+      "price": 8,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.33,
+        "per": "lb"
+      },
+      "regular_price": 11.98,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2027-01-06",
+      "notes": "Seattle store. Was $5.99 each; must buy 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Honeycrisp Apples, local",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 1.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1"
+    },
+    {
+      "store": "red-apple",
+      "item": "Dekopon Mandarins",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1"
+    },
+    {
+      "store": "red-apple",
+      "item": "Gold Pineapple",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1"
+    },
+    {
+      "store": "red-apple",
+      "item": "Jumbo Artichokes",
+      "item_key": null,
+      "category": "produce",
+      "price": 6,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 3,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1"
+    },
+    {
+      "store": "red-apple",
+      "item": "Fresh Green or Red Leaf Lettuce",
+      "item_key": null,
+      "category": "produce",
+      "price": 3,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1"
+    },
+    {
+      "store": "red-apple",
+      "item": "Premium Beef Boneless Beef Top Sirloin Steak, value pack",
+      "item_key": "beef-sirloin",
+      "category": "meat",
+      "price": 14.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 14.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1. USDA Choice, St. Helens Beef"
+    },
+    {
+      "store": "red-apple",
+      "item": "All Natural Bone-In Pork Shoulder Roast",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1. Prairie Fresh Natural"
+    },
+    {
+      "store": "red-apple",
+      "item": "Foster Farms Boneless Skinless Chicken Breast, value pack",
+      "item_key": "chicken-breast-boneless",
+      "category": "meat",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 1. No antibiotics ever"
+    },
+    {
+      "store": "red-apple",
+      "item": "Mission Soft Taco Flour Tortillas, 10 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 2.78,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.78,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Wish-Bone Dressing, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.18,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Yuban or Maxwell House Ground Coffee, selected",
+      "item_key": "coffee",
+      "category": "pantry",
+      "price": 14.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 27.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.59,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Post Large Size Cereal, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.38,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Kellogg's Giant Size Cereal, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 29.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.24,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Rader Farms Frozen Fruits, selected",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.33,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Birds Eye C&W Vegetables, selected",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Green Giant Vegetables with Sauce, selected",
+      "item_key": null,
+      "category": "frozen",
+      "price": 5,
+      "quantity": 4,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 2"
+    },
+    {
+      "store": "red-apple",
+      "item": "Yami Whole Milk Yogurt, selected",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.74,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Pages 2 and 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Frigo Snack or String Cheese, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.97,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Pages 2 and 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Cara Cara Oranges",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.28,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.28,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Organic White Mushrooms, whole or sliced",
+      "item_key": null,
+      "category": "produce",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.1,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Organic Green Kale",
+      "item_key": null,
+      "category": "produce",
+      "price": 5,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Per bunch"
+    },
+    {
+      "store": "red-apple",
+      "item": "Organic Celery",
+      "item_key": null,
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Per bunch"
+    },
+    {
+      "store": "red-apple",
+      "item": "Jumbo Mangoes",
+      "item_key": null,
+      "category": "produce",
+      "price": 5,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 2.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Fancy Large Lemons",
+      "item_key": "lemons",
+      "category": "produce",
+      "price": 0.78,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 0.78,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Whole Carrots, 2 lb bag",
+      "item_key": "carrots",
+      "category": "produce",
+      "price": 2.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.24,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Jumbo Red Onions",
+      "item_key": null,
+      "category": "produce",
+      "price": 0.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 0.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Franz Specialty Bread or Waffles, selected",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. 20 oz bread or 6 count waffles"
+    },
+    {
+      "store": "red-apple",
+      "item": "Seattle Sourdough Sliced Bread, selected",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.74,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Franz Dinner Rolls, selected, 12 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3"
+    },
+    {
+      "store": "red-apple",
+      "item": "Franz Bagels, selected, 6 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Pages 3 and 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Dietz & Watson White American Cheese",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service deli"
+    },
+    {
+      "store": "red-apple",
+      "item": "Dietz & Watson London Broil Roast Beef",
+      "item_key": null,
+      "category": "meat",
+      "price": 12.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 12.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service deli"
+    },
+    {
+      "store": "red-apple",
+      "item": "Cupcakes, selected, 6 to 12 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 5.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service bakery"
+    },
+    {
+      "store": "red-apple",
+      "item": "Kimberley's Gourmet Filled Cupcakes, selected, 4 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 6.58,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 6.58,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service bakery"
+    },
+    {
+      "store": "red-apple",
+      "item": "Sweet P's Swiss Rolls, chocolate/vanilla or strawberry shortcake",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14.1,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service bakery"
+    },
+    {
+      "store": "red-apple",
+      "item": "Prairie City Donut Holes Cup, selected",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.28,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 10.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service bakery"
+    },
+    {
+      "store": "red-apple",
+      "item": "La Brea Take & Bake Ciabatta Rolls, 4 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service bakery"
+    },
+    {
+      "store": "red-apple",
+      "item": "Rich's Cake Slices, selected",
+      "item_key": null,
+      "category": "bakery",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.8,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 3. Service bakery"
+    },
+    {
+      "store": "red-apple",
+      "item": "Premium Beef Boneless Beef Bottom Round Roast",
+      "item_key": "beef-round",
+      "category": "meat",
+      "price": 8.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. USDA Choice, St. Helens Beef"
+    },
+    {
+      "store": "red-apple",
+      "item": "Premium Beef Boneless Beef Bottom Round Steaks, value pack",
+      "item_key": "beef-round",
+      "category": "meat",
+      "price": 8.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "Creative King Salmon Fillet, farm raised",
+      "item_key": null,
+      "category": "seafood",
+      "price": 27.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 27.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. Fresh"
+    },
+    {
+      "store": "red-apple",
+      "item": "Fresh Manila Steamer Clams",
+      "item_key": "clams",
+      "category": "seafood",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. Subject to availability"
+    },
+    {
+      "store": "red-apple",
+      "item": "EZ Peel Raw White Shrimp, colossal, 8 to 12 count",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 14.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 14.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "Cold Water Lobster Tail, 4 to 5 oz",
+      "item_key": null,
+      "category": "seafood",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 9.98,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "Foster Farms Whole Body Fryers",
+      "item_key": "chicken-whole",
+      "category": "meat",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. No antibiotics ever"
+    },
+    {
+      "store": "red-apple",
+      "item": "Premium Beef Extra Lean Ground Beef, 85% lean, value pack",
+      "item_key": "beef-ground",
+      "category": "meat",
+      "price": 7.58,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.58,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. Ground in store"
+    },
+    {
+      "store": "red-apple",
+      "item": "All Natural Baby Back Pork Ribs, single pack",
+      "item_key": "pork-baby-back-ribs",
+      "category": "meat",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. Prairie Fresh Natural"
+    },
+    {
+      "store": "red-apple",
+      "item": "All Natural Pork Blade Steaks, value pack",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4. Prairie Fresh Natural"
+    },
+    {
+      "store": "red-apple",
+      "item": "Premium Beef Boneless Beef Stir-Fry",
+      "item_key": null,
+      "category": "meat",
+      "price": 9.98,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 9.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "John Morrell Smoked Sliced Bacon, applewood or hardwood",
+      "item_key": "bacon",
+      "category": "meat",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.97,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "Buddig Premium Deli Lunch Meat, selected",
+      "item_key": null,
+      "category": "meat",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "Double R Ranch Hardwood Smoked Beef Franks",
+      "item_key": null,
+      "category": "meat",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4"
+    },
+    {
+      "store": "red-apple",
+      "item": "Johnsonville Meatballs, homestyle or Italian",
+      "item_key": null,
+      "category": "frozen",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.65,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 4",
+      "vegetarian": false
+    },
+    {
+      "store": "red-apple",
+      "item": "Organic Gala Apples, 2 lb bag",
+      "item_key": "apples",
+      "category": "produce",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 1.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Organic Broccoli",
+      "item_key": "broccoli",
+      "category": "produce",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "BelGioioso Fresh Mozzarella, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 8.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "BelGioioso Marinated Mozzarella Ciliegine, cup",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.31,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Essential Baking Take & Bake Bread, sourdough, garlic or French",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Flax4Life Gluten-Free Flax Muffins, selected, frozen",
+      "item_key": null,
+      "category": "bakery",
+      "price": 7.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 14,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 9.12,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Sabra Hummus, selected",
+      "item_key": null,
+      "category": "other",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 7.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "BelGioioso Italian Style Cheese Wedges, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 12.74,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5. Parmesan or Romano"
+    },
+    {
+      "store": "red-apple",
+      "item": "Nancy's Probiotic Yogurt, selected",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.74,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Traditional Medicinals Organic Tea, selected, 16 count",
+      "item_key": null,
+      "category": "pantry",
+      "price": 7,
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.5,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Bob's Red Mill Rolled Oats, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Almond Breeze Almondmilk, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 32,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Organic Valley Protein Plus Milk, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 5.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 48,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.83,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Zoup! Thoughtfully Crafted Soup, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Cleveland Kraut or Kimchi, selected",
+      "item_key": null,
+      "category": "other",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.48,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 5"
+    },
+    {
+      "store": "red-apple",
+      "item": "Darigold Cottage Cheese, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 2.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.98,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Better Oats Instant Oatmeal, selected, 10 count",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 3.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Snoqualmie Falls Lodge Oatmeal, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 28,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.42,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Snoqualmie Falls Lodge Pancake & Waffle Mix",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 24,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Morning Star Farms Meatless Products, selected",
+      "item_key": null,
+      "category": "other",
+      "price": 4.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.64,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Kellogg's Special K Cereal, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.98,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 12.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4.94,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Chobani Zero Sugar Yogurt, selected",
+      "item_key": "yogurt",
+      "category": "dairy-eggs",
+      "price": 5,
+      "quantity": 5,
+      "unit": "pack",
+      "pack": {
+        "size": 5.3,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.02,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Mission Carb Balance Flour Tortillas, selected, 8 count",
+      "item_key": null,
+      "category": "bakery",
+      "price": 4.48,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.48,
+        "per": "each"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Planet Oat Oatmilk or Creamer, selected",
+      "item_key": null,
+      "category": "dairy-eggs",
+      "price": 3.48,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 52,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.07,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Post Cereal, selected",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Birds Eye Steamfresh Vegetables, selected",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 10.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 2.96,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
+    },
+    {
+      "store": "red-apple",
+      "item": "Chicken of the Sea Chunk Light Tuna in Water",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5,
+      "quantity": 4,
+      "unit": "pack",
+      "pack": {
+        "size": 5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 4,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-05",
+      "notes": "Page 6"
     }
   ]
 }
