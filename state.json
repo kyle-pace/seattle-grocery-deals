@@ -18,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-30T19:25:24.962Z",
+      "error_at": "2026-12-31T00:38:26.809Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -28,14 +28,7 @@
         "SALES FOR 12.30.26 - 1.05.26"
       ],
       "seen_at": "2026-12-30T19:25:24.962Z",
-      "updated_at": "2026-12-25T00:42:04.708Z",
-      "pending": {
-        "since": "2026-12-30T19:25:24.962Z",
-        "live_before": "2026-12-16|https://www.centralcoop.coop/s/Coop_Deals_2026_Dec_Flyer_West_B.pdf https://www.centralcoop.coop/freshdeals|4b4fbbd13658",
-        "fires": 1,
-        "fired_at": "2026-12-30T19:25:24.962Z",
-        "session": "https://claude.ai/code/cse_015KDcQCPzy9GNfV4ot4CwPU"
-      }
+      "updated_at": "2026-12-31T00:38:26.809Z"
     },
     "smith-brothers": {
       "fingerprint": "111cdd9e3be2fee7",
@@ -45,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-30T19:25:24.962Z",
+      "error_at": "2026-12-31T00:38:26.809Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -86,10 +79,7 @@
         "img.awsprod.99ranch.com/ffb5023b9e4643a0938857fe33bd29d3.jpeg"
       ],
       "seen_at": "2026-12-25T15:10:22.531Z",
-      "updated_at": "2026-12-25T20:50:15.159Z",
-      "error": "HTTP 403",
-      "error_at": "2026-12-30T19:25:24.962Z",
-      "error_since": "2026-12-30T11:45:46.845Z"
+      "updated_at": "2026-12-25T20:50:15.159Z"
     },
     "viet-wah": {
       "fingerprint": "31b9ca1e30a6d73b",
@@ -162,15 +152,6 @@
       "since": "2026-12-27T02:28:17.278Z",
       "notified_at": "2026-12-27T02:28:26.458Z",
       "issue": 109
-    },
-    "watch:99-ranch": {
-      "store": "99-ranch",
-      "kind": "watch",
-      "title": "99 Ranch Market: the flyer watcher can't read its page",
-      "body": "Since 2026-12-30 11:45 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-30T19:25:24.962Z",
-      "issue": 111,
-      "notified_at": "2026-12-30T19:25:32.652Z"
     }
   },
   "resolved": []
