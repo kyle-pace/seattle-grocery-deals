@@ -18,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-01T03:09:33.705Z",
+      "error_at": "2027-01-01T11:46:06.972Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -38,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-01T03:09:33.705Z",
+      "error_at": "2027-01-01T11:46:06.972Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -65,39 +65,42 @@
       "updated_at": "2027-01-01T03:09:33.705Z"
     },
     "99-ranch": {
-      "fingerprint": "441eb5a382d3d504",
+      "fingerprint": "1059d5e0e365836b",
       "matches": [
-        "img.awsprod.99ranch.com/27c3f17284874ee9a450276e07fcc433.jpeg",
-        "img.awsprod.99ranch.com/314f58a4ca514acc861c69b8dab9386e.jpeg",
-        "img.awsprod.99ranch.com/3f206fb0707746209fbb81c91d8ad14d.jpeg",
-        "img.awsprod.99ranch.com/50ee066237c14da3918afaf7226f1451.jpeg",
-        "img.awsprod.99ranch.com/7f0190f2fa0c47948cd55515a58366b5.jpeg",
-        "img.awsprod.99ranch.com/b1c685a739eb4ee79838fe37ad4397e6.jpeg",
-        "img.awsprod.99ranch.com/b1f57df3185e4a6db027abf1f3d7de25.jpeg",
-        "img.awsprod.99ranch.com/b31bfe1d75fb46fd9b8a8de525394051.jpeg",
-        "img.awsprod.99ranch.com/c5601de28f344602afac2ac533e5e1f8.jpeg",
-        "img.awsprod.99ranch.com/ffb5023b9e4643a0938857fe33bd29d3.jpeg"
+        "img.awsprod.99ranch.com/05fcd2afa7744fa0a4a2cbf630fad5d7.jpeg",
+        "img.awsprod.99ranch.com/4a57ba13bdbc4719a6379a2cede0a2f4.jpeg",
+        "img.awsprod.99ranch.com/51e091d838694401b60bec8bed2ff412.jpeg",
+        "img.awsprod.99ranch.com/728322b8136a4cb8ba4b77813e440fd4.jpeg",
+        "img.awsprod.99ranch.com/80214eba57fc481b93619a350a3deacb.jpeg",
+        "img.awsprod.99ranch.com/83ee48c52aa14949accd1eb59b3774c0.jpeg",
+        "img.awsprod.99ranch.com/8f35cc803a1a4ffe9a26c40b12bd5361.jpeg",
+        "img.awsprod.99ranch.com/9ebc619cab8046399369104d5f669787.jpeg",
+        "img.awsprod.99ranch.com/baf668356fe54348abf947521721f00b.jpeg"
       ],
-      "seen_at": "2026-12-25T15:10:22.531Z",
+      "seen_at": "2027-01-01T11:46:06.972Z",
       "updated_at": "2026-12-25T20:50:15.159Z",
-      "error": "HTTP 403",
-      "error_at": "2027-01-01T03:09:33.705Z",
-      "error_since": "2026-12-31T07:57:06.734Z"
+      "pending": {
+        "since": "2027-01-01T11:46:06.972Z",
+        "live_before": "2026-12-25|https://img.awsprod.99ranch.com/b1f57df3185e4a6db027abf1f3d7de25.jpeg https://img.awsprod.99ranch.com/ffb5023b9e4643a0938857fe33bd29d3.jpeg https://img.awsprod.99ranch.com/314f58a4ca514acc861c69b8dab9386e.jpeg https://img.awsprod.99ranch.com/27c3f17284874ee9a450276e07fcc433.jpeg https://img.awsprod.99ranch.com/50ee066237c14da3918afaf7226f1451.jpeg https://img.awsprod.99ranch.com/b1c685a739eb4ee79838fe37ad4397e6.jpeg https://img.awsprod.99ranch.com/b31bfe1d75fb46fd9b8a8de525394051.jpeg https://img.awsprod.99ranch.com/c5601de28f344602afac2ac533e5e1f8.jpeg https://img.awsprod.99ranch.com/3f206fb0707746209fbb81c91d8ad14d.jpeg https://img.awsprod.99ranch.com/7f0190f2fa0c47948cd55515a58366b5.jpeg https://www.99ranch.com/stores/promotions/1791|2021cae9bfc7",
+        "fires": 1,
+        "fired_at": "2027-01-01T11:46:06.972Z",
+        "session": "https://claude.ai/code/cse_015KDcQEGW5nsNeKaqRw6zmw"
+      }
     },
     "viet-wah": {
-      "fingerprint": "31b9ca1e30a6d73b",
+      "fingerprint": "964ab7553e6bd575",
       "matches": [
-        "single-post/weekly-ad-dec-18-24-2026",
-        "single-post/weekly-ad-dec-25-31-2026"
+        "single-post/weekly-ad-dec-25-31-2026",
+        "single-post/weekly-ad-jan-1-7-2027"
       ],
-      "seen_at": "2026-12-26T14:25:41.728Z",
+      "seen_at": "2027-01-01T11:46:06.972Z",
       "updated_at": "2026-12-18T08:07:52.218Z",
       "pending": {
-        "since": "2026-12-26T14:25:41.728Z",
+        "since": "2027-01-01T11:46:06.972Z",
         "live_before": "2026-12-25|https://static.wixstatic.com/media/d268df_6cb77c35731a40c5a1b9567ab8967623~mv2.jpg https://www.vietwah.com/single-post/weekly-ad-dec-25-31-2026|4021ee5efd9e",
-        "fires": 3,
-        "fired_at": "2026-12-26T22:44:41.331Z",
-        "session": "https://claude.ai/code/cse_015KDcQFcpzAXZ1RXd66L69C"
+        "fires": 1,
+        "fired_at": "2027-01-01T11:46:06.972Z",
+        "session": "https://claude.ai/code/cse_015KDcQEGW5nsNeKaqRw6zmw"
       }
     },
     "asian-family-market": {
@@ -146,24 +149,6 @@
       "since": "2026-12-25T20:50:15.159Z",
       "notified_at": "2026-12-25T20:50:23.428Z",
       "issue": 108
-    },
-    "stuck:viet-wah:31b9ca1e30a6d73b": {
-      "store": "viet-wah",
-      "kind": "stuck",
-      "title": "Viet-Wah: new flyer spotted, update never landed",
-      "body": "The routine was started 3 times since 2026-12-26 and the site still has the old flyer. Last run: https://claude.ai/code/cse_015KDcQFcpzAXZ1RXd66L69C",
-      "since": "2026-12-27T02:28:17.278Z",
-      "notified_at": "2026-12-27T02:28:26.458Z",
-      "issue": 109
-    },
-    "watch:99-ranch": {
-      "store": "99-ranch",
-      "kind": "watch",
-      "title": "99 Ranch Market: the flyer watcher can't read its page",
-      "body": "Since 2026-12-31 07:57 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-31T16:18:09.098Z",
-      "notified_at": "2026-12-31T16:18:16.223Z",
-      "issue": 112
     }
   },
   "resolved": []
