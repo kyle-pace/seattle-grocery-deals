@@ -18,7 +18,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-31T22:07:54.441Z",
+      "error_at": "2027-01-01T03:09:33.705Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -38,7 +38,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2026-12-31T22:07:54.441Z",
+      "error_at": "2027-01-01T03:09:33.705Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -62,14 +62,7 @@
         "images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798754461400-3DKQLM6PLPPL6IYIEP36/010127+WA+HMart+Weekly_eng.jpg"
       ],
       "seen_at": "2026-12-31T22:07:54.441Z",
-      "updated_at": "2026-12-25T07:36:06.667Z",
-      "pending": {
-        "since": "2026-12-31T22:07:54.441Z",
-        "live_before": "2026-12-25|https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149613254-BUASOL8L3ZYJVB47TFWG/122526+WA+HMart+Weekly_eng.jpg https://images.squarespace-cdn.com/content/v1/5bf5bb0b36099b293afa2918/1798149610317-R1226MU2A6MJMYYPMCHC/122526+WA+HMart+Weekly.jpg https://www.hmartus.com/weekly-sale-wa|f56e26fa1d6f",
-        "fires": 1,
-        "fired_at": "2026-12-31T22:07:54.441Z",
-        "session": "https://claude.ai/code/cse_015KDcQFZxbYgUShBuorsjvg"
-      }
+      "updated_at": "2027-01-01T03:09:33.705Z"
     },
     "99-ranch": {
       "fingerprint": "441eb5a382d3d504",
@@ -88,7 +81,7 @@
       "seen_at": "2026-12-25T15:10:22.531Z",
       "updated_at": "2026-12-25T20:50:15.159Z",
       "error": "HTTP 403",
-      "error_at": "2026-12-31T22:07:54.441Z",
+      "error_at": "2027-01-01T03:09:33.705Z",
       "error_since": "2026-12-31T07:57:06.734Z"
     },
     "viet-wah": {
