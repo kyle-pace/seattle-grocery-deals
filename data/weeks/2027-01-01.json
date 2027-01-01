@@ -3,28 +3,24 @@
   "flyers": [
     {
       "store": "lams",
-      "status": "stale",
-      "valid_from": "2026-12-25",
-      "valid_through": "2026-12-31",
+      "status": "partial",
+      "valid_from": "2027-01-01",
+      "valid_through": "2027-01-07",
       "links": [
         {
           "label": "Seattle Store Sale",
-          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/981177806_1881013003823852_3609862992754188436_n.jpg"
-        },
-        {
-          "label": "Weekly Sale both stores",
-          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/939744635_1881012997157186_4121630253999603463_n.jpg"
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2019/06/982030402_1889409299650889_31520699374573769_n.jpg"
         },
         {
           "label": "Tukwila Filipino Sale",
-          "url": "https://www.lamsseafood.com/wp-content/uploads/2025/04/980893442_1881013130490506_91751280907523011_n.jpg"
+          "url": "https://www.lamsseafood.com/wp-content/uploads/2025/04/981976313_1889409216317564_7749390633756227556_n.jpg"
         },
         {
           "label": "Flyer page",
           "url": "https://lamsseafood.com/specials"
         }
       ],
-      "note": "The flyer that ended 2026-12-31 is the latest one read; waiting for the next one."
+      "note": "The Weekly Sale sheet covering both stores was not posted yet on Jan 1, so only the Seattle sheet and the Tukwila Filipino Sale sheet were read."
     },
     {
       "store": "uwajimaya",
@@ -9709,6 +9705,376 @@
       "member_price": false,
       "valid_through": "2027-01-07",
       "notes": ""
+    },
+    {
+      "store": "lams",
+      "item": "LKK Premium Dark Soy Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16.9,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 3.11,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Seattle store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chin Su Chili Sauce",
+      "item_key": null,
+      "category": "pantry",
+      "price": 0.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 8.8,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.8,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Safoco Rice Macaroni, large",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 400,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.82,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Seattle store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Jackfruit, Fresh Whole #1",
+      "item_key": null,
+      "category": "produce",
+      "price": 1.19,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.19,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pork Shoulder Boneless",
+      "item_key": "pork-shoulder",
+      "category": "meat",
+      "price": 3.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Seattle store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chicken Feet Bone-in",
+      "item_key": "chicken-feet",
+      "category": "meat",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 2.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Seattle store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chinese Broccoli",
+      "item_key": "greens-asian",
+      "category": "produce",
+      "price": 1.69,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.69,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Seattle store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Yam, Japanese #1",
+      "item_key": "sweet-potatoes",
+      "category": "produce",
+      "price": 1.79,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.79,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Catfish Fresh",
+      "item_key": "catfish",
+      "category": "seafood",
+      "price": 4.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Golden Pompano, frozen",
+      "item_key": null,
+      "category": "seafood",
+      "price": 5.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Frozen. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Golden Pompano, fresh",
+      "item_key": null,
+      "category": "seafood",
+      "price": 5.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 5.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Oyster Live, large/small, 2 dozen bag",
+      "item_key": "oysters",
+      "category": "seafood",
+      "price": 18.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "dozen"
+      },
+      "unit_price": {
+        "value": 9.49,
+        "per": "dozen"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Seattle store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "CK Coconut Gel",
+      "item_key": null,
+      "category": "pantry",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 18,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 1.77,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "DoDo Tofu Fish Cake, frozen",
+      "item_key": null,
+      "category": "frozen",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Pork Baby Back Rib",
+      "item_key": "pork-baby-back-ribs",
+      "category": "meat",
+      "price": 3.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 3.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Chicken Leg Quarter",
+      "item_key": "chicken-leg-quarters",
+      "category": "meat",
+      "price": 1.29,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.29,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Atlantic Salmon Fillet, fresh",
+      "item_key": "salmon-atlantic",
+      "category": "seafood",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 9.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "Atlantic Salmon Steak, fresh",
+      "item_key": "salmon-atlantic",
+      "category": "seafood",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Tukwila store only. While supplies last"
+    },
+    {
+      "store": "lams",
+      "item": "26-30 PD White Shrimp, 2 lb bag",
+      "item_key": "shrimp",
+      "category": "seafood",
+      "price": 12.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 2,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 6.5,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-07",
+      "notes": "Peeled and deveined, tail off. Frozen. Tukwila store only. While supplies last"
     }
   ]
 }
