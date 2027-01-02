@@ -24,32 +24,27 @@
     },
     {
       "store": "uwajimaya",
-      "status": "stale",
-      "valid_from": "2026-12-16",
-      "valid_through": "2026-12-22",
+      "status": "full",
+      "valid_from": "2027-01-02",
+      "valid_through": "2027-01-12",
       "links": [
         {
           "label": "Weekly ad (PDF)",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-01.02.27.pdf"
         },
         {
           "label": "Page 1",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-16.jpg"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/January-2-1-scaled.jpg"
         },
         {
           "label": "Page 2",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-162.jpg"
-        },
-        {
-          "label": "Page 3 Osechi",
-          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/December-233.jpg"
+          "url": "https://www.uwajimaya.com/wp-content/uploads/2026/12/January-22.jpg"
         },
         {
           "label": "Flyer page",
           "url": "https://www.uwajimaya.com/weekly-specials/"
         }
-      ],
-      "note": "The flyer that ended 2026-12-22 is the latest one read; waiting for the next one."
+      ]
     },
     {
       "store": "central-coop",
@@ -10888,6 +10883,446 @@
       "member_price": false,
       "valid_through": "2027-01-07",
       "notes": "Seattle store only."
+    },
+    {
+      "store": "uwajimaya",
+      "item": "House Foods Organic Tofu Cutlet",
+      "item_key": null,
+      "category": "other",
+      "price": 2.59,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 6.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 6.38,
+        "per": "lb"
+      },
+      "regular_price": 3.49,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Firm tofu with lightly browned edges. Save 90¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Saba Mackerel Fillet, previously frozen",
+      "item_key": "mackerel",
+      "category": "seafood",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 7.99,
+        "per": "lb"
+      },
+      "regular_price": 9.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Cleaned and ready to cook. Save $2.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shine Muscat Grapes (Korea)",
+      "item_key": null,
+      "category": "produce",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 450,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 9.06,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Available from Tuesday, Jan 5. Save up to $6.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Satsuma Imo Japanese Sweet Potatoes",
+      "item_key": "sweet-potatoes",
+      "category": "produce",
+      "price": 1.49,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 1.49,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save up to $1.50/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Hokto Organic Buna Shimeji Mushrooms",
+      "item_key": null,
+      "category": "produce",
+      "price": 6,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 3.5,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 13.71,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save up to $1.98 when you buy 2"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Mary's Free-Range Chicken Thighs, bone-in",
+      "item_key": "chicken-thighs",
+      "category": "meat",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 4.99,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save $1.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Thin Sliced Pork Shoulder, boneless",
+      "item_key": null,
+      "category": "meat",
+      "price": 6.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 6.99,
+        "per": "lb"
+      },
+      "regular_price": 8.99,
+      "percent_off": 22,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save $2.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Painted Hills Beef Stew Meat",
+      "item_key": "beef-stew",
+      "category": "meat",
+      "price": 8.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 8.99,
+        "per": "lb"
+      },
+      "regular_price": 11.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "USDA Choice. Save $3.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Ahi Tuna Sashimi Block",
+      "item_key": null,
+      "category": "seafood",
+      "price": 22.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 22.99,
+        "per": "lb"
+      },
+      "regular_price": 29.99,
+      "percent_off": 23,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Yellowfin loin. Save $7.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Tuna Poke",
+      "item_key": null,
+      "category": "seafood",
+      "price": 17.99,
+      "quantity": 1,
+      "unit": "lb",
+      "unit_price": {
+        "value": 17.99,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save up to $2.00/lb"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Tamanishiki Super Premium Short Grain Rice",
+      "item_key": "rice-short-grain",
+      "category": "pantry",
+      "price": 29.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 2,
+        "per": "lb"
+      },
+      "regular_price": 35.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save $6.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Shirakiku Calrose Rice",
+      "item_key": "rice-medium-grain",
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 0.93,
+        "per": "lb"
+      },
+      "regular_price": 20.49,
+      "percent_off": 32,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Medium grain. Save $6.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kewpie Mayonnaise",
+      "item_key": null,
+      "category": "pantry",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 15.72,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.08,
+        "per": "lb"
+      },
+      "regular_price": 5.99,
+      "percent_off": 17,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Made in Japan. Save $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Iida Umeboshi, honey or shiso",
+      "item_key": null,
+      "category": "pantry",
+      "price": 13.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 1.76,
+        "unit": "lb"
+      },
+      "unit_price": {
+        "value": 7.95,
+        "per": "lb"
+      },
+      "regular_price": 18.99,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Japanese pickled plums. Save $5.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Surasang Rice Cakes, sliced, stick or snowman-shaped, frozen",
+      "item_key": null,
+      "category": "other",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 650,
+        "unit": "g"
+      },
+      "unit_price": {
+        "value": 2.09,
+        "per": "lb"
+      },
+      "regular_price": 3.79,
+      "percent_off": 21,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save 80¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Ajinomoto Shumai Dumplings, frozen, 15.87-17.46 oz",
+      "item_key": null,
+      "category": "frozen",
+      "price": 7.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 7.99,
+        "per": "each"
+      },
+      "regular_price": 9.99,
+      "percent_off": 20,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Assorted: chicken, crab, shrimp or pork. Save $2.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Dongwon Super Tuna BTS Jin Edition, light or hot pepper, 4 pk",
+      "item_key": null,
+      "category": "pantry",
+      "price": 9.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 9.99,
+        "per": "each"
+      },
+      "regular_price": 12.99,
+      "percent_off": 23,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Canned tuna. Save $3.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Lee Kum Kee Soup Bases",
+      "item_key": null,
+      "category": "pantry",
+      "price": 5,
+      "quantity": 2,
+      "unit": "pack",
+      "pack": {
+        "size": 7,
+        "unit": "oz"
+      },
+      "unit_price": {
+        "value": 5.71,
+        "per": "lb"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Assorted. Save up to $2.18 when you buy 2"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Myojo Ramen, frozen, 3 servings",
+      "item_key": null,
+      "category": "other",
+      "price": 4.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 4.99,
+        "per": "each"
+      },
+      "regular_price": 7.49,
+      "percent_off": 33,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Assorted: shoyu, shio, miso or tonkotsu. Save $2.50"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Kibun Daifuku Mochi, 1 pc",
+      "item_key": null,
+      "category": "bakery",
+      "price": 1.99,
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": {
+        "value": 1.99,
+        "per": "each"
+      },
+      "regular_price": 2.69,
+      "percent_off": 26,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Assorted mochi with red bean filling. Previously frozen. Save 70¢"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Yamamotoyama Tea",
+      "item_key": null,
+      "category": "pantry",
+      "price": 2.99,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 16,
+        "unit": "ct"
+      },
+      "unit_price": {
+        "value": 0.19,
+        "per": "each"
+      },
+      "regular_price": 3.99,
+      "percent_off": 25,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Tea bags, assorted. Save $1.00"
+    },
+    {
+      "store": "uwajimaya",
+      "item": "Yaegaki Mirin Cooking Wine",
+      "item_key": null,
+      "category": "pantry",
+      "price": 6.49,
+      "quantity": 1,
+      "unit": "pack",
+      "pack": {
+        "size": 750,
+        "unit": "ml"
+      },
+      "unit_price": {
+        "value": 8.65,
+        "per": "l"
+      },
+      "regular_price": null,
+      "percent_off": null,
+      "member_price": false,
+      "valid_through": "2027-01-12",
+      "notes": "Save up to $2.50"
     }
   ]
 }
