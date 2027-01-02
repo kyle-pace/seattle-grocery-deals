@@ -15,14 +15,7 @@
         "wp-content/uploads/2026/12/WeeklyAd-01.02.27.pdf"
       ],
       "seen_at": "2027-01-02T08:25:06.716Z",
-      "updated_at": "2026-12-16T18:52:57.931Z",
-      "pending": {
-        "since": "2027-01-02T08:25:06.716Z",
-        "live_before": "2026-12-16|https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf https://www.uwajimaya.com/wp-content/uploads/2026/12/December-16.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-162.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-233.jpg https://www.uwajimaya.com/weekly-specials/|4f53cda18c2b",
-        "fires": 1,
-        "fired_at": "2027-01-02T08:25:06.716Z",
-        "session": "https://claude.ai/code/cse_015KDcQDu9watUDLgj1AoM4r"
-      }
+      "updated_at": "2027-01-02T15:46:12.055Z"
     },
     "central-coop": {
       "fingerprint": "a1f9348bd0f10794",
@@ -41,7 +34,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-02T08:25:06.716Z",
+      "error_at": "2027-01-02T15:46:12.055Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -81,17 +74,7 @@
         "img.awsprod.99ranch.com/baf668356fe54348abf947521721f00b.jpeg"
       ],
       "seen_at": "2027-01-01T11:46:06.972Z",
-      "updated_at": "2026-12-25T20:50:15.159Z",
-      "pending": {
-        "since": "2027-01-01T11:46:06.972Z",
-        "live_before": "2026-12-25|https://img.awsprod.99ranch.com/b1f57df3185e4a6db027abf1f3d7de25.jpeg https://img.awsprod.99ranch.com/ffb5023b9e4643a0938857fe33bd29d3.jpeg https://img.awsprod.99ranch.com/314f58a4ca514acc861c69b8dab9386e.jpeg https://img.awsprod.99ranch.com/27c3f17284874ee9a450276e07fcc433.jpeg https://img.awsprod.99ranch.com/50ee066237c14da3918afaf7226f1451.jpeg https://img.awsprod.99ranch.com/b1c685a739eb4ee79838fe37ad4397e6.jpeg https://img.awsprod.99ranch.com/b31bfe1d75fb46fd9b8a8de525394051.jpeg https://img.awsprod.99ranch.com/c5601de28f344602afac2ac533e5e1f8.jpeg https://img.awsprod.99ranch.com/3f206fb0707746209fbb81c91d8ad14d.jpeg https://img.awsprod.99ranch.com/7f0190f2fa0c47948cd55515a58366b5.jpeg https://www.99ranch.com/stores/promotions/1791|2021cae9bfc7",
-        "fires": 1,
-        "fired_at": "2027-01-01T11:46:06.972Z",
-        "session": "https://claude.ai/code/cse_015KDcQEGW5nsNeKaqRw6zmw"
-      },
-      "error": "HTTP 403",
-      "error_at": "2027-01-02T08:25:06.716Z",
-      "error_since": "2027-01-01T19:45:23.841Z"
+      "updated_at": "2027-01-02T15:46:12.055Z"
     },
     "viet-wah": {
       "fingerprint": "964ab7553e6bd575",
@@ -130,15 +113,6 @@
       "since": "2026-12-25T20:50:15.159Z",
       "notified_at": "2026-12-25T20:50:23.428Z",
       "issue": 108
-    },
-    "watch:99-ranch": {
-      "store": "99-ranch",
-      "kind": "watch",
-      "title": "99 Ranch Market: the flyer watcher can't read its page",
-      "body": "Since 2027-01-01 19:45 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
-      "since": "2027-01-02T01:10:52.256Z",
-      "notified_at": "2027-01-02T01:11:02.295Z",
-      "issue": 114
     }
   },
   "resolved": []
