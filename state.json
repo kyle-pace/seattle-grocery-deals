@@ -7,14 +7,7 @@
         "wp-content/uploads/2025/04/981976313_1889409216317564_7749390633756227556_n.jpg"
       ],
       "seen_at": "2027-01-01T19:45:23.841Z",
-      "updated_at": "2026-12-26T07:11:51.698Z",
-      "pending": {
-        "since": "2027-01-01T19:45:23.841Z",
-        "live_before": "2026-12-25|https://www.lamsseafood.com/wp-content/uploads/2019/06/981177806_1881013003823852_3609862992754188436_n.jpg https://www.lamsseafood.com/wp-content/uploads/2019/06/939744635_1881012997157186_4121630253999603463_n.jpg https://www.lamsseafood.com/wp-content/uploads/2025/04/980893442_1881013130490506_91751280907523011_n.jpg https://lamsseafood.com/specials|4f53cda18c2b",
-        "fires": 1,
-        "fired_at": "2027-01-01T19:45:23.841Z",
-        "session": "https://claude.ai/code/cse_015KDcQFBdfM1wA5Q7ZVW7wB"
-      }
+      "updated_at": "2027-01-02T01:10:52.256Z"
     },
     "uwajimaya": {
       "fingerprint": "cc1e062f770c6e42",
@@ -24,7 +17,7 @@
       "seen_at": "2026-12-16T07:59:20.469Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-01T19:45:23.841Z",
+      "error_at": "2027-01-02T01:10:52.256Z",
       "error_since": "2026-12-23T07:06:40.674Z"
     },
     "central-coop": {
@@ -44,7 +37,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-01T19:45:23.841Z",
+      "error_at": "2027-01-02T01:10:52.256Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -93,7 +86,7 @@
         "session": "https://claude.ai/code/cse_015KDcQEGW5nsNeKaqRw6zmw"
       },
       "error": "HTTP 403",
-      "error_at": "2027-01-01T19:45:23.841Z",
+      "error_at": "2027-01-02T01:10:52.256Z",
       "error_since": "2027-01-01T19:45:23.841Z"
     },
     "viet-wah": {
@@ -106,12 +99,19 @@
       "updated_at": "2027-01-01T19:45:23.841Z"
     },
     "asian-family-market": {
-      "fingerprint": "e297d2bd97a3930c",
+      "fingerprint": "1212329ffb213a37",
       "matches": [
-        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2027-01-08\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png\",\"display_order\":2}]"
+        "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-12-29\",\"end_date\":\"2027-01-22\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/41f0d86acde2caa798ab5ada7148733a_AFM-Ungrouped_.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/6ba54499a5604887fa01f89e4c00794c_pms_3.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4d68586604ae857a41b2ca6cd7c78e13_sea_geo_4.png\",\"display_order\":2}]"
       ],
-      "seen_at": "2026-12-25T07:36:06.667Z",
-      "updated_at": "2026-12-25T15:10:22.531Z"
+      "seen_at": "2027-01-02T01:10:52.256Z",
+      "updated_at": "2026-12-25T15:10:22.531Z",
+      "pending": {
+        "since": "2027-01-02T01:10:52.256Z",
+        "live_before": "2026-12-25|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png|4f53cda18c2b",
+        "fires": 1,
+        "fired_at": "2027-01-02T01:10:52.256Z",
+        "session": "https://claude.ai/code/cse_015KDcQBmT3EjKccvDkmnA1f"
+      }
     }
   },
   "reports": {},
@@ -152,14 +152,14 @@
       "notified_at": "2026-12-25T20:50:23.428Z",
       "issue": 108
     },
-    "overdue:asian-family-market:2026-12-31": {
-      "store": "asian-family-market",
-      "kind": "overdue",
-      "title": "Asian Family Market: sale ended Dec 31, no new flyer read",
-      "body": "The sale on the site ended Dec 31 and no newer flyer has been read in. The page shows: \"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-11-23\",\"end_date\":\"2027-01-08\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png\",\"display_order\":2}].",
-      "since": "2027-01-01T19:45:23.841Z",
-      "issue": 113,
-      "notified_at": "2027-01-01T19:45:32.217Z"
+    "watch:99-ranch": {
+      "store": "99-ranch",
+      "kind": "watch",
+      "title": "99 Ranch Market: the flyer watcher can't read its page",
+      "body": "Since 2027-01-01 19:45 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
+      "since": "2027-01-02T01:10:52.256Z",
+      "issue": 114,
+      "notified_at": "2027-01-02T01:11:02.295Z"
     }
   },
   "resolved": []
