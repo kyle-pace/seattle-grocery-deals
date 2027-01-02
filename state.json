@@ -10,15 +10,19 @@
       "updated_at": "2027-01-02T01:10:52.256Z"
     },
     "uwajimaya": {
-      "fingerprint": "cc1e062f770c6e42",
+      "fingerprint": "adaca589a8a64ffe",
       "matches": [
-        "wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf"
+        "wp-content/uploads/2026/12/WeeklyAd-01.02.27.pdf"
       ],
-      "seen_at": "2026-12-16T07:59:20.469Z",
+      "seen_at": "2027-01-02T08:25:06.716Z",
       "updated_at": "2026-12-16T18:52:57.931Z",
-      "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-02T01:10:52.256Z",
-      "error_since": "2026-12-23T07:06:40.674Z"
+      "pending": {
+        "since": "2027-01-02T08:25:06.716Z",
+        "live_before": "2026-12-16|https://www.uwajimaya.com/wp-content/uploads/2026/12/WeeklyAd-12.16.26.pdf https://www.uwajimaya.com/wp-content/uploads/2026/12/December-16.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-162.jpg https://www.uwajimaya.com/wp-content/uploads/2026/12/December-233.jpg https://www.uwajimaya.com/weekly-specials/|4f53cda18c2b",
+        "fires": 1,
+        "fired_at": "2027-01-02T08:25:06.716Z",
+        "session": "https://claude.ai/code/cse_015KDcQDu9watUDLgj1AoM4r"
+      }
     },
     "central-coop": {
       "fingerprint": "a1f9348bd0f10794",
@@ -37,7 +41,7 @@
       "seen_at": "2026-12-19T08:33:34.335Z",
       "updated_at": "2026-12-19T14:36:03.767Z",
       "error": "the pattern matched nothing (page layout may have changed)",
-      "error_at": "2027-01-02T01:10:52.256Z",
+      "error_at": "2027-01-02T08:25:06.716Z",
       "error_since": "2026-12-22T14:33:44.189Z"
     },
     "met-market": {
@@ -86,7 +90,7 @@
         "session": "https://claude.ai/code/cse_015KDcQEGW5nsNeKaqRw6zmw"
       },
       "error": "HTTP 403",
-      "error_at": "2027-01-02T01:10:52.256Z",
+      "error_at": "2027-01-02T08:25:06.716Z",
       "error_since": "2027-01-01T19:45:23.841Z"
     },
     "viet-wah": {
@@ -104,14 +108,7 @@
         "\"published_data\":{\"store\":\"Seattle\",\"start_date\":\"2026-12-29\",\"end_date\":\"2027-01-22\",\"posters\":[{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/41f0d86acde2caa798ab5ada7148733a_AFM-Ungrouped_.png\",\"display_order\":0},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/6ba54499a5604887fa01f89e4c00794c_pms_3.png\",\"display_order\":1},{\"image_url\":\"https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4d68586604ae857a41b2ca6cd7c78e13_sea_geo_4.png\",\"display_order\":2}]"
       ],
       "seen_at": "2027-01-02T01:10:52.256Z",
-      "updated_at": "2026-12-25T15:10:22.531Z",
-      "pending": {
-        "since": "2027-01-02T01:10:52.256Z",
-        "live_before": "2026-12-25|https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/7cbd25e243e61f4e94ee20698bd53ee9_AFM-Ungrouped.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/cb6ce6b8c7e3f064d4877db899eaf8f1_pms_2.png https://base44.app/api/apps/699266c8c2f2e91c54efa8af/files/mp/public/699266c8c2f2e91c54efa8af/4423cd5c515bcfc16eda256e166b71b0_sea_geo_3.png|4f53cda18c2b",
-        "fires": 1,
-        "fired_at": "2027-01-02T01:10:52.256Z",
-        "session": "https://claude.ai/code/cse_015KDcQBmT3EjKccvDkmnA1f"
-      }
+      "updated_at": "2027-01-02T08:25:06.716Z"
     }
   },
   "reports": {},
@@ -124,24 +121,6 @@
       "since": "2026-12-22T20:31:08.866Z",
       "notified_at": "2026-12-22T20:31:15.608Z",
       "issue": 103
-    },
-    "watch:uwajimaya": {
-      "store": "uwajimaya",
-      "kind": "watch",
-      "title": "Uwajimaya: the flyer watcher can't read its page",
-      "body": "Since 2026-12-23 07:06 UTC: the pattern matched nothing (page layout may have changed). Fix its \"watch\" entry in config/stores.json.",
-      "since": "2026-12-23T14:50:38.605Z",
-      "notified_at": "2026-12-23T14:50:46.825Z",
-      "issue": 104
-    },
-    "overdue:uwajimaya:2026-12-22": {
-      "store": "uwajimaya",
-      "kind": "overdue",
-      "title": "Uwajimaya: sale ended Dec 22, no new flyer read",
-      "body": "The sale on the site ended Dec 22 and no newer flyer has been read in. The watcher can't read the page: the pattern matched nothing (page layout may have changed).",
-      "since": "2026-12-23T20:35:32.473Z",
-      "notified_at": "2026-12-23T20:35:41.276Z",
-      "issue": 105
     },
     "overdue:smith-brothers:2026-12-24": {
       "store": "smith-brothers",
@@ -158,8 +137,8 @@
       "title": "99 Ranch Market: the flyer watcher can't read its page",
       "body": "Since 2027-01-01 19:45 UTC: HTTP 403. Fix its \"watch\" entry in config/stores.json.",
       "since": "2027-01-02T01:10:52.256Z",
-      "issue": 114,
-      "notified_at": "2027-01-02T01:11:02.295Z"
+      "notified_at": "2027-01-02T01:11:02.295Z",
+      "issue": 114
     }
   },
   "resolved": []
